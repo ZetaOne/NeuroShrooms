@@ -7,7 +7,7 @@ A rotatable map of neuroscience methods and the open tools that implement them: 
 **[Open the map](https://zetaone.github.io/NeuroShrooms/)**
 
 - Bigger nodes have more tools. **Shared tools** draws a line between topics that have tools in common; a thicker line means more of them.
-- **Related ideas** shows hand-written links between methods, with the reason for each.
+- **Related** shows hand-written links between methods, with the reason for each.
 - Search covers topics, their other names, and tools. The language menu filters everything.
 - Every topic has its own link, for example [#t-spike-sorting](https://zetaone.github.io/NeuroShrooms/#t-spike-sorting).
 
