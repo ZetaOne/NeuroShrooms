@@ -2,16 +2,28 @@
 
 # NeuroShrooms
 
-A rotatable map of neuroscience methods and the software that implements them.
+A rotatable map of neuroscience methods and the open tools that implement them: modelling, EEG and MEG, spike sorting, connectomics, microscopy, MRI, behaviour, optogenetics, histology, single-cell work and more.
 
 **[Open the map](https://zetaone.github.io/NeuroShrooms/)**
 
+- Bigger nodes have more tools. **Shared tools** draws a line between topics that have tools in common; a thicker line means more of them.
+- **Related ideas** shows hand-written links between methods, with the reason for each.
+- Search covers topics, their other names, and tools. The language menu filters everything.
+- Every topic has its own link, for example [#t-spike-sorting](https://zetaone.github.io/NeuroShrooms/#t-spike-sorting).
+
 ## Editing
 
-- `taxonomy/tree.txt` holds the topics as an indented outline.
-- `taxonomy/links.txt` holds cross-links between topics.
-- `taxonomy/tools.txt` attaches packages and repos to topics.
-- `python3 taxonomy/check_tools.py` checks every tool link and fetches live GitHub details.
-- `python3 taxonomy/build.py` rebuilds `web/index.html`.
+| File | Holds |
+|---|---|
+| `taxonomy/tree.txt` | Topics, as an indented outline |
+| `taxonomy/links.txt` | Related ideas |
+| `taxonomy/tools.txt` | Tools and the topics they belong to |
+| `taxonomy/models.txt` | Published models on ModelDB |
 
-Pushing to `main` redeploys the site.
+```sh
+python3 taxonomy/check_tools.py   # verify new tool links; add --refresh to update all stars and dates
+python3 taxonomy/build.py         # rebuild web/index.html
+git commit -am "Update map" && ./deploy.sh
+```
+
+Only tools whose links were verified appear on the site. Stars, dates and languages come from GitHub.

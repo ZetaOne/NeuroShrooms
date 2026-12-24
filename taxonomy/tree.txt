@@ -57,7 +57,6 @@ Single-neuron models : How one cell turns input into spikes
     Axon models [myelinated axon; double cable; saltatory conduction; conduction failure]
     Backpropagating action potentials [neural backpropagation]
     Synthetic morphology generation [neurite growth; dendritic geometry]
-    Morphology reconstruction and analysis [Sholl analysis; neuron tracing]
   Intrinsic firing behaviour [excitability]
     Type I and type II excitability
     Bursting models [parabolic bursting; square-wave bursting]
@@ -397,10 +396,6 @@ Cognition, behaviour and decision models : Algorithms the mind may run
   Language and speech models [DIVA model; neurocomputational speech processing]
   Contextual and top-down modulation models [context integration; top-down input]
   Social and multi-agent models [theory of mind; game theory]
-  Behavioural quantification [computational ethology]
-    Pose estimation [markerless tracking]
-    Behavioural segmentation [MoSeq; motif discovery]
-    State-dependent behaviour models [GLM-HMM]
 Sensory, motor and spatial systems : Models of particular brain functions
   Vision models [vision]
     Retina models [ganglion cell; centre-surround; difference of Gaussians]
@@ -468,12 +463,6 @@ Neural data analysis : From raw recordings to structure
     Drift and motion correction for probes
     Sorting quality metrics
     Cell-type classification from waveforms
-  Calcium and voltage imaging analysis
-    Imaging motion correction
-    Cell segmentation [ROI extraction; CNMF]
-    Spike inference from calcium [deconvolution]
-    Widefield and voltage imaging analysis
-    Fibre photometry analysis
   Intracellular recording analysis [patch clamp; conductance estimation; electrophysiology features]
   Dimensionality reduction
     Principal component analysis [PCA]
@@ -506,9 +495,7 @@ Neural data analysis : From raw recordings to structure
     Mixed-effects models [hierarchical models]
     Bayesian model comparison
     Shuffle and surrogate data methods
-  Transcriptomic and cell-type analysis [Patch-seq; single-cell RNA; cell taxonomy]
-  Histology and atlas registration
-Signals, fields and oscillations : LFP, EEG, MEG and ECoG
+EEG, MEG and field potentials [signals; oscillations; LFP; ECoG] : Electrical and magnetic signals from many neurons
   Spectral analysis [power spectrum]
     Fourier and multitaper methods
     Linear systems and convolution [linear systems; signal processing]
@@ -543,7 +530,16 @@ Signals, fields and oscillations : LFP, EEG, MEG and ECoG
     Seizure detection and prediction
     Sleep staging
     Ripple and high-frequency oscillation detection [HFO]
-Whole brain, connectomics and imaging : The largest scale
+  Intracranial EEG and electrode localisation [iEEG; ECoG; SEEG]
+  fNIRS analysis [functional near-infrared spectroscopy; optical imaging]
+  Hyperscanning
+  EEG deep learning [EEG foundation models; EEG classification]
+  EEG preprocessing pipelines
+  EEG source and scalp simulation
+  Neurofeedback and real-time EEG
+  EMG and peripheral physiology [ECG; EDA; electromyography; heart rate variability]
+  Sleep analysis tools [polysomnography]
+Whole-brain modelling and connectivity : Large-scale models and functional networks
   Whole-brain network models [large-scale brain models; multiscale]
     Virtual brain modelling [TVB]
     Structure-function coupling models
@@ -551,21 +547,6 @@ Whole brain, connectomics and imaging : The largest scale
     Large-scale cortical hierarchy models [timescale hierarchy]
     Linear autoregressive whole-brain model
     Brain eigenmode models [connectome harmonics; geometric eigenmodes]
-  Connectomics [connectome; connectivity matrix]
-    Electron microscopy reconstruction [segmentation; FlyWire; MICrONS]
-    Diffusion tractography [DTI; CSD fibre orientation]
-    Tract-tracing connectomes [mesoscale connectome]
-    Generative network models
-    Null models for brain networks
-    Connectome graph matching
-  fMRI analysis
-    fMRI preprocessing
-    General linear model for fMRI [statistical parametric mapping]
-    Haemodynamic response modelling [balloon model; HRF]
-    Population receptive field mapping [pRF]
-    Voxelwise encoding models
-    Hyperalignment [shared response model]
-    Inter-subject correlation
   Functional connectivity
     Seed-based and ICA networks [resting state]
     Dynamic functional connectivity [sliding window; co-activation patterns]
@@ -575,14 +556,6 @@ Whole brain, connectomics and imaging : The largest scale
     Dynamic causal modelling [DCM]
     Structural equation modelling
     Psychophysiological interaction [PPI]
-  Structural imaging analysis
-    Cortical surface reconstruction
-    Voxel-based morphometry
-    Microstructure modelling [NODDI]
-    Brain parcellation and atlases [BigBrain]
-  PET and molecular imaging models [kinetic modelling; receptor maps]
-  Brain-wide association and predictive modelling [connectome-based predictive modelling; brain age]
-  Neuroimaging meta-analysis [ALE; Neurosynth]
 Disease, stimulation and neurotechnology : Models that touch patients and devices
   Epilepsy models [epilepsy; pathophysiology]
     Epileptor
@@ -622,6 +595,9 @@ Disease, stimulation and neurotechnology : Models that touch patients and device
     Event-based vision [dynamic vision sensor]
     Memristive synapses
   Organoid and cultured network models [multi-electrode array; organoid intelligence]
+  Neurological lesion and stroke mapping [lesion-symptom mapping]
+  Seizure datasets and clinical EEG
+  Movement disorder monitoring [tremor; gait]
 Simulation, fitting and infrastructure : How models get built, tuned and shared
   Neural simulators [simulation environment]
     Compartmental simulators [NEURON; Arbor; GENESIS]
@@ -653,6 +629,145 @@ Simulation, fitting and infrastructure : How models get built, tuned and shared
     PyNN and simulator-independent languages [NESTML; NMODL]
     SBML and SED-ML
     SONATA format
+  Reproducible workflows [pipelines; provenance; DataJoint; Nipype]
+Connectomics and circuit mapping : Wiring diagrams, from synapses to tracts
+  Volume segmentation and synapse detection : Finding neurons and synapses in EM volumes
+  EM alignment and stitching [image registration; montage]
+  Proofreading and annotation [tracing; WEBKNOSSOS]
+  Skeletonization and meshing
+  Connectome viewers [Neuroglancer; Codex; neuPrint]
+  Connectome queries and motif search
+  Neuron matching across datasets [NBLAST; cell typing]
+  Fly connectome tools [FlyWire; hemibrain; MANC; male CNS; BANC]
+  Mammalian connectome datasets [MICrONS; H01]
+  C. elegans connectome tools
+  Structural connectome pipelines [MRI connectome]
+  Connectomics [connectome; connectivity matrix]
+    Electron microscopy reconstruction [segmentation; FlyWire; MICrONS]
+    Diffusion tractography [DTI; CSD fibre orientation]
+    Tract-tracing connectomes [mesoscale connectome]
+    Generative network models
+    Null models for brain networks
+    Connectome graph matching
+Recording hardware and acquisition : Getting signals out of tissue
+  Extracellular acquisition systems [Open Ephys; SpikeGLX; Neuropixels]
+  Probe planning and channel maps [trajectory planning]
+  Probe geometry and implants
+  Patch-clamp acquisition [automated patch clamp]
+  EEG acquisition hardware [OpenBCI; wearable EEG]
+  Data streaming and synchronisation
+  Miniscopes [UCLA Miniscope; head-mounted microscope]
+  Multi-electrode array analysis [MEA]
+  Wireless and implantable devices
+Microscopy and optical imaging : Seeing cells, activity and structure
+  Microscope control software [two-photon acquisition; Micro-Manager]
+  Open microscope hardware
+  Image viewers and analysis platforms [Fiji; napari; bioimage analysis]
+  Denoising and restoration [deconvolution]
+  Light-sheet processing [BigStitcher; cleared tissue]
+  Super-resolution analysis [SMLM; STED]
+  Deep learning segmentation of microscopy
+  Large image formats [OME-Zarr; Zarr]
+  Calcium and voltage imaging analysis
+    Imaging motion correction
+    Cell segmentation [ROI extraction; CNMF]
+    Spike inference from calcium [deconvolution]
+    Widefield and voltage imaging analysis
+    Fibre photometry analysis
+Behaviour and experiments : What animals and people do, and the rigs that measure it
+  Video tracking [animal tracking; locomotion]
+  Behaviour scoring and ethograms [event logging]
+  Social behaviour and multi-animal tracking
+  Operant and task control hardware [Bpod; pyControl; behaviour rig]
+  Virtual reality for animals and humans
+  Home-cage and feeding devices [FED3]
+  Eye tracking and pupillometry
+  Vocalisation analysis [bioacoustics; ultrasonic vocalisation; birdsong]
+  Online and human experiments [jsPsych; Pavlovia]
+  Gait and kinematics analysis
+  Wearable activity and actigraphy [accelerometer]
+  Behavioural quantification [computational ethology]
+    Pose estimation [markerless tracking]
+    Behavioural segmentation [MoSeq; motif discovery]
+    State-dependent behaviour models [GLM-HMM]
+  Experiment control and stimulus presentation [PsychoPy; closed-loop experiments]
+Optogenetics and perturbation : Changing activity to test function
+  Opsin models and simulation [channelrhodopsin]
+  Light delivery and optostimulation hardware
+  Holographic and patterned stimulation
+  Electrical stimulation hardware [pulse generator]
+  Fluid and drug delivery
+Anatomy, histology and atlases : Where things are
+  Brain atlases and coordinate frameworks [Allen CCF; Waxholm; common coordinate framework]
+  Section registration [slice alignment; QuickNII]
+  Cell counting in sections
+  Probe track reconstruction
+  Whole-brain clearing pipelines [iDISCO; CLARITY]
+  3D anatomical rendering
+  Histology and atlas registration
+  Morphology reconstruction and analysis [Sholl analysis; neuron tracing]
+Molecular, cellular and genetic neuroscience : Genes, proteins and cell types
+  Single-cell transcriptomics pipelines [scRNA-seq; single-cell]
+  Spatial transcriptomics [MERFISH; Visium]
+  Batch integration and annotation
+  Trajectory and RNA velocity [development; lineage]
+  Epigenomics and chromatin [ATAC-seq; multi-omics]
+  Imaging genetics and GWAS [polygenic scores; heritability]
+  Gene expression and brain maps [abagen; Allen Human Brain Atlas]
+  Protein structure and ion channel tools [AlphaFold; cryo-EM]
+  Proteomics and signalling databases
+  CRISPR and genetic design
+  Cell-cell communication
+  Transcriptomic and cell-type analysis [Patch-seq; single-cell RNA; cell taxonomy]
+MRI, fMRI and PET : Imaging the living brain
+  DICOM conversion and organisation [NIfTI; HeuDiConv]
+  Image registration and normalisation
+  Brain extraction and segmentation [skull stripping; lesion segmentation]
+  MRI denoising and artefact correction [multi-echo; physiological noise]
+  MRI quality control
+  Harmonisation across sites [ComBat]
+  Magnetic resonance spectroscopy [MRS]
+  Quantitative MRI and susceptibility mapping [QSM; T1 mapping]
+  Perfusion and vascular imaging [ASL; cerebral blood flow]
+  Real-time fMRI and neurofeedback
+  Rodent and primate MRI
+  Laminar and high-field fMRI
+  Deep learning for neuroimaging
+  Naturalistic and deep-sampled datasets [Natural Scenes Dataset]
+  Image reconstruction from brain activity [mind reading; visual decoding]
+  fMRI analysis
+    fMRI preprocessing
+    General linear model for fMRI [statistical parametric mapping]
+    Haemodynamic response modelling [balloon model; HRF]
+    Population receptive field mapping [pRF]
+    Voxelwise encoding models
+    Hyperalignment [shared response model]
+    Inter-subject correlation
+  Structural imaging analysis
+    Cortical surface reconstruction
+    Voxel-based morphometry
+    Microstructure modelling [NODDI]
+    Brain parcellation and atlases [BigBrain]
+  PET and molecular imaging models [kinetic modelling; receptor maps]
+  Brain-wide association and predictive modelling [connectome-based predictive modelling; brain age]
+  Neuroimaging meta-analysis [ALE; Neurosynth]
+Visualisation and exploration : Tools for looking at the brain and its data
+  Brain surface and volume viewers [MRI viewer]
+  Brain network visualisation [glass brain; circos]
+  EEG and signal browsers [EDF viewer]
+  Spike and raster visualisation
+  Neuron and connectome rendering [Blender; mesh rendering]
+  Web-based brain viewers [in-browser]
+  Simulation visualisation
+  Publication brain plots [ggseg; brain map figures]
+  Neural data visualization
+Open data, standards and learning : Sharing and studying neuroscience
+  Neuroscience dataset loaders
+  EEG and MEG datasets [benchmark datasets]
+  File format readers [IO]
+  Laboratory data management [electronic lab notebook; LIMS]
+  Courses and textbooks [teaching; tutorials]
+  Curated tool lists [awesome list]
   Data standards
     Neurodata Without Borders [NWB]
     Brain Imaging Data Structure [BIDS]
@@ -663,7 +778,4 @@ Simulation, fitting and infrastructure : How models get built, tuned and shared
     Allen Brain Observatory and atlases
     NeuroMorpho.Org
     Channel model databases [Channelpedia; ICGenealogy]
-  Reproducible workflows [pipelines; provenance; DataJoint; Nipype]
-  Experiment control and stimulus presentation [PsychoPy; closed-loop experiments]
-  Neural data visualization
   Ontologies and knowledge graphs [CNO; neuroinformatics]
