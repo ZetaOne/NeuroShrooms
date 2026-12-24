@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>NeuroShrooms map</title>
+<meta name="claude:search" content="An interactive map of computational neuroscience techniques, drawn as a glowing mushroom and mycelium network on a dark forest ground. Turn the 3D graph or switch to a flat tree, search by name or alias, open branches in an outline, and see how methods such as Hopfield networks, RNNs and neural mass models connect. Also: taxonomy, knowledge graph, node graph.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600&family=Young+Serif&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0b1513;--panel:#12201d;--line:#26403a;--ink:#f1ead8;--dim:#a9b8ae;--glow:#7be0b0;--red:#e5484d}
+*{box-sizing:border-box;min-width:0}html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Figtree,system-ui,sans-serif;display:grid;grid-template-columns:minmax(0,1fr) 360px;overflow:hidden}
+#stage{position:relative;overflow:hidden;background:radial-gradient(circle at 50% 45%,#17332c,#0b1513 70%)}
+canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:grab}canvas.drag{cursor:grabbing}
+header{position:absolute;left:16px;top:12px;display:flex;gap:10px;align-items:center;pointer-events:none}
+header svg{width:52px;height:52px}h1{font:400 26px/1.05 "Young Serif",Georgia,serif;margin:0}header p{margin:2px 0 0;font-size:14px;color:var(--dim)}
+#bar{position:absolute;left:16px;bottom:16px;display:flex;flex-wrap:wrap;gap:8px}
+button,input{font:inherit;color:inherit}
+#bar button{min-height:44px;min-width:44px;padding:0 14px;border-radius:22px;border:1px solid var(--line);background:#12201de6;cursor:pointer}
+button[aria-pressed=true]{background:var(--glow)!important;color:#0b1513;border-color:var(--glow)!important}
+:focus-visible{outline:2px solid var(--glow);outline-offset:2px}
+aside{background:var(--panel);border-left:1px solid var(--line);display:flex;flex-direction:column;height:100%;overflow:hidden}
+#find{padding:14px 16px 10px}#q{width:100%;height:44px;border-radius:22px;border:1px solid var(--line);background:var(--bg);padding:0 16px}
+#info{padding:4px 16px 14px;border-bottom:1px solid var(--line);max-height:52%;overflow:auto}
+#info h2{font:400 22px/1.15 "Young Serif",Georgia,serif;margin:4px 0}#info p{margin:4px 0;font-size:15px;color:var(--dim)}#info p.note{color:var(--ink)}
+.go{display:block;width:100%;text-align:left;background:none;border:0;padding:6px 0;cursor:pointer;font-size:15px}.go small{display:block;color:var(--dim);font-size:13px}.go:hover{color:var(--glow)}
+#info h3{font-size:14px;font-weight:600;margin:10px 0 0;color:var(--glow)}
+#list{flex:1;overflow:auto;padding:8px 8px 24px}
+.row{display:flex;align-items:center}.row .tw{width:32px;height:36px;flex:none;border:0;background:none;color:var(--dim);cursor:pointer}
+.row .nm{flex:1;text-align:left;border:0;background:none;padding:6px 4px;cursor:pointer;border-radius:6px;font-size:15px}.row .nm:hover{background:#1c312c}.row .nm.on{background:#24443b}
+.nm i{display:inline-block;width:10px;height:10px;border-radius:5px;margin-right:8px}.nm small{color:var(--dim);font-size:13px;margin-left:6px}
+@media(max-width:760px){body{grid-template-columns:minmax(0,1fr);grid-template-rows:56% 44%}aside{border-left:0;border-top:1px solid var(--line)}h1{font-size:21px}header svg{width:42px;height:42px}#bar{bottom:10px;left:10px}#bar button{padding:0 11px;font-size:14px}}
+</style></head><body>
+<main id="stage"><canvas id="c" tabindex="0" role="img" aria-label="Rotatable graph of computational neuroscience techniques. The same content is in the outline beside it."></canvas>
+<header><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><title>NeuroShrooms</title><path d="M26 34 Q28 46 23 53 H41 Q36 46 38 34Z" fill="#f3ead2"/><path d="M5 35 C5 17 17 7 32 7 S59 17 59 35 Q46 41 32 41 T5 35Z" fill="#e5484d"/><g stroke="#fff6df" stroke-width="1.8" fill="none"><path d="M14 30 L23 19 L35 14 L46 21 L51 31 L38 29 L23 19 M14 30 L27 34 L38 29 L35 14 M46 21 L38 29"/></g><g fill="#fff6df"><circle cx="14" cy="30" r="3"/><circle cx="23" cy="19" r="4"/><circle cx="35" cy="14" r="3"/><circle cx="46" cy="21" r="3.6"/><circle cx="51" cy="31" r="2.6"/><circle cx="38" cy="29" r="4.4"/><circle cx="27" cy="34" r="2.4"/></g><g stroke="#7be0b0" stroke-width="1.8" fill="none" stroke-linecap="round"><path d="M25 53 Q20 56 11 57 M30 53 Q29 58 24 61 M35 53 Q37 58 42 61 M39 53 Q45 56 53 57"/></g><g fill="#7be0b0"><circle cx="10" cy="57" r="2.3"/><circle cx="23.500" cy="61" r="2"/><circle cx="42.500" cy="61" r="2"/><circle cx="54" cy="57" r="2.3"/></g></svg><div><h1>NeuroShrooms</h1><p id="count"></p></div></header>
+<div id="bar"><button id="b3" aria-pressed="true">3D</button><button id="b2" aria-pressed="false">Flat</button><button id="bx" aria-pressed="false">Cross-links</button><button id="bp" aria-label="Zoom in">+</button><button id="bm" aria-label="Zoom out">−</button><button id="br">Reset</button></div></main>
+<aside><div id="find"><input id="q" type="search" placeholder="Search: Hopfield, LIF, PCA" aria-label="Search techniques" autocomplete="off"></div><div id="info"></div><div id="list"></div></aside>
+<script>{
+const G=/*DATA*/null,N=G.nodes,L=G.links,$=i=>document.getElementById(i),TAU=Math.PI*2;
+const el=(t,c,s)=>{const e=document.createElement(t);if(c)e.className=c;if(s!=null)e.textContent=s;return e};
+const HUE=[4,150,36,265,190,320,60,215,100,340,170,24,240,80,300,130];
+N.forEach((n,i)=>{n.i=i;n.k=[];n.x=[];n.size=0});
+N.forEach(n=>{if(n.p>=0)N[n.p].k.push(n.i)});
+L.forEach(([a,b,w])=>{N[a].x.push([b,w]);N[b].x.push([a,w])});
+for(let i=N.length-1;i>0;i--)N[N[i].p].size+=N[i].size+1;
+let bc=0;N.forEach(n=>{n.b=n.d==0?-1:n.d==1?bc++:N[n.p].b;n.col=n.b<0?'#f3ead2':`hsl(${HUE[n.b%16]} 72% ${n.d==1?64:n.d==2?68:74}%)`;
+ n.w=n.size+n.x.length;n.r=n.d==0?20:n.d==1?15:2.6+Math.sqrt(n.w)*1.5;n.s=(n.n+' '+n.a.join(' ')).toLowerCase()});
+$('count').textContent=`${N.length-1} topics in ${bc} branches, ${L.length} cross-links`;
+
+// 3D layout: branches spread over a sphere, children pushed outward and kept apart
+const norm=v=>{const l=Math.hypot(...v)||1;return v.map(a=>a/l)},hubs=N.filter(n=>n.d==1);
+N[0].u=[0,0,0];
+hubs.forEach((n,i)=>{const y=1-2*(i+.5)/hubs.length,r=Math.sqrt(1-y*y),a=i*2.39996;n.u=[r*Math.cos(a),y,r*Math.sin(a)]});
+const spread=(n,ang)=>{const u=n.u,t=norm(Math.abs(u[1])<.9?[u[2],0,-u[0]]:[0,-u[2],u[1]]),b=[u[1]*t[2]-u[2]*t[1],u[2]*t[0]-u[0]*t[2],u[0]*t[1]-u[1]*t[0]];
+ n.k.forEach((k,j)=>{const q=ang*Math.sqrt((j+.6)/n.k.length),a=j*2.39996;N[k].u=norm(u.map((_,m)=>u[m]+Math.tan(q)*(Math.cos(a)*t[m]+Math.sin(a)*b[m])))})};
+const relax=(A,min,pull,it)=>{for(let s=0;s<it;s++){for(let i=0;i<A.length;i++)for(let j=i+1;j<A.length;j++){const p=A[i].u,q=A[j].u,x=p[0]-q[0],y=p[1]-q[1],z=p[2]-q[2],d=Math.sqrt(x*x+y*y+z*z)||1e-4;
+ if(d<min){const f=(min-d)/d*.4;p[0]+=x*f;p[1]+=y*f;p[2]+=z*f;q[0]-=x*f;q[1]-=y*f;q[2]-=z*f}}
+ for(const n of A){const h=N[n.p].u;n.u=norm(n.u.map((v,m)=>v+(h[m]-v)*pull))}}};
+hubs.forEach(n=>spread(n,.42));const d2=N.filter(n=>n.d==2);relax(d2,.27,.03,60);
+d2.forEach(n=>spread(n,.13));relax(N.filter(n=>n.d==3),.115,.03,40);
+N.filter(n=>n.d==3).forEach(n=>spread(n,.06));
+const RAD=[0,170,300,430,500];N.forEach(n=>n.A=n.u.map(v=>v*RAD[n.d]));
+// Flat layout: radial tree
+let lf=0;const leaves=N.filter(n=>!n.k.length).length,FR=[0,300,620,1000,1120];
+(function f(n){n.th=n.k.length?(n.k.forEach(k=>f(N[k])),(N[n.k[0]].th+N[n.k[n.k.length-1]].th)/2):(lf++)/leaves*TAU})(N[0]);
+N.forEach(n=>n.B=[Math.cos(n.th)*FR[n.d],Math.sin(n.th)*FR[n.d],0]);
+
+const cv=$('c'),g=cv.getContext('2d'),still=matchMedia('(prefers-reduced-motion:reduce)');
+let W=1,H=1,yaw=.5,pit=.25,vy=.0016,vp=0,zoom=1,px=0,py=0,mix=0,flat=false,goal=null,sel=null,hov=null,cross=false,hits=null,auto=true,dirty=true;
+const rel=new Set();
+const ease=t=>t*t*(3-2*t),fit=()=>Math.min(W,H)/(1010+1340*ease(mix));
+new ResizeObserver(()=>{const d=Math.min(2,devicePixelRatio||1);W=cv.clientWidth;H=cv.clientHeight;cv.width=W*d;cv.height=H*d;g.setTransform(d,0,0,d,0,0);dirty=true}).observe(cv);
+const spores=Array.from({length:46},()=>[Math.random(),Math.random(),.6+Math.random()*1.6,Math.random()*TAU]);
+function project(){const m=ease(mix),k=fit()*zoom,cy=Math.cos(yaw),sy=Math.sin(yaw),cp=Math.cos(pit),sp=Math.sin(pit);
+ for(const n of N){const[a,b,c]=n.A,x=a*cy+c*sy,z=c*cy-a*sy,y=b*cp-z*sp,Z=b*sp+z*cp,q=1300/(1300-Z);
+  n.X=W/2+px+(x*q*(1-m)+n.B[0]*m)*k;n.Y=H/2+py+(-y*q*(1-m)+n.B[1]*m)*k;n.Z=Z*(1-m);n.q=q*(1-m)+m;
+  n.f=(1-m)*Math.max(.16,Math.min(1,.55+Z/620))+m}}
+function shroom(x,y,r,col){g.fillStyle='#f3ead2';g.beginPath();g.moveTo(x-r*.28,y);g.quadraticCurveTo(x-r*.16,y+r*.7,x-r*.42,y+r*1.1);g.lineTo(x+r*.42,y+r*1.1);g.quadraticCurveTo(x+r*.16,y+r*.7,x+r*.28,y);g.fill();
+ g.fillStyle=col;g.beginPath();g.moveTo(x-r,y+r*.12);g.bezierCurveTo(x-r,y-r*1.15,x+r,y-r*1.15,x+r,y+r*.12);g.quadraticCurveTo(x,y+r*.42,x-r,y+r*.12);g.fill();
+ g.fillStyle='#fff6df';for(const[a,b,c]of[[-.45,-.2,.15],[.05,-.48,.17],[.48,-.12,.13],[.02,-.02,.1]]){g.beginPath();g.arc(x+a*r,y+b*r,c*r,0,TAU);g.fill()}}
+const on=n=>hits?hits.has(n.i):sel?rel.has(n.i):true;
+function draw(t){g.clearRect(0,0,W,H);
+ for(const s of spores){const x=((s[0]+Math.sin(t/9e3+s[3])*.02)%1)*W,y=((s[1]-t/16e4*s[2]%1)+1)%1*H;g.globalAlpha=.16+.12*Math.sin(t/1700+s[3]);g.fillStyle='#bff5dc';g.beginPath();g.arc(x,y,s[2],0,TAU);g.fill()}
+ const k=fit()*zoom,focus=hits||sel;
+ for(const n of N){if(n.p<0)continue;const p=N[n.p],hot=focus&&on(n)&&on(p);g.globalAlpha=Math.min(n.f,p.f)*(focus?(hot?.95:.1):.5);g.strokeStyle=n.col;g.lineWidth=(n.d==1?3:n.d==2?1.7:.9)*(hot?1.5:1);
+  g.beginPath();g.moveTo(p.X,p.Y);const w=((n.i%5)-2)*.05,mx=(p.X+n.X)/2-(n.Y-p.Y)*w,my=(p.Y+n.Y)/2+(n.X-p.X)*w;g.quadraticCurveTo(mx,my,n.X,n.Y);g.stroke()}
+ g.setLineDash([5,5]);for(const[a,b]of L){const A=N[a],B=N[b],mine=sel&&(a==sel.i||b==sel.i);if(!cross&&!mine)continue;g.globalAlpha=mine?1:Math.min(A.f,B.f)*(focus?.08:.4);g.strokeStyle=mine?'#fff6df':'#e8c77a';g.lineWidth=mine?1.8:1;g.beginPath();g.moveTo(A.X,A.Y);
+  g.quadraticCurveTo((A.X+B.X)/2*.85+(W/2+px)*.15,(A.Y+B.Y)/2*.85+(H/2+py)*.15,B.X,B.Y);g.stroke()}g.setLineDash([]);
+ const order=[...N].sort((a,b)=>a.Z-b.Z||b.d-a.d),sc=Math.max(.5,Math.min(2.4,Math.sqrt(zoom)))*(W<600?.8:1);
+ for(const n of order){n.R=n.r*n.q*sc*(flat&&n.d>2?.8:1);if(n.X<-60||n.X>W+60||n.Y<-60||n.Y>H+60)continue;g.globalAlpha=n.f*(focus&&!on(n)?.16:1);
+  if(n.d<2)shroom(n.X,n.Y,n.R*1.25,n.d?n.col:'#e5484d');else{g.fillStyle=n.col;g.beginPath();g.arc(n.X,n.Y,n.R,0,TAU);g.fill()}
+  if(n==sel||n==hov){g.globalAlpha=1;g.strokeStyle='#fff6df';g.lineWidth=2;g.beginPath();g.arc(n.X,n.Y,n.R*(n.d<2?1.5:1)+4,0,TAU);g.stroke()}}
+ const pr=n=>(n==sel||n==hov?1e5:0)+(focus&&on(n)?5e3:0)+(4-n.d)*1e3+n.f*300+n.w,boxes=[];
+ g.textBaseline='middle';g.lineJoin='round';
+ for(const n of [...N].sort((a,b)=>pr(b)-pr(a))){if(!n.d)continue;const top=n==sel||n==hov,lit=focus&&on(n);if(!top){if(focus&&!lit&&n.d>1)continue;if(n.f<.5&&!(lit&&n.f>.4))continue;if(!lit&&n.d==2&&zoom<(flat?1.5:1.15))continue;if(!lit&&n.d>2&&zoom<(flat?3:2))continue}
+  if(n.X<0||n.X>W||n.Y<0||n.Y>H)continue;const fs=n.d==1?15:n.d==2?13.5:13;g.font=`${n.d==1||top?600:400} ${fs}px Figtree,system-ui,sans-serif`;const w=g.measureText(n.n).width,left=n.X>W/2+px?0:1,off=n.R*(n.d==1?1.35:1)+6;
+  let x=left?n.X-off-w:n.X+off;x=Math.max(6,Math.min(W-w-6,x));const y=n.Y,b=[x-3,y-fs*.65,x+w+3,y+fs*.65];
+  if(boxes.some(q=>b[0]<q[2]&&b[2]>q[0]&&b[1]<q[3]&&b[3]>q[1]))continue;boxes.push(b);
+  g.globalAlpha=focus&&!on(n)?.35:Math.max(.75,n.f);g.lineWidth=4;g.strokeStyle='#0b1513';g.strokeText(n.n,x,y);g.fillStyle=n.d==1?n.col:'#f1ead8';g.fillText(n.n,x,y)}
+ g.globalAlpha=1}
+let drag=null;const pts=new Map();
+function tick(t){const mv=!still.matches,tm=flat?1:0;
+ if(mix!=tm){mix=mv?Math.max(0,Math.min(1,mix+(tm?.03:-.03))):tm;dirty=true}
+ if(goal){const s=mv?.12:1;let dy=0;if(goal.yaw!=null){dy=((goal.yaw-yaw+Math.PI)%TAU+TAU)%TAU-Math.PI;yaw+=dy*s;pit+=(goal.pit-pit)*s}
+  zoom+=(goal.zoom-zoom)*s;px+=(goal.px-px)*s;py+=(goal.py-py)*s;dirty=true;if(Math.abs(dy)+Math.abs(goal.zoom-zoom)+Math.abs(goal.px-px)/99+Math.abs(goal.py-py)/99<.003)goal=null}
+ else if(!drag&&!flat){if(auto&&mv)vy+=(.0016-vy)*.02;else vy*=.94;vp*=.94;if(Math.abs(vy)+Math.abs(vp)>1e-5){yaw+=vy;pit=Math.max(-1.45,Math.min(1.45,pit+vp));dirty=true}}
+ if(dirty||mv){project();draw(mv?t:0);dirty=false}requestAnimationFrame(tick)}
+const pick=(x,y)=>{let b=null,bd=1e9;for(const n of N){if(!n.d||n.f<.35)continue;const d=Math.hypot(n.X-x,n.Y-y)-n.R;if(d<9&&d-n.Z*.02<bd){bd=d-n.Z*.02;b=n}}return b};
+const xy=e=>{const r=cv.getBoundingClientRect();return[e.clientX-r.left,e.clientY-r.top]};
+const setZoom=(z,x=W/2,y=H/2)=>{goal=null;z=Math.max(.5,Math.min(9,z));if(flat){const f=z/zoom;px=(x-W/2)-((x-W/2)-px)*f;py=(y-H/2)-((y-H/2)-py)*f}zoom=z;dirty=true};
+cv.addEventListener('pointerdown',e=>{cv.setPointerCapture(e.pointerId);const p=xy(e);pts.set(e.pointerId,p);drag={p,m:0};goal=null;vy=vp=0;cv.classList.add('drag')});
+cv.addEventListener('pointermove',e=>{const p=xy(e);if(!drag){const h=pick(...p);if(h!=hov){hov=h;dirty=true;cv.style.cursor=h?'pointer':''}return}
+ const o=pts.get(e.pointerId);if(!o)return;
+ if(pts.size==2){const q=[...pts].find(([i])=>i!=e.pointerId)[1],a=Math.hypot(o[0]-q[0],o[1]-q[1]),b=Math.hypot(p[0]-q[0],p[1]-q[1]);setZoom(zoom*b/(a||1),(p[0]+q[0])/2,(p[1]+q[1])/2);drag.m=99}
+ else{const dx=p[0]-o[0],dy=p[1]-o[1];drag.m+=Math.abs(dx)+Math.abs(dy);if(flat){px+=dx;py+=dy}else{const s=.006/Math.max(1,zoom*.8);vy=dx*s;vp=dy*s;yaw+=vy;pit=Math.max(-1.45,Math.min(1.45,pit+vp))}auto=false;dirty=true}
+ pts.set(e.pointerId,p)});
+const up=e=>{pts.delete(e.pointerId);if(pts.size)return;if(drag&&drag.m<6&&e.type=='pointerup'){const n=pick(...xy(e));choose(n,false)}drag=null;cv.classList.remove('drag')};
+cv.addEventListener('pointerup',up);cv.addEventListener('pointercancel',up);
+cv.addEventListener('wheel',e=>{e.preventDefault();setZoom(zoom*Math.exp(-e.deltaY*.0014),...xy(e))},{passive:false});
+const reset=()=>{choose(null);$('q').value='';hits=null;list();goal={yaw:flat?null:.5,pit:.25,zoom:1,px:0,py:0};auto=true};
+cv.addEventListener('dblclick',reset);
+cv.addEventListener('keydown',e=>{const s={ArrowLeft:[-1,0],ArrowRight:[1,0],ArrowUp:[0,-1],ArrowDown:[0,1]}[e.key];if(s){e.preventDefault();if(flat){px-=s[0]*60;py-=s[1]*60}else{yaw+=s[0]*.12;pit=Math.max(-1.45,Math.min(1.45,pit+s[1]*.12))}auto=false;dirty=true}else if(e.key=='+'||e.key=='=')setZoom(zoom*1.25);else if(e.key=='-')setZoom(zoom/1.25);else if(e.key=='Escape')reset()});
+const mode=f=>{flat=f;$('b3').setAttribute('aria-pressed',!f);$('b2').setAttribute('aria-pressed',f);goal={yaw:null,zoom:1,px:0,py:0};if(sel)fly(sel)};
+$('b3').onclick=()=>mode(false);$('b2').onclick=()=>mode(true);$('br').onclick=reset;$('bp').onclick=()=>setZoom(zoom*1.35);$('bm').onclick=()=>setZoom(zoom/1.35);
+$('bx').onclick=()=>{cross=!cross;$('bx').setAttribute('aria-pressed',cross);dirty=true};
+function fly(n){auto=false;const z=n.d==1?1.5:n.d==2?2:2.4;if(flat){const k=Math.min(W,H)/2350*z*1.4;goal={yaw:null,zoom:z*1.4,px:-n.B[0]*k,py:-n.B[1]*k}}else{const[x,y,q]=n.A;goal={yaw:Math.atan2(-x,q),pit:Math.max(-1.45,Math.min(1.45,Math.atan2(y,Math.hypot(x,q)))),zoom:z,px:0,py:0}}}
+const open=new Set();
+function choose(n,go=true){sel=n;rel.clear();dirty=true;if(n){for(let a=n;a;a=N[a.p]){rel.add(a.i);if(a!=n)open.add(a.i)}(function f(m){rel.add(m.i);m.k.forEach(k=>f(N[k]))})(n);n.x.forEach(([b])=>rel.add(b));if(go)fly(n);else auto=false}info();list();if(n)document.querySelector('.nm.on')?.scrollIntoView({block:'nearest'})}
+const goBtn=(i,why)=>{const b=el('button','go',N[i].n);if(why)b.append(el('small','',why));b.onclick=()=>{hits=null;$('q').value='';choose(N[i])};return b};
+function info(){const I=$('info');I.replaceChildren();if(!sel){I.append(el('h2','','Every branch of the field'),el('p','','Drag to turn the map, scroll to zoom, click a node to open it, double-click to reset. A bigger node has more topics under it and more links to other branches.'));return}
+ const path=[];for(let a=N[sel.p];a&&a.d;a=N[a.p])path.unshift(a.n);if(path.length)I.append(el('p','',path.join(' › ')));I.append(el('h2','',sel.n));if(sel.t)I.append(el('p','note',sel.t));if(sel.a.length)I.append(el('p','','Also: '+sel.a.join(', ')));
+ if(sel.x.length){I.append(el('h3','','Connects to'));sel.x.forEach(([b,w])=>I.append(goBtn(b,w)))}
+ if(sel.k.length)I.append(el('p','',`${sel.size} topic${sel.size>1?'s':''} below, listed in the outline.`))}
+function row(n,flatRow){const r=el('div','row');r.style.paddingLeft=flatRow?0:(n.d-1)*16+'px';const o=open.has(n.i),tw=el('button','tw',n.k.length&&!flatRow?(o?'▾':'▸'):'');if(n.k.length&&!flatRow){tw.setAttribute('aria-label',(o?'Close ':'Open ')+n.n);tw.setAttribute('aria-expanded',o);tw.onclick=()=>{o?open.delete(n.i):open.add(n.i);list()}}else{tw.tabIndex=-1;tw.setAttribute('aria-hidden',true)}
+ const b=el('button','nm'+(n==sel?' on':''));if(n.d==1||flatRow){const d=el('i');d.style.background=n.col;b.append(d)}b.append(n.n);if(flatRow&&n.d>1)b.append(el('small','',N[n.p].n));else if(n.size)b.append(el('small','',n.size));b.onclick=()=>{if(n.k.length)open.add(n.i);if(flatRow){hits=null;$('q').value=''}choose(n)};r.append(tw,b);return r}
+function list(){const X=$('list'),q=$('q').value.trim().toLowerCase(),y=X.scrollTop;X.replaceChildren();
+ if(q){const T=q.split(/\s+/),m=N.filter(n=>n.d&&T.every(t=>n.s.includes(t))).sort((a,b)=>b.n.toLowerCase().startsWith(q)-a.n.toLowerCase().startsWith(q)||a.d-b.d);hits=new Set();m.forEach(n=>{for(let a=n;a;a=N[a.p])hits.add(a.i)});if(!m.length)X.append(el('p','','Nothing matches. This topic may be missing from the map.'));m.slice(0,80).forEach(n=>X.append(row(n,true)))}
+ else{hits=null;(function f(k){k.forEach(i=>{X.append(row(N[i]));if(open.has(i))f(N[i].k)})})(N[0].k)}
+ X.scrollTop=y;dirty=true}
+$('q').oninput=()=>{sel=null;rel.clear();info();list()};
+$('q').onkeydown=e=>{if(e.key=='Enter'){document.querySelector('#list .nm')?.click()}};
+info();list();requestAnimationFrame(tick);
+}</script></body></html>
