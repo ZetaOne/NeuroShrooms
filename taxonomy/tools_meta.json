@@ -8857,12 +8857,742 @@
 "license": "Apache-2.0",
 "about": "Browser-based NWB visualization and DANDI exploration"
 },
-"http://act-r.psy.cmu.edu/software/ {Common Lisp}": {
-"status": "URLError",
-"url": "http://act-r.psy.cmu.edu/software/"
-},
 "https://lab.js.org {JavaScript}": {
 "status": "ok",
 "url": "https://lab.js.org"
+},
+"m-beau/NeuroPyxels": {
+"status": "ok",
+"url": "https://github.com/m-beau/NeuroPyxels",
+"stars": 158,
+"lang": "Python",
+"pushed": "2026-08",
+"archived": false,
+"license": "GPL-3.0",
+"about": "NeuroPyxels (npyx) is a python library built for electrophysiologists using Neuropixels electrodes. This package stems from the need of a py"
+},
+"AllenInstitute/ecephys_spike_sorting": {
+"status": "ok",
+"url": "https://github.com/AllenInstitute/ecephys_spike_sorting",
+"stars": 133,
+"lang": "Python",
+"pushed": "2024-08",
+"archived": false,
+"license": "NOASSERTION",
+"about": "Modules for processing extracellular electrophysiology data from Neuropixels probes"
+},
+"jniediek/combinato": {
+"status": "ok",
+"url": "https://github.com/jniediek/combinato",
+"stars": 50,
+"lang": "Python",
+"pushed": "2026-11",
+"archived": false,
+"license": "MIT",
+"about": "Automatic spike sorting, cluster visualization, spike sorting GUIs"
+},
+"cwindolf/dartsort": {
+"status": "ok",
+"url": "https://github.com/cwindolf/dartsort",
+"stars": 32,
+"lang": "Python",
+"pushed": "2026-12",
+"archived": false,
+"license": null,
+"about": "A modular spike sorter written in Python and PyTorch"
+},
+"mhhennig/HS2": {
+"status": "ok",
+"url": "https://github.com/mhhennig/HS2",
+"stars": 31,
+"lang": "Jupyter Notebook",
+"pushed": "2025-01",
+"archived": false,
+"license": "GPL-3.0",
+"about": "Software for high density electrophysiology"
+},
+"int-brain-lab/mtscomp": {
+"status": "ok",
+"url": "https://github.com/int-brain-lab/mtscomp",
+"stars": 49,
+"lang": "Python",
+"pushed": "2026-11",
+"archived": false,
+"license": "BSD-3-Clause",
+"about": "Multichannel time series lossless compression in pure Python based on NumPy and zlib"
+},
+"olafdimigen/eye-eeg": {
+"status": "ok",
+"url": "https://github.com/olafdimigen/eye-eeg",
+"stars": 44,
+"lang": "MATLAB",
+"pushed": "2026-04",
+"archived": false,
+"license": null,
+"about": "EYE-EEG toolbox for combining eye-tracking & EEG"
+},
+"sandervanbree/braintime": {
+"status": "ok",
+"url": "https://github.com/sandervanbree/braintime",
+"stars": 43,
+"lang": "MATLAB",
+"pushed": "2022-06",
+"archived": false,
+"license": "NOASSERTION",
+"about": "Brain Time Toolbox: Warp electrophysiological data from clock time to brain time and analyze the dynamic neural patterns of cognitive proces"
+},
+"delvendahl/miniML": {
+"status": "ok",
+"url": "https://github.com/delvendahl/miniML",
+"stars": 31,
+"lang": "Python",
+"pushed": "2026-12",
+"archived": false,
+"license": "MIT",
+"about": "A deep learning framework for synaptic event detection"
+},
+"schmidtfa/pyrasa": {
+"status": "ok",
+"url": "https://github.com/schmidtfa/pyrasa",
+"stars": 23,
+"lang": "Python",
+"pushed": "2026-12",
+"archived": false,
+"license": "BSD-2-Clause",
+"about": "a package for spectral parametrization in python based on the IRASA algorithm"
+},
+"GazzolaLab/MiV-OS": {
+"status": "ok",
+"url": "https://github.com/GazzolaLab/MiV-OS",
+"stars": 17,
+"lang": "Python",
+"pushed": "2026-11",
+"archived": false,
+"license": "MIT",
+"about": "Analysis pipeline for electrophysiology MiV-system and simulator"
+},
+"Symphony-DAS/symphony-matlab": {
+"status": "ok",
+"url": "https://github.com/Symphony-DAS/symphony-matlab",
+"stars": 20,
+"lang": "MATLAB",
+"pushed": "2021-10",
+"archived": false,
+"license": "MIT",
+"about": "Symphony Data Acquisition System"
+},
+"INCF/neuroshapes": {
+"status": "ok",
+"url": "https://github.com/INCF/neuroshapes",
+"stars": 47,
+"lang": "Python",
+"pushed": "2024-03",
+"archived": false,
+"license": "CC-BY-4.0",
+"about": "Open schemas for F.A.I.R. neuroscience data"
+},
+"fraunhoferportugal/tsfel": {
+"status": "ok",
+"url": "https://github.com/fraunhoferportugal/tsfel",
+"stars": 1127,
+"lang": "Python",
+"pushed": "2026-12",
+"archived": false,
+"license": "BSD-3-Clause",
+"about": "Time Series Feature Extraction Library (TSFEL): 60+ statistical, temporal, spectral and fractal features for time series classification, reg"
+},
+"JanCBrammer/biopeaks": {
+"status": "ok",
+"url": "https://github.com/JanCBrammer/biopeaks",
+"stars": 77,
+"lang": "Python",
+"pushed": "2024-08",
+"archived": false,
+"license": "GPL-3.0",
+"about": "A graphical user interface for feature extraction from heart- and breathing biosignals."
+},
+"kitschpatrol/brain": {
+"status": "ok",
+"url": "https://github.com/kitschpatrol/brain",
+"stars": 986,
+"lang": "C++",
+"pushed": "2026-11",
+"archived": false,
+"license": "LGPL-3.0",
+"about": "Arduino library for reading NeuroSky EEG brainwave data."
+},
+"DominiqueMakowski/OpenMuse": {
+"status": "ok",
+"url": "https://github.com/DominiqueMakowski/OpenMuse",
+"stars": 118,
+"lang": "Python",
+"pushed": "2026-01",
+"archived": false,
+"license": null,
+"about": "Record and Stream Muse S Athena signals with Python"
+},
+"DeepBCI/Deep-BCI": {
+"status": "ok",
+"url": "https://github.com/DeepBCI/Deep-BCI",
+"stars": 417,
+"lang": "C",
+"pushed": "2024-02",
+"archived": false,
+"license": null,
+"about": "An open software package to develop BCI based brain and cognitive computing technology for recognizing user's intention using deep learning"
+},
+"pwstegman/bci.js": {
+"status": "ok",
+"url": "https://github.com/pwstegman/bci.js",
+"stars": 161,
+"lang": "JavaScript",
+"pushed": "2020-06",
+"archived": false,
+"license": "MIT",
+"about": ":bar_chart: EEG signal processing and machine learning in JavaScript"
+},
+"akaraspt/tinysleepnet": {
+"status": "ok",
+"url": "https://github.com/akaraspt/tinysleepnet",
+"stars": 178,
+"lang": "Python",
+"pushed": "2023-08",
+"archived": false,
+"license": "Apache-2.0",
+"about": "TinySleepNet: An Efficient Deep Learning Model for Sleep Stage Scoring based on Raw Single-Channel EEG by Akara Supratak and Yike Guo from T"
+},
+"ufvceiec/EEGRAPH": {
+"status": "ok",
+"url": "https://github.com/ufvceiec/EEGRAPH",
+"stars": 173,
+"lang": "Python",
+"pushed": "2026-07",
+"archived": false,
+"license": "GPL-3.0",
+"about": "EEGraph: Convert EEGs to graphs with frequency and time-frequency domain connectivity measures."
+},
+"gifale95/eeg_encoding": {
+"status": "ok",
+"url": "https://github.com/gifale95/eeg_encoding",
+"stars": 114,
+"lang": "Python",
+"pushed": "2026-04",
+"archived": false,
+"license": "NOASSERTION",
+"about": "Use DNNs to build encoding models of EEG visual responses."
+},
+"neurotuning/GEDAI-master": {
+"status": "ok",
+"url": "https://github.com/neurotuning/GEDAI-master",
+"stars": 73,
+"lang": "MATLAB",
+"pushed": "2026-12",
+"archived": false,
+"license": "NOASSERTION",
+"about": "GEDAI denoising plugin for Matlab (EEGLAB, Brainstorm and Fieldtrip toolboxes)"
+},
+"LukeTheHecker/esinet": {
+"status": "ok",
+"url": "https://github.com/LukeTheHecker/esinet",
+"stars": 52,
+"lang": "Jupyter Notebook",
+"pushed": "2024-04",
+"archived": false,
+"license": "MIT",
+"about": "EEG inverse solution with artificial neural networks. This package works with MNE-Python data structures for easy integration into your MNE-"
+},
+"sccn/SIFT": {
+"status": "ok",
+"url": "https://github.com/sccn/SIFT",
+"stars": 44,
+"lang": "MATLAB",
+"pushed": "2024-08",
+"archived": false,
+"license": "NOASSERTION",
+"about": "SIFT is an EEGLAB-compatible toolbox for analysis and visualization of multivariate causality and information flow between sources of electr"
+},
+"AaltoImagingLanguage/conpy": {
+"status": "ok",
+"url": "https://github.com/AaltoImagingLanguage/conpy",
+"stars": 42,
+"lang": "Python",
+"pushed": "2026-09",
+"archived": false,
+"license": "BSD-3-Clause",
+"about": "Python package for power mapping and functional connectivity using DICS"
+},
+"neurofractal/PACmeg": {
+"status": "ok",
+"url": "https://github.com/neurofractal/PACmeg",
+"stars": 39,
+"lang": "MATLAB",
+"pushed": "2020-06",
+"archived": false,
+"license": "GPL-3.0",
+"about": "MATLAB scripts for detecting and validating phase amplitude coupling (PAC) in electrophysiological data"
+},
+"sampsapursiainen/zeffiro_interface": {
+"status": "ok",
+"url": "https://github.com/sampsapursiainen/zeffiro_interface",
+"stars": 33,
+"lang": "MATLAB",
+"pushed": "2026-11",
+"archived": false,
+"license": "GPL-3.0",
+"about": "Interface for using finite elements in inverse problems with complex domains"
+},
+"dlopezg/mvpalab": {
+"status": "ok",
+"url": "https://github.com/dlopezg/mvpalab",
+"stars": 32,
+"lang": "MATLAB",
+"pushed": "2026-11",
+"archived": false,
+"license": "GPL-3.0",
+"about": "An easy to use decoding toolbox for Matlab users."
+},
+"brain-modelling-group/neural-flows": {
+"status": "ok",
+"url": "https://github.com/brain-modelling-group/neural-flows",
+"stars": 32,
+"lang": "MATLAB",
+"pushed": "2021-07",
+"archived": false,
+"license": "GPL-3.0",
+"about": "Estimation, analysis and decomposition of brainwave spatiotemporal dynamics"
+},
+"mne-rt-org/mne-rt": {
+"status": "ok",
+"url": "https://github.com/mne-rt-org/mne-rt",
+"stars": 29,
+"lang": "Python",
+"pushed": "2026-12",
+"archived": false,
+"license": "BSD-3-Clause",
+"about": "Real-time M/EEG signal processing"
+},
+"mne-tools/mne-cpp": {
+"status": "ok",
+"url": "https://github.com/mne-tools/mne-cpp",
+"stars": 180,
+"lang": "C++",
+"pushed": "2026-12",
+"archived": false,
+"license": "BSD-3-Clause",
+"about": "MNE-CPP: The C++ framework for real-time functional brain imaging."
+},
+"cibr-jyu/meggie": {
+"status": "ok",
+"url": "https://github.com/cibr-jyu/meggie",
+"stars": 27,
+"lang": "Python",
+"pushed": "2026-12",
+"archived": false,
+"license": "NOASSERTION",
+"about": "User-friendly MNE-python based graphical user interface to do MEG and EEG analysis with multiple subjects"
+},
+"JuliaHealth/NeuroAnalyzer.jl": {
+"status": "ok",
+"url": "https://github.com/JuliaHealth/NeuroAnalyzer.jl",
+"stars": 23,
+"lang": "Julia",
+"pushed": "2026-12",
+"archived": false,
+"license": "BSD-2-Clause",
+"about": "Julia toolbox for analyzing neurophysiological data"
+},
+"gongzix/NeuroClips": {
+"status": "ok",
+"url": "https://github.com/gongzix/NeuroClips",
+"stars": 112,
+"lang": "MATLAB",
+"pushed": "2025-06",
+"archived": false,
+"license": null,
+"about": "[NeurIPS 2024] Official code base for NeuroClips"
+},
+"weihaox/UMBRAE": {
+"status": "ok",
+"url": "https://github.com/weihaox/UMBRAE",
+"stars": 67,
+"lang": "Jupyter Notebook",
+"pushed": "2026-07",
+"archived": false,
+"license": "Apache-2.0",
+"about": "[ECCV 2024] UMBRAE: Unified Multimodal Brain Decoding | Unveiling the 'Dark Side' of Brain Modality"
+},
+"NeuroVault/NeuroVault": {
+"status": "ok",
+"url": "https://github.com/NeuroVault/NeuroVault",
+"stars": 110,
+"lang": "Python",
+"pushed": "2026-12",
+"archived": false,
+"license": "MIT",
+"about": "Easy to use web database for statistical maps."
+},
+"bioimagesuiteweb/bisweb": {
+"status": "ok",
+"url": "https://github.com/bioimagesuiteweb/bisweb",
+"stars": 87,
+"lang": "JavaScript",
+"pushed": "2026-09",
+"archived": false,
+"license": "Apache-2.0",
+"about": "This is the repository for the BioImage Suite Web Project"
+},
+"JuliaNeuroscience/NIfTI.jl": {
+"status": "ok",
+"url": "https://github.com/JuliaNeuroscience/NIfTI.jl",
+"stars": 82,
+"lang": "Julia",
+"pushed": "2026-12",
+"archived": false,
+"license": "NOASSERTION",
+"about": "Julia module for reading/writing NIfTI MRI files"
+},
+"gifale95/BERG": {
+"status": "ok",
+"url": "https://github.com/gifale95/BERG",
+"stars": 61,
+"lang": "Python",
+"pushed": "2026-12",
+"archived": false,
+"license": "NOASSERTION",
+"about": "Trained encoding models to generate in silico neural responses to stimuli."
+},
+"DCAN-Labs/abcd-hcp-pipeline": {
+"status": "ok",
+"url": "https://github.com/DCAN-Labs/abcd-hcp-pipeline",
+"stars": 60,
+"lang": "Python",
+"pushed": "2026-01",
+"archived": false,
+"license": "BSD-3-Clause",
+"about": "bids application for processing functional MRI data, robust to scanner, acquisition and age variability."
+},
+"rmldj/hcp-utils": {
+"status": "ok",
+"url": "https://github.com/rmldj/hcp-utils",
+"stars": 52,
+"lang": "Python",
+"pushed": "2023-04",
+"archived": false,
+"license": "MIT",
+"about": "Utilities to use HCP and HCP-like data with nilearn and other Python tools"
+},
+"ColeLab/ActflowToolbox": {
+"status": "ok",
+"url": "https://github.com/ColeLab/ActflowToolbox",
+"stars": 50,
+"lang": "Python",
+"pushed": "2025-03",
+"archived": false,
+"license": "MIT",
+"about": "The Brain Activity Flow (\"Actflow\") Toolbox. Tools to quantify the relationship between connectivity and task activity through network simul"
+},
+"ColeLab/ColeAnticevicNetPartition": {
+"status": "ok",
+"url": "https://github.com/ColeLab/ColeAnticevicNetPartition",
+"stars": 95,
+"lang": "C",
+"pushed": "2026-06",
+"archived": false,
+"license": "NOASSERTION",
+"about": "Public release of The Cole-Anticevic Brain-wide Network Partition (CAB-NP)"
+},
+"feilong/brainplotlib": {
+"status": "ok",
+"url": "https://github.com/feilong/brainplotlib",
+"stars": 47,
+"lang": "Python",
+"pushed": "2023-07",
+"archived": false,
+"license": "BSD-3-Clause",
+"about": "A lightweight package to plot brain surfaces with Python."
+},
+"markallenthornton/MatlabTFCE": {
+"status": "ok",
+"url": "https://github.com/markallenthornton/MatlabTFCE",
+"stars": 45,
+"lang": "MATLAB",
+"pushed": "2018-12",
+"archived": false,
+"license": "MIT",
+"about": "Standalone MATLAB implementation of permutation TFCE correction"
+},
+"IBT-FMI/SAMRI": {
+"status": "ok",
+"url": "https://github.com/IBT-FMI/SAMRI",
+"stars": 44,
+"lang": "Python",
+"pushed": "2024-03",
+"archived": false,
+"license": "GPL-3.0",
+"about": "Small Animal Magnetic Resonance Imaging via Python."
+},
+"bids-apps/rsHRF": {
+"status": "ok",
+"url": "https://github.com/bids-apps/rsHRF",
+"stars": 42,
+"lang": "Python",
+"pushed": "2026-12",
+"archived": false,
+"license": "MIT",
+"about": "Resting state HRF estimation from BOLD-fMRI signal"
+},
+"trendscenter/fit": {
+"status": "ok",
+"url": "https://github.com/trendscenter/fit",
+"stars": 40,
+"lang": "MATLAB",
+"pushed": "2026-12",
+"archived": false,
+"license": null,
+"about": "Fusion ICA Toolbox (MATLAB)"
+},
+"nipreps/nibabies": {
+"status": "ok",
+"url": "https://github.com/nipreps/nibabies",
+"stars": 39,
+"lang": "Python",
+"pushed": "2026-12",
+"archived": false,
+"license": "Apache-2.0",
+"about": "fMRIPrep Lifespan - A robust, transparent workflow tailored for neonate and infant MRI"
+},
+"MASILab/SynBOLD-DisCo": {
+"status": "ok",
+"url": "https://github.com/MASILab/SynBOLD-DisCo",
+"stars": 35,
+"lang": "Python",
+"pushed": "2025-07",
+"archived": false,
+"license": "MIT",
+"about": "Synthetic BOLD images for distortion correction of fMRI without additional calibration scans"
+},
+"templateflow/templateflow": {
+"status": "ok",
+"url": "https://github.com/templateflow/templateflow",
+"stars": 100,
+"lang": null,
+"pushed": "2026-12",
+"archived": false,
+"license": null,
+"about": "The TemplateFlow Archive - A DataLad super-dataset"
+},
+"jcreinhold/intensity-normalization": {
+"status": "ok",
+"url": "https://github.com/jcreinhold/intensity-normalization",
+"stars": 341,
+"lang": "Python",
+"pushed": "2026-11",
+"archived": false,
+"license": "MIT",
+"about": "Normalize MR image intensities in Python"
+},
+"wwu-mmll/deepmriprep": {
+"status": "ok",
+"url": "https://github.com/wwu-mmll/deepmriprep",
+"stars": 66,
+"lang": "Python",
+"pushed": "2025-11",
+"archived": false,
+"license": "MIT",
+"about": "Neural network-based MRI preprocessing: Prep 🧠 images in seconds 🔥"
+},
+"wwu-mmll/deepbet": {
+"status": "ok",
+"url": "https://github.com/wwu-mmll/deepbet",
+"stars": 56,
+"lang": "JavaScript",
+"pushed": "2026-12",
+"archived": false,
+"license": "MIT",
+"about": "Fast brain extraction using neural networks"
+},
+"volBrain-net/AssemblyNet": {
+"status": "ok",
+"url": "https://github.com/volBrain-net/AssemblyNet",
+"stars": 81,
+"lang": null,
+"pushed": "2023-06",
+"archived": false,
+"license": "NOASSERTION",
+"about": "AssemblyNet: 3D Whole Brain MRI segmentation pipeline "
+},
+"CoBrALab/MAGeTbrain": {
+"status": "ok",
+"url": "https://github.com/CoBrALab/MAGeTbrain",
+"stars": 51,
+"lang": "Python",
+"pushed": "2024-06",
+"archived": false,
+"license": "NOASSERTION",
+"about": "Multiple Automatically Generated Templates brain segmentation algorithm"
+},
+"braindynamicslab/dyneusr": {
+"status": "ok",
+"url": "https://github.com/braindynamicslab/dyneusr",
+"stars": 56,
+"lang": "Python",
+"pushed": "2025-11",
+"archived": false,
+"license": "BSD-3-Clause-Clear",
+"about": "Dynamical Neuroimaging Spatiotemporal Representations (DyNeuSR)"
+},
+"egyptdj/stagin": {
+"status": "ok",
+"url": "https://github.com/egyptdj/stagin",
+"stars": 115,
+"lang": "Python",
+"pushed": "2023-07",
+"archived": false,
+"license": "GPL-3.0",
+"about": "STAGIN: Spatio-Temporal Attention Graph Isomorphism Network"
+},
+"ReproNim/neurodocker": {
+"status": "ok",
+"url": "https://github.com/ReproNim/neurodocker",
+"stars": 363,
+"lang": "Python",
+"pushed": "2026-11",
+"archived": false,
+"license": "Apache-2.0",
+"about": "Generate custom Docker and Singularity images, and minimize existing containers"
+},
+"bids-standard/bids-matlab": {
+"status": "ok",
+"url": "https://github.com/bids-standard/bids-matlab",
+"stars": 58,
+"lang": "MATLAB",
+"pushed": "2026-11",
+"archived": false,
+"license": "MIT",
+"about": "MATLAB / Octave tools for BIDS datasets"
+},
+"brainlife/ezbids": {
+"status": "ok",
+"url": "https://github.com/brainlife/ezbids",
+"stars": 32,
+"lang": "Python",
+"pushed": "2026-12",
+"archived": false,
+"license": "MIT",
+"about": "Neuroscience data to BIDS, from instruments to shared datasets: neurophysiology (EEG, MEG, iEEG, NIRS, EMG), neuroimaging (MRI, PET) and mic"
+},
+"SlicerDMRI/SlicerDMRI": {
+"status": "ok",
+"url": "https://github.com/SlicerDMRI/SlicerDMRI",
+"stars": 87,
+"lang": "C++",
+"pushed": "2026-12",
+"archived": false,
+"license": "NOASSERTION",
+"about": "Diffusion MRI analysis and visualization in 3D Slicer open source medical imaging platform."
+},
+"BlueBrain/BioExplorer": {
+"status": "ok",
+"url": "https://github.com/BlueBrain/BioExplorer",
+"stars": 68,
+"lang": "C++",
+"pushed": "2024-11",
+"archived": false,
+"license": "Apache-2.0",
+"about": "The Blue Brain BioExplorer (BBBE) is a tool for data visualization experts and scientists to extract and analyze scientific data from visual"
+},
+"NeuroMorph-EPFL/NeuroMorph": {
+"status": "ok",
+"url": "https://github.com/NeuroMorph-EPFL/NeuroMorph",
+"stars": 67,
+"lang": "Python",
+"pushed": "2024-09",
+"archived": false,
+"license": "NOASSERTION",
+"about": "The NeuroMorph analysis and visualization toolkit"
+},
+"antoinelame/GazeTracking": {
+"status": "ok",
+"url": "https://github.com/antoinelame/GazeTracking",
+"stars": 2662,
+"lang": "Python",
+"pushed": "2026-04",
+"archived": false,
+"license": "MIT",
+"about": "👀 Eye Tracking library easily implementable to your projects"
+},
+"ck-zhang/EyeTrax": {
+"status": "ok",
+"url": "https://github.com/ck-zhang/EyeTrax",
+"stars": 373,
+"lang": "Python",
+"pushed": "2026-02",
+"archived": false,
+"license": "MIT",
+"about": "EyeTrax – webcam-based eye tracking made simple"
+},
+"pymovements/pymovements": {
+"status": "ok",
+"url": "https://github.com/pymovements/pymovements",
+"stars": 157,
+"lang": "Python",
+"pushed": "2026-12",
+"archived": false,
+"license": "MIT",
+"about": "A python package for processing eye movement data"
+},
+"openPupil/Open-PupilEXT": {
+"status": "ok",
+"url": "https://github.com/openPupil/Open-PupilEXT",
+"stars": 148,
+"lang": "C++",
+"pushed": "2024-09",
+"archived": false,
+"license": "NOASSERTION",
+"about": "Official implementation of a free pupillometry platform called PupilEXT proposed in the article \"PupilEXT: flexible open-source platform for"
+},
+"psychoinformatics-de/remodnav": {
+"status": "ok",
+"url": "https://github.com/psychoinformatics-de/remodnav",
+"stars": 75,
+"lang": "Python",
+"pushed": "2026-01",
+"archived": false,
+"license": "NOASSERTION",
+"about": "Robust Eye Movement Detection for Natural Viewing"
+},
+"HARPLab/DReyeVR": {
+"status": "ok",
+"url": "https://github.com/HARPLab/DReyeVR",
+"stars": 214,
+"lang": "C++",
+"pushed": "2024-10",
+"archived": false,
+"license": "MIT",
+"about": "VR driving 🚙 + eye tracking 👀 simulator based on CARLA for driving interaction research"
+},
+"neural-data-science/NESC_3505_textbook": {
+"status": "ok",
+"url": "https://github.com/neural-data-science/NESC_3505_textbook",
+"stars": 141,
+"lang": "Jupyter Notebook",
+"pushed": "2026-12",
+"archived": false,
+"license": "NOASSERTION",
+"about": "Textbook for NESC 3505, Neural Data Science, at Dalhousie University"
+},
+"hans/nn-decoding": {
+"status": "ok",
+"url": "https://github.com/hans/nn-decoding",
+"stars": 55,
+"lang": "Jupyter Notebook",
+"pushed": "2019-10",
+"archived": false,
+"license": "MIT",
+"about": "Brain decoding/encoding with neural network language models"
+},
+"http://act-r.psy.cmu.edu/software/ {Common Lisp}": {
+"status": "URLError",
+"url": "http://act-r.psy.cmu.edu/software/"
 }
 }

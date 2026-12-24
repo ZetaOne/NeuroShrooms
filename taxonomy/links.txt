@@ -149,3 +149,53 @@ Brain Imaging Data Structure ~ fMRI analysis : standard input
 Pose estimation ~ Musculoskeletal models : drives biomechanics
 Deep brain stimulation models ~ Parkinson's disease models : main target
 Closed-loop neuromodulation ~ Seizure detection and prediction : trigger signal
+
+# wider neuroscience
+Volume segmentation and synapse detection ~ Electron microscopy reconstruction : the main processing step
+Volume segmentation and synapse detection ~ Deep learning segmentation of microscopy : same networks
+Connectome viewers ~ Neuron and connectome rendering : exploring and presenting wiring
+Connectome queries and motif search ~ Network motif analysis : motifs in real wiring
+Neuron matching across datasets ~ Morphology reconstruction and analysis : matching by shape
+Fly connectome tools ~ Whole-organism circuit models : wiring for simulated flies
+C. elegans connectome tools ~ Whole-organism circuit models : wiring for simulated worms
+Structural connectome pipelines ~ Whole-brain network models : supplies the coupling matrix
+Structural connectome pipelines ~ Diffusion tractography : built on tractography
+Extracellular acquisition systems ~ Spike sorting : raw data for sorting
+Probe planning and channel maps ~ Probe track reconstruction : plan before, verify after
+Patch-clamp acquisition ~ Intracellular recording analysis : recording and analysis
+EEG acquisition hardware ~ Brain-computer interfaces : signal source
+Data streaming and synchronisation ~ Neurofeedback and real-time EEG : keeps devices in step
+Miniscopes ~ Cell segmentation : one-photon movies need demixing
+Multi-electrode array analysis ~ Organoid and cultured network models : how cultures are recorded
+Denoising and restoration ~ Widefield and voltage imaging analysis : voltage signals are noisy
+Light-sheet processing ~ Whole-brain clearing pipelines : images cleared brains
+Large image formats ~ Connectome viewers : storage behind the viewers
+Video tracking ~ Pose estimation : position versus body parts
+Vocalisation analysis ~ Songbird learning models : measures the song
+Operant and task control hardware ~ Psychophysics : runs animal psychophysics
+Eye tracking and pupillometry ~ Vestibular and oculomotor models : measures eye movement
+Wearable activity and actigraphy ~ Hypothalamic and circadian models : daily rhythm data
+Virtual reality for animals and humans ~ Spatial navigation models : navigation under control
+Opsin models and simulation ~ Ion channel models : opsins are light-gated channels
+Light delivery and optostimulation hardware ~ Optogenetic perturbation modelling : produces the perturbation
+Holographic and patterned stimulation ~ Connectivity inference from activity : tests single-cell influence
+Electrical stimulation hardware ~ Activating function and axon recruitment : what the pulses do
+Section registration ~ Image registration and normalisation : same problem at two scales
+Brain atlases and coordinate frameworks ~ Brain parcellation and atlases : animal and human atlases
+Cell counting in sections ~ Deep learning segmentation of microscopy : automated counting
+Single-cell transcriptomics pipelines ~ Transcriptomic and cell-type analysis : raw reads to cell types
+Spatial transcriptomics ~ Brain atlases and coordinate frameworks : gene maps in atlas space
+Gene expression and brain maps ~ PET and molecular imaging models : genes and receptor maps
+Protein structure and ion channel tools ~ Markov channel models : structure informs gating states
+Imaging genetics and GWAS ~ Brain-wide association and predictive modelling : genes and brain traits
+Trajectory and RNA velocity ~ Neurogenesis models : follows cells as they develop
+Magnetic resonance spectroscopy ~ Astrocyte-neuron lactate shuttle : measures metabolites in vivo
+Perfusion and vascular imaging ~ Neurovascular coupling : measures the blood response
+Image reconstruction from brain activity ~ Diffusion models : generate the images
+Naturalistic and deep-sampled datasets ~ Voxelwise encoding models : data to fit them
+EEG deep learning ~ Convolutional neural network : common architecture
+Sleep analysis tools ~ Sleep-wake regulation models : data and theory
+fNIRS analysis ~ Haemodynamic response modelling : same blood signal
+Hyperscanning ~ Social and multi-agent models : two brains interacting
+Neurological lesion and stroke mapping ~ Stroke and brain tumour models : lesions observed and simulated
+Spike and raster visualisation ~ Nonlinear manifold learning : ordering neurons reveals structure

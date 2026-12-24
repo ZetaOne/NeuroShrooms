@@ -954,3 +954,78 @@ G-Node/gin-cli | GIN | Laboratory data management; DANDI and OpenNeuro | Researc
 neuroinformatics-unit/datashuttle | datashuttle | Laboratory data management | Manages project folders
 neurobagel/api | Neurobagel | Ontologies and knowledge graphs; DANDI and OpenNeuro | Federated cohort search
 JaneliaSciComp/bigstream | BigStream | Image registration and normalisation; Light-sheet processing | Registers huge volumes
+
+# ===== third batch (found through GitHub topic searches) =====
+m-beau/NeuroPyxels | NeuroPyxels | Spike and raster visualisation; Cross-correlation connectivity; Interspike interval analysis | Neuropixels analysis and plotting
+AllenInstitute/ecephys_spike_sorting | Allen ecephys pipeline | Sorting quality metrics; Spike sorting | Extracellular processing modules
+jniediek/combinato | Combinato | Spike detection and waveform clustering; Intracranial EEG and electrode localisation | Spike sorting for human recordings
+cwindolf/dartsort | DARTsort | Drift and motion correction for probes; Spike sorting | Modular spike sorter
+mhhennig/HS2 | HerdingSpikes2 | Multi-electrode array analysis; Spike detection and waveform clustering | Sorting for dense arrays
+int-brain-lab/mtscomp | mtscomp | File format readers | Lossless compression of recordings
+olafdimigen/eye-eeg | EYE-EEG | Eye tracking and pupillometry; Artifact removal | Combines eye tracking and EEG
+sandervanbree/braintime | Brain Time Toolbox | Trial alignment and time warping | Warps recordings to brain rhythms
+delvendahl/miniML | miniML | Intracellular recording analysis; Vesicle release models | Detects synaptic events by deep learning
+schmidtfa/pyrasa | PyRASA | Aperiodic component analysis | Separates rhythms by resampling
+GazzolaLab/MiV-OS | MiV-OS | Multi-electrode array analysis | Electrode array analysis pipeline
+Symphony-DAS/symphony-matlab | Symphony | Patch-clamp acquisition | Data acquisition in MATLAB
+INCF/neuroshapes | Neuroshapes | Data standards; Ontologies and knowledge graphs | Schemas for neuroscience data
+fraunhoferportugal/tsfel | TSFEL | EMG and peripheral physiology | Time series feature extraction
+JanCBrammer/biopeaks | biopeaks | EMG and peripheral physiology | Heart, pulse and breathing signals
+kitschpatrol/brain | Brain | EEG acquisition hardware | Arduino library for NeuroSky headsets
+DominiqueMakowski/OpenMuse | OpenMuse | EEG acquisition hardware; fNIRS analysis | Records Muse S Athena signals
+DeepBCI/Deep-BCI | Deep BCI | Brain-computer interfaces; EEG deep learning | Deep learning BCI software
+pwstegman/bci.js | bci.js | Brain-computer interfaces | EEG processing in JavaScript
+akaraspt/tinysleepnet | TinySleepNet | Sleep staging | Lightweight sleep staging
+ufvceiec/EEGRAPH | EEGraph | Functional connectivity; Coherence and phase locking value | Turns EEG into graphs
+gifale95/eeg_encoding | EEG encoding | Encoding models from deep networks | Predicts EEG responses to images
+neurotuning/GEDAI-master | GEDAI | Artifact removal | EEG denoising for EEGLAB
+LukeTheHecker/esinet | esinet | Source localization | Neural-network EEG source imaging
+sccn/SIFT | SIFT | Granger causality; Transfer entropy | Source information flow for EEGLAB
+AaltoImagingLanguage/conpy | ConPy | Beamforming; Envelope correlation | Power mapping and connectivity
+neurofractal/PACmeg | PACmeg | Phase-amplitude coupling | Phase-amplitude coupling for MEG
+sampsapursiainen/zeffiro_interface | Zeffiro | EEG and MEG head models; Source localization | Finite-element forward and inverse modelling
+dlopezg/mvpalab | MVPAlab | Classification decoding | M/EEG decoding in MATLAB
+brain-modelling-group/neural-flows | neural-flows | Travelling waves | Finds waves in brain activity
+mne-rt-org/mne-rt | MNE-RT | Neurofeedback and real-time EEG | Real-time M/EEG processing
+mne-tools/mne-cpp | MNE-CPP | Neurofeedback and real-time EEG; Source localization | Real-time M/EEG in C++
+cibr-jyu/meggie | Meggie | EEG and signal browsers | Graphical M/EEG analysis
+JuliaHealth/NeuroAnalyzer.jl | NeuroAnalyzer.jl | Spectral analysis; Filtering and preprocessing | Neurophysiology in Julia
+gongzix/NeuroClips | NeuroClips | Image reconstruction from brain activity | Video from fMRI
+weihaox/UMBRAE | UMBRAE | Image reconstruction from brain activity | Multimodal brain decoding
+NeuroVault/NeuroVault | NeuroVault | Neuroimaging meta-analysis; DANDI and OpenNeuro | Archive of statistical maps
+bioimagesuiteweb/bisweb | BioImage Suite Web | Web-based brain viewers; Image registration and normalisation | Browser image analysis
+JuliaNeuroscience/NIfTI.jl | NIfTI.jl | File format readers | NIfTI files in Julia
+gifale95/BERG | BERG | Encoding models from deep networks; Voxelwise encoding models | Generates simulated brain responses
+DCAN-Labs/abcd-hcp-pipeline | ABCD-HCP pipeline | fMRI preprocessing | Developmental fMRI processing
+rmldj/hcp-utils | hcp-utils | Brain parcellation and atlases; Publication brain plots | Tools for HCP surface data
+ColeLab/ActflowToolbox | Actflow Toolbox | Functional connectivity; Structure-function coupling models | Activity flow modelling
+ColeLab/ColeAnticevicNetPartition | Cole-Anticevic networks | Brain parcellation and atlases | Whole-brain network partition
+feilong/brainplotlib | brainplotlib | Publication brain plots | Plots cortical surfaces
+markallenthornton/MatlabTFCE | MatlabTFCE | Permutation and cluster statistics | Cluster enhancement for fMRI
+IBT-FMI/SAMRI | SAMRI | Rodent and primate MRI | Small animal MRI
+bids-apps/rsHRF | rsHRF | Haemodynamic response modelling | HRF from resting-state fMRI
+trendscenter/fit | FIT | Independent component analysis | Multimodal data fusion
+nipreps/nibabies | NiBabies | fMRI preprocessing | Infant fMRI preprocessing
+MASILab/SynBOLD-DisCo | SynBOLD-DisCo | MRI denoising and artefact correction | Distortion correction without field maps
+templateflow/templateflow | TemplateFlow | Brain atlases and coordinate frameworks | Archive of brain templates
+jcreinhold/intensity-normalization | intensity-normalization | Harmonisation across sites | Normalises MR intensities
+wwu-mmll/deepmriprep | deepmriprep | Structural imaging analysis; Voxel-based morphometry | Neural-network MRI preprocessing
+wwu-mmll/deepbet | deepbet | Brain extraction and segmentation | Fast brain extraction
+volBrain-net/AssemblyNet | AssemblyNet | Brain extraction and segmentation | Whole-brain MRI segmentation
+CoBrALab/MAGeTbrain | MAGeT Brain | Brain extraction and segmentation | Multi-atlas segmentation
+braindynamicslab/dyneusr | DyNeuSR | Topological data analysis; Dynamic functional connectivity | Mapper graphs of brain dynamics
+egyptdj/stagin | STAGIN | Graph neural networks; Dynamic functional connectivity | Dynamic brain graph learning
+ReproNim/neurodocker | Neurodocker | Reproducible workflows | Builds neuroimaging containers
+bids-standard/bids-matlab | bids-matlab | Brain Imaging Data Structure | BIDS tools for MATLAB
+brainlife/ezbids | ezBIDS | DICOM conversion and organisation | Web-based BIDS conversion
+SlicerDMRI/SlicerDMRI | SlicerDMRI | Diffusion tractography | Diffusion MRI in 3D Slicer
+BlueBrain/BioExplorer | BioExplorer | Simulation visualisation | Visualises biological data
+NeuroMorph-EPFL/NeuroMorph | NeuroMorph | Neuron and connectome rendering; Dendritic spine models | Mesh analysis in Blender
+antoinelame/GazeTracking | GazeTracking | Eye tracking and pupillometry | Webcam gaze tracking
+ck-zhang/EyeTrax | EyeTrax | Eye tracking and pupillometry | Webcam gaze estimation
+pymovements/pymovements | pymovements | Eye tracking and pupillometry | Processes eye movement data
+openPupil/Open-PupilEXT | PupilEXT | Eye tracking and pupillometry | Pupillometry platform
+psychoinformatics-de/remodnav | REMoDNaV | Eye tracking and pupillometry | Classifies eye movements
+HARPLab/DReyeVR | DReyeVR | Virtual reality for animals and humans; Eye tracking and pupillometry | Driving simulator with eye tracking
+neural-data-science/NESC_3505_textbook | Neural Data Science textbook | Courses and textbooks | Open course textbook
+hans/nn-decoding | nn-decoding | Language model brain alignment | Brain decoding with language models
