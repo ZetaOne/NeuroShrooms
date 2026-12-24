@@ -1,0 +1,669 @@
+# NeuroShrooms taxonomy. Two spaces = one level deeper.
+# Line format:  Name [alias; alias] : short note      (aliases and note are optional; names must be unique)
+Single-neuron models : How one cell turns input into spikes
+  Conductance-based models [biophysical neuron models] : Membrane voltage driven by explicit ion currents
+    Soliton model of the action potential : Alternative view of the spike as a mechanical wave
+    Hodgkin-Huxley model [HH; Hodgkin and Huxley] : The 1952 squid axon model; four coupled ODEs
+    Morris-Lecar model : Two-variable calcium/potassium model from barnacle muscle
+    Connor-Stevens model [A-type current] : Adds an A-current, giving type I firing
+    Traub-Miles model : Hippocampal pyramidal cell currents
+    Wang-Buzsaki model : Fast-spiking interneuron used for gamma rhythms
+    Pinsky-Rinzel model : Two-compartment CA3 burster
+    Thalamocortical relay cell model [rebound firing; T-type calcium] : Rebound bursts through T-type calcium current
+    Stomatogastric neuron models : Lobster and crab pattern-generator cells
+  Ion channel models [ion channel kinetics] : Gating of single channels and channel populations
+    Gating-variable kinetics [activation; inactivation]
+    Markov channel models [Markov-type model] : Discrete channel states with transition rates
+    Stochastic channel gating [channel noise; Langevin process] : Noise from finite channel numbers
+    Goldman-Hodgkin-Katz equations [GHK; Nernst potential; reversal potential]
+    Calcium-activated channels [BK; SK]
+    HCN and persistent currents [Ih; persistent sodium]
+    Channel temperature scaling [Q10; temperature]
+  Reduced spiking models [simplified models] : Two or three variables, same qualitative firing
+    FitzHugh-Nagumo model [FHN]
+    Hindmarsh-Rose model : Three variables, produces bursting and chaos
+    Izhikevich model : Two variables plus reset; wide range of firing patterns
+    Theta model [Ermentrout-Kopell canonical model] : Canonical form of type I excitability
+    Rulkov map [map-based neurons] : Discrete-time bursting neuron
+  Integrate-and-fire models [IF]
+    Leaky integrate-and-fire [LIF]
+    Quadratic integrate-and-fire [QIF]
+    Exponential integrate-and-fire [EIF]
+    Adaptive exponential integrate-and-fire [AdEx]
+    Integrate-and-fire-or-burst : Adds a T-type calcium current for thalamic bursts
+    Generalized integrate-and-fire [GIF; GLIF]
+    Resonate-and-fire
+    Conductance-based integrate-and-fire
+    Spike response model [SRM] : Integrate-and-fire written with response kernels
+  Stochastic neuron models
+    Escape-rate models [escape noise; soft threshold]
+    Diffusive noise models [Ornstein-Uhlenbeck; synaptic noise; colored noise]
+    Galves-Locherbach model : Interacting chains with memory of variable length
+    Renewal process neurons
+    Stochastic resonance
+  Abstract neuron units
+    McCulloch-Pitts neuron [binary neuron; threshold unit]
+    Firing-rate unit [rate-coding model neurons; f-I curve]
+    Binding neuron
+    Tempotron : Neuron that learns spike-timing decisions
+  Compartmental and dendritic models [detailed neuronal models] : Neurons with spatial extent
+    Cable theory [electrotonus; cable equation; Rall model]
+    Multi-compartment models [morphologically detailed neurons]
+    Active dendrites [dendritic action potentials; dendritic spikes; NMDA spikes]
+    Dendritic integration [synaptic integration; coincidence detection; soma-dendrite cross-talk]
+    Two-layer neuron model : Dendritic branches as hidden units
+    Dendritic bistability [plateau potentials; synaptic amplification]
+    Dendritic spine models
+    Axon models [myelinated axon; double cable; saltatory conduction; conduction failure]
+    Backpropagating action potentials [neural backpropagation]
+    Synthetic morphology generation [neurite growth; dendritic geometry]
+    Morphology reconstruction and analysis [Sholl analysis; neuron tracing]
+  Intrinsic firing behaviour [excitability]
+    Type I and type II excitability
+    Bursting models [parabolic bursting; square-wave bursting]
+    Spike-frequency adaptation
+    Subthreshold resonance [impedance]
+    Pacemaking models [pacemaking mechanism]
+    Neuronal degeneracy [conductance distributions; intrinsic homeostasis] : Many parameter sets, same behaviour
+Synapses and cell signalling : Transmission, chemistry and energy below the level of the spike
+  Synaptic transmission models
+    Current-based synapse
+    Conductance-based synapse
+    Alpha and double-exponential synapse [postsynaptic potentials]
+    Receptor kinetic models [AMPA; NMDA; GABA receptor]
+    Vesicle release models [quantal analysis; stochastic release; probabilistic synapse]
+    Gap junctions [electrical synapse; electrotonic coupling]
+    Shunting inhibition
+    Autapse
+  Short-term plasticity [short-term synaptic plasticity; facilitation; synaptic depression; post-tetanic potentiation]
+    Tsodyks-Markram model
+    Synaptic theory of working memory
+  Intracellular signalling [signaling pathways]
+    Calcium dynamics [calcium waves; calcium buffering]
+    CaMKII bistable switch
+    G-protein and second-messenger cascades [G-protein coupled; CREB]
+    Reaction-diffusion modelling
+    Stochastic chemical kinetics [Gillespie algorithm; stochastic simulation]
+    Monte Carlo particle simulation
+    Molecular dynamics of channels
+    Gene regulatory network models
+  Neuromodulation models [neuromodulation]
+    Dopamine signalling models
+    Acetylcholine and noradrenaline models
+    Serotonin models
+    Volume transmission [neurotransmitter dynamics]
+  Glia and extracellular space
+    Astrocyte models [tripartite synapse]
+    Ion concentration dynamics [potassium buffering; chloride regulation; sodium pump; dynamic extracellular concentrations]
+    Electrodiffusion [Poisson-Nernst-Planck]
+    Ephaptic coupling
+    Cell volume dynamics [cellular volume dynamics]
+  Brain energetics [energy consumption]
+    ATP cost of spiking
+    Astrocyte-neuron lactate shuttle
+    Neurovascular coupling
+Plasticity and learning rules : How connections change with activity
+  Hebbian learning [Hebbian plasticity; Hebb rule]
+    Covariance rule
+    Oja's rule
+    Sanger's rule [generalized Hebbian algorithm]
+    BCM theory [Bienenstock-Cooper-Munro]
+    Anti-Hebbian learning
+  Spike-timing-dependent plasticity [STDP; long-term synaptic plasticity]
+    Pair-based STDP
+    Triplet STDP
+    Voltage-based plasticity [Clopath rule]
+    Calcium-based plasticity [Graupner-Brunel; Shouval model]
+    Inhibitory plasticity [iSTDP; Vogels-Sprekeler]
+    Delay learning [delay plasticity]
+  Three-factor learning rules [neo-Hebbian learning]
+    Reward-modulated STDP [R-STDP]
+    Eligibility traces
+    Behavioural time-scale plasticity [BTSP]
+  Homeostatic plasticity [homeostasis]
+    Synaptic scaling
+    Intrinsic plasticity
+    Metaplasticity
+  Structural plasticity
+    Synaptogenesis and pruning
+    Neurogenesis models [neurogenesis]
+    Activity-dependent development [retinal waves; ocular dominance]
+  Memory consolidation models
+    Synaptic tagging and capture
+    Cascade model of synaptic memory [Fusi model]
+    Systems consolidation
+    Sleep replay models [memory maintenance]
+  Unsupervised learning models [unsupervised learning]
+    Competitive learning
+    Self-organizing map [Kohonen network; SOM]
+    Independent component learning [infomax; ICA learning]
+    Sparse coding learning
+    Slow feature analysis
+  Biologically plausible credit assignment
+    Feedback alignment
+    Target propagation
+    Equilibrium propagation
+    Contrastive Hebbian learning
+    Dendritic error learning [burstprop; segregated dendrites]
+    Predictive coding learning
+    e-prop [eligibility propagation]
+    Forward-forward algorithm
+    Perturbation learning [node perturbation; weight perturbation]
+Spiking networks and circuits : Many spiking neurons wired together
+  Spiking neural networks [SNN; spiking network; network models]
+    Balanced networks [E-I balance; excitation-inhibition balance]
+    Brunel network : Sparse random LIF network with four activity states
+    Asynchronous irregular state [high-conductance state]
+    Clustered networks [metastability]
+    Synfire chains
+    Polychronization
+    Tightly balanced spike coding networks [efficient balanced networks]
+    Chaotic balanced dynamics
+  Network rhythms [brain rhythms; oscillations]
+    PING and ING gamma [gamma oscillations; pyramidal-interneuron gamma]
+    Theta rhythm models [theta oscillations]
+    Theta-gamma coding [theta-gamma coupling; phase precession]
+    Beta oscillation models [beta oscillations]
+    Sharp-wave ripple models
+    Sleep spindle and slow oscillation models [spindles; up and down states]
+    Communication through coherence
+  Canonical microcircuits
+    Cortical column models [laminar connectivity; cortical microcircuit; Potjans-Diesmann]
+    Winner-take-all circuits [winner-take-all; lateral inhibition]
+    Divisive normalization [contrast-gain control]
+    Feedforward and feedback inhibition motifs
+    Disinhibitory interneuron circuits [PV SST VIP]
+    Stabilized supralinear network [SSN; inhibition-stabilized network]
+  Region-specific circuit models
+    Hippocampal circuit models [CA1; CA3; pattern separation; dentate gyrus]
+    Cerebellar models [Marr-Albus-Ito; cerebellar model articulation controller; eyeblink conditioning]
+    Basal ganglia models [action selection; go/no-go pathways]
+    Thalamocortical models
+    Prefrontal circuit models [PBWM]
+    Amygdala and fear circuits
+    Hypothalamic and circadian models [circadian rhythms; suprachiasmatic nucleus]
+    Sleep-wake regulation models [sleep-wake transition; two-process model; flip-flop switch]
+    Spinal cord models
+    Brainstem respiratory models [respiratory control; pre-Botzinger complex]
+    Whole-organism circuit models [C. elegans; Drosophila; invertebrate; connectome-constrained models]
+  Training spiking networks
+    Surrogate gradient learning
+    ANN-to-SNN conversion
+    SpikeProp and exact gradients [EventProp]
+    FORCE training of spiking networks
+    Neural engineering framework [NEF; semantic pointers]
+    Spiking transformers
+  Liquid state machine [LSM]
+Population and field models : Averages over many neurons
+  Neural mass models
+    Wilson-Cowan model
+    Jansen-Rit model : Cortical column mass model for evoked potentials
+    Wendling model : Jansen-Rit extended for epileptic activity
+    Lopes da Silva alpha model
+    Wong-Wang reduced model [dynamic mean-field model]
+    Liley model
+    Larter-Breakspear model
+    Next-generation neural mass models [Montbrio-Pazo-Roxin; exact mean-field]
+  Neural field models [neural field theory]
+    Amari model [Mexican-hat coupling]
+    Dynamic field theory [DFT]
+    Travelling waves [cortical waves; spreading activity]
+    Bump solutions
+    Geometric visual hallucination models [hallucinations; pattern formation]
+    Corticothalamic field model [Robinson model]
+  Mean-field theory
+    Fokker-Planck population density [population density methods]
+    Refractory density approach [conductance-based refractory density]
+    Self-consistent mean-field for LIF networks [Siegert formula]
+    Dynamical mean-field theory [DMFT; path integral methods]
+    Finite-size fluctuations [mesoscopic models]
+    Linear response theory
+    Ott-Antonsen reduction
+  Coupled oscillator networks [synchronization]
+    Kuramoto model
+    Stuart-Landau network [Hopf whole-brain model]
+    Phase oscillator networks [weakly coupled oscillators]
+    Chimera states
+  Criticality and avalanches [self-organized criticality]
+    Neuronal avalanches [branching process]
+    Greenberg-Hastings and cellular automaton models [Boolean network]
+Recurrent and attractor networks : Memory and computation from feedback
+  Attractor networks [attractor neural network]
+    Hopfield network [associative memory; storage/recall; content-addressable memory]
+    Modern Hopfield network [dense associative memory]
+    Continuous attractor network [CANN; line attractor]
+    Ring attractor [head direction cells]
+    Grid cell attractor models [grid cell; toroidal attractor]
+    Point attractor working memory [persistent activity; working memory]
+    Bidirectional associative memory [BAM]
+    Sequence attractors [temporal pattern generation; heteroclinic channels]
+    Sparse distributed memory [Kanerva memory]
+  Energy-based networks
+    Boltzmann machine
+    Restricted Boltzmann machine [RBM; deep belief network]
+    Ising model of neural activity [pairwise maximum entropy; maximum entropy models]
+    Helmholtz machine [wake-sleep algorithm]
+    Spin-glass theory of networks [replica method; memory capacity]
+  Recurrent neural networks [RNN]
+    Vanilla rate RNN [continuous-time RNN; CTRNN]
+    Elman and Jordan networks
+    Long short-term memory [LSTM]
+    Gated recurrent unit [GRU]
+    Low-rank RNN
+    Dale's law RNN [excitatory-inhibitory RNN]
+    Task-trained RNN [NeuroGym tasks]
+    Data-constrained RNN [CURBD; FORCE-fitted RNN]
+    Liquid time-constant network [liquid neural network]
+    State-space sequence models [S4; Mamba]
+    Neural ordinary differential equations [neural ODE]
+  Reservoir computing
+    Echo state network [ESN]
+    FORCE learning
+    Next-generation reservoir computing
+  Random network dynamics
+    Sompolinsky chaos [chaos in random networks; edge of chaos]
+    Non-normal amplification [balanced amplification]
+    Threshold-linear networks [CTLN; combinatorial threshold-linear networks]
+  RNN analysis methods
+    Fixed-point analysis of RNNs
+    Backpropagation through time [BPTT]
+    Lyapunov spectrum analysis of RNNs
+Deep learning and NeuroAI : Artificial networks as models of brains, and tools for them
+  Feedforward networks
+    Perceptron
+    Adaline and delta rule
+    Multilayer perceptron [MLP; connectionism]
+    Radial basis function network
+    Backpropagation
+  Convolutional and vision networks
+    Convolutional neural network [CNN]
+    Neocognitron and HMAX
+    Residual and recurrent vision networks [CORnet]
+    Topographic neural networks [TDANN]
+  Generative models
+    Autoencoder
+    Variational autoencoder [VAE]
+    Generative adversarial network [GAN]
+    Diffusion models
+    Normalizing flows
+  Attention and language models
+    Transformer [self-attention]
+    Language model brain alignment
+    Large brain-signal foundation models [neural foundation models]
+  Graph neural networks [GNN]
+  Self-supervised and contrastive learning
+  Continual learning [elastic weight consolidation; catastrophic forgetting]
+  Meta-learning [learning to learn; prefrontal meta-RL]
+  Deep reinforcement learning [DQN; actor-critic networks]
+    World models [Dreamer; successor world models]
+  Evolutionary and neuroevolution methods [NEAT; genetic algorithm; evolution]
+  Complementary learning systems [CLS]
+  Neuro-symbolic and vector architectures [hyperdimensional computing; vector symbolic architecture]
+  Model-brain comparison
+    Encoding models from deep networks [Brain-Score]
+    Representational similarity analysis [RSA]
+    Centered kernel alignment [CKA; Procrustes; shape metrics]
+    Mechanistic interpretability [ablation; probing; sparse autoencoder features]
+    Digital twins of cortex [inception loops; most exciting inputs]
+Neural coding and information : What spikes say, and how to read them
+  Coding schemes [neural coding; sensory coding]
+    Rate coding
+    Temporal coding [latency coding; spike-timing code; phase coding]
+    Population coding [population vector; tuning curves]
+    Probabilistic population codes [PPC]
+    Neural sampling hypothesis
+    Mixed selectivity [high-dimensional representations]
+    Sparse coding [overcomplete basis]
+    Predictive coding [prediction error]
+    Efficient coding [redundancy reduction; whitening]
+  Encoding models
+    Spike-triggered average [STA; reverse correlation]
+    Spike-triggered covariance [STC]
+    Linear-nonlinear-Poisson model [LNP; receptive field]
+    Generalized linear model [GLM; point process GLM]
+    Generalized quadratic and subunit models [GQM; NIM]
+    Maximally informative dimensions [MID]
+    Spectrotemporal receptive field [STRF; temporal response function]
+    Deep encoding models
+    Gaussian process tuning models
+  Decoding [neural decoding; brain reading]
+    Bayesian decoding [maximum a posteriori decoding; place decoding]
+    Linear decoders [optimal linear estimator; Wiener filter]
+    Kalman filter decoding [unscented Kalman filter]
+    Classification decoding [SVM; multivariate pattern analysis; MVPA; LDA]
+    Deep learning decoders
+    Replay detection
+  Information theory [information transfer]
+    Entropy and mutual information estimation
+    Fisher information [linear Fisher information]
+    Transfer entropy [directed information]
+    Partial information decomposition [PID; synergy and redundancy]
+    Rate-distortion and information bottleneck
+    Integrated information theory [IIT; phi]
+  Spike train statistics
+    Poisson and point process models [Hawkes process; Cox process]
+    Interspike interval analysis [ISI; coefficient of variation; Fano factor]
+    Peristimulus time histogram [PSTH; rate estimation]
+    Spike train distance metrics [Victor-Purpura; van Rossum distance; ISI-distance; SPIKE-distance]
+    Noise correlations [cross-correlogram; spike count correlation]
+    Spike pattern detection [unitary events; SPADE; cell assembly detection]
+    Time-rescaling goodness of fit
+Cognition, behaviour and decision models : Algorithms the mind may run
+  Evidence accumulation models [decision making; sequential sampling]
+    Drift-diffusion model [DDM]
+    Linear ballistic accumulator [LBA]
+    Race and leaky competing accumulator models [LCA]
+    Attractor decision model
+    Collapsing bounds and urgency models
+    Hierarchical Bayesian DDM [HDDM]
+  Reinforcement learning [reward signals]
+    Rescorla-Wagner model
+    Temporal-difference learning [TD; reward prediction error]
+    Q-learning and SARSA
+    Actor-critic models
+    PVLV model : Pavlovian alternative to temporal-difference learning
+    Model-based and model-free control [two-step task; Dyna]
+    Successor representation
+    Distributional reinforcement learning
+    Hierarchical reinforcement learning [options framework]
+    Multi-armed bandits [exploration-exploitation; Thompson sampling; UCB]
+    Pearce-Hall and associability models
+    Inverse reinforcement learning
+  Bayesian cognition [Bayesian brain; Bayesian decisions; Bayesian approaches to brain function]
+    Bayesian observer models [ideal observer]
+    Cue combination
+    Causal inference in perception
+    Hierarchical Gaussian filter [HGF]
+    Active inference [free energy principle]
+    Resource rationality
+    Structure learning and nonparametric models [Chinese restaurant process]
+  Psychophysics
+    Signal detection theory [d-prime; ROC]
+    Psychometric function fitting
+    Adaptive staircases [QUEST; psi method]
+  Memory and attention models
+    Temporal context model [retrieved context]
+    Working memory resource models [slots and resources]
+    Saliency map models [Itti-Koch]
+    Feature-similarity gain and normalization model of attention
+  Cognitive architectures
+    ACT-R
+    Soar
+    Leabra and Emergent
+    Semantic pointer architecture [Spaun]
+    Global workspace models [Dehaene-Changeux; consciousness]
+  Categorization models [exemplar model; prototype model; perceptual categories]
+  Interval timing models [pacemaker-accumulator; scalar timing; duration selectivity]
+  Language and speech models [DIVA model; neurocomputational speech processing]
+  Contextual and top-down modulation models [context integration; top-down input]
+  Social and multi-agent models [theory of mind; game theory]
+  Behavioural quantification [computational ethology]
+    Pose estimation [markerless tracking]
+    Behavioural segmentation [MoSeq; motif discovery]
+    State-dependent behaviour models [GLM-HMM]
+Sensory, motor and spatial systems : Models of particular brain functions
+  Vision models [vision]
+    Retina models [ganglion cell; centre-surround; difference of Gaussians]
+    Gabor and simple cell models [orientation selectivity]
+    Energy model of complex cells [binocular energy model; stereopsis; disparity estimation]
+    Motion detection models [Reichardt detector; direction selectivity; Barlow-Levick]
+    Orientation tuning ring model
+    Colour vision models [color selectivity]
+    Looming and optic flow models
+  Auditory models [audition]
+    Cochlea models [basilar membrane; hair cell; gammatone filterbank]
+    Sound localization models [Jeffress model; interaural time difference]
+    Pitch and scene analysis models [envelope synthesis]
+  Olfaction and taste models [olfaction; mushroom body; olfactory bulb]
+  Somatosensation models [touch; whisking; barrel cortex]
+  Pain processing models [nociception; gate control]
+  Vestibular and oculomotor models [vestibular; optokinetic response; saccade generation; neural integrator]
+  Multisensory integration models
+  Motor control models [motor control]
+    Optimal feedback control [LQG; optimal control]
+    Internal forward and inverse models [MOSAIC]
+    Motor adaptation state-space models
+    Dynamic movement primitives
+    Musculoskeletal models [muscle model; Hill muscle]
+    Equilibrium point hypothesis
+    Cortical dynamics of reaching [preparatory activity]
+  Central pattern generators [CPG; posture and locomotion; half-centre oscillator]
+  Neuromechanical simulation [neurorobotics; embodied simulation; virtual rodent]
+  Spatial navigation models [spatial navigation]
+    Place cell models [place cell/field]
+    Path integration models
+    Oscillatory interference model [phase interference]
+    Tolman-Eichenbaum machine [cognitive map]
+    Insect navigation models [central complex]
+  Songbird learning models [sequence learning]
+Dynamical systems and mathematics : The maths underneath
+  Phase plane analysis [nullclines]
+  Bifurcation analysis [bifurcation; Hopf bifurcation; saddle-node; SNIC]
+    Numerical continuation [AUTO; codimension-two bifurcations]
+  Linear stability analysis [eigenvalues; Jacobian]
+  Phase reduction [phase response curves; PRC; isochrons]
+  Slow-fast analysis [geometric singular perturbation; mixed mode; canards]
+  Chaos and Lyapunov exponents [strange attractors]
+  Limit cycles and entrainment [locking; Arnold tongues]
+  Delay differential equations [delay]
+  Stochastic differential equations [Langevin; Kesten process]
+  Partial differential equations in neuroscience
+  Metastability and multistability [switching; heteroclinic cycles; behavioral switching]
+  Statistical physics of networks
+  Topological data analysis [persistent homology; Betti numbers]
+  Graph theory [network science]
+    Small-world and rich-club analysis
+    Community detection [modularity]
+    Network motif analysis
+  Network control theory [controllability]
+  Data-driven dynamics discovery
+    SINDy [sparse identification of nonlinear dynamics]
+    Dynamic mode decomposition [DMD; Koopman operator]
+    Delay embedding [Takens theorem; attractor reconstruction]
+    Universal and physics-informed networks [PINN; UDE]
+Neural data analysis : From raw recordings to structure
+  Spike sorting
+    Spike detection and waveform clustering
+    Template matching sorting [Kilosort]
+    Drift and motion correction for probes
+    Sorting quality metrics
+    Cell-type classification from waveforms
+  Calcium and voltage imaging analysis
+    Imaging motion correction
+    Cell segmentation [ROI extraction; CNMF]
+    Spike inference from calcium [deconvolution]
+    Widefield and voltage imaging analysis
+    Fibre photometry analysis
+  Intracellular recording analysis [patch clamp; conductance estimation; electrophysiology features]
+  Dimensionality reduction
+    Principal component analysis [PCA]
+    Factor analysis [FA; shared variability]
+    Demixed PCA [dPCA; targeted dimensionality reduction]
+    jPCA and rotational dynamics
+    Tensor component analysis [TCA; tensor decomposition]
+    Non-negative matrix factorization [NMF; seqNMF]
+    Independent component analysis [ICA]
+    Nonlinear manifold learning [t-SNE; UMAP; Isomap]
+    Contrastive latent embedding [CEBRA]
+    Canonical correlation analysis [CCA; reduced-rank regression; communication subspace]
+    Intrinsic dimensionality estimation [participation ratio]
+  Latent variable dynamics models [neural manifold; hidden dynamics]
+    Gaussian process factor analysis [GPFA]
+    Linear dynamical systems [LDS; Kalman filter]
+    Switching linear dynamical systems [SLDS; rSLDS]
+    Hidden Markov models [HMM]
+    LFADS [latent factor analysis via dynamical systems]
+    Neural data transformers [NDT; POYO]
+  Connectivity inference from activity
+    Granger causality
+    Functional coupling GLM
+    Cross-correlation connectivity
+    Causal discovery and perturbation [network causality; instrumental variables]
+    Optogenetic perturbation modelling
+  Trial alignment and time warping
+  Tuning and statistical testing
+    Permutation and cluster statistics
+    Mixed-effects models [hierarchical models]
+    Bayesian model comparison
+    Shuffle and surrogate data methods
+  Transcriptomic and cell-type analysis [Patch-seq; single-cell RNA; cell taxonomy]
+  Histology and atlas registration
+Signals, fields and oscillations : LFP, EEG, MEG and ECoG
+  Spectral analysis [power spectrum]
+    Fourier and multitaper methods
+    Linear systems and convolution [linear systems; signal processing]
+    Wavelet analysis [time-frequency]
+    Hilbert transform and instantaneous phase
+    Aperiodic component analysis [1/f; FOOOF; specparam]
+    Oscillatory burst detection [cycle-by-cycle]
+  Filtering and preprocessing
+    Artifact removal [artifact subspace reconstruction; ICA cleaning]
+    Line noise removal and re-referencing
+  Coupling measures
+    Coherence and phase locking value [PLV; phase lag index; PLI]
+    Phase-amplitude coupling [PAC; cross-frequency coupling]
+    Spike-field coherence [spike-phase locking]
+    Envelope correlation
+  Forward modelling of extracellular signals [extracellular fields]
+    Line-source LFP modelling [evoked LFP; current dipole]
+    Current source density analysis [CSD]
+    EEG and MEG head models [boundary element method; magnetoencephalography; lead field]
+  Source localization [inverse problem]
+    Minimum norm estimation [MNE; sLORETA]
+    Beamforming [LCMV; DICS]
+    Dipole fitting
+  Event-related analysis
+    Event-related potentials [ERP; ERF]
+    Temporal response functions for M/EEG
+    Microstate analysis
+    Steady-state evoked potentials [SSVEP; steady state topography]
+  Complexity and entropy measures [Lempel-Ziv; sample entropy; perturbational complexity]
+  Riemannian geometry for EEG [covariance classification]
+  Event detection
+    Seizure detection and prediction
+    Sleep staging
+    Ripple and high-frequency oscillation detection [HFO]
+Whole brain, connectomics and imaging : The largest scale
+  Whole-brain network models [large-scale brain models; multiscale]
+    Virtual brain modelling [TVB]
+    Structure-function coupling models
+    Personalised brain models
+    Large-scale cortical hierarchy models [timescale hierarchy]
+    Linear autoregressive whole-brain model
+    Brain eigenmode models [connectome harmonics; geometric eigenmodes]
+  Connectomics [connectome; connectivity matrix]
+    Electron microscopy reconstruction [segmentation; FlyWire; MICrONS]
+    Diffusion tractography [DTI; CSD fibre orientation]
+    Tract-tracing connectomes [mesoscale connectome]
+    Generative network models
+    Null models for brain networks
+    Connectome graph matching
+  fMRI analysis
+    fMRI preprocessing
+    General linear model for fMRI [statistical parametric mapping]
+    Haemodynamic response modelling [balloon model; HRF]
+    Population receptive field mapping [pRF]
+    Voxelwise encoding models
+    Hyperalignment [shared response model]
+    Inter-subject correlation
+  Functional connectivity
+    Seed-based and ICA networks [resting state]
+    Dynamic functional connectivity [sliding window; co-activation patterns]
+    Functional gradients [diffusion map embedding]
+    Partial correlation networks
+  Effective connectivity
+    Dynamic causal modelling [DCM]
+    Structural equation modelling
+    Psychophysiological interaction [PPI]
+  Structural imaging analysis
+    Cortical surface reconstruction
+    Voxel-based morphometry
+    Microstructure modelling [NODDI]
+    Brain parcellation and atlases [BigBrain]
+  PET and molecular imaging models [kinetic modelling; receptor maps]
+  Brain-wide association and predictive modelling [connectome-based predictive modelling; brain age]
+  Neuroimaging meta-analysis [ALE; Neurosynth]
+Disease, stimulation and neurotechnology : Models that touch patients and devices
+  Epilepsy models [epilepsy; pathophysiology]
+    Epileptor
+    Seizure propagation models
+    Depolarization block and spreading depression [spreading depolarization; migraine; anoxic depolarization]
+  Parkinson's disease models [Parkinson's; pathological beta]
+  Neurodegeneration models [Aging/Alzheimer's; Alzheimer's; Huntington's; network diffusion; prion-like spread; neurite loss]
+  Demyelination and channelopathy models [multiple sclerosis; intermittent block; erythromelalgia]
+  Stroke and brain tumour models [brain tumor; lesion simulation]
+  Neuroinflammation models [cytokine signaling; microglia]
+  Developmental disorder models [amblyopia; stuttering; dyslexia]
+  Computational psychiatry
+    Schizophrenia models [schizophrenia; aberrant salience; paranoia]
+    Depression and bipolar models [depression; major depression; bipolar disorder]
+    Addiction models [addiction; alcohol use disorder]
+    Autism models [autism spectrum disorder]
+    Anxiety and OCD models
+    Computational phenotyping
+  Anaesthesia and consciousness-state models [propofol]
+  Neuropharmacology models [drug binding; PK/PD; therapeutics]
+  Brain stimulation modelling
+    Deep brain stimulation models [DBS]
+    Transcranial magnetic stimulation models [TMS; magnetic stimulation]
+    Transcranial electrical stimulation models [tDCS; tACS]
+    Electric field simulation [finite element method; volume conduction]
+    Activating function and axon recruitment [intracortical microstimulation; peripheral nerve stimulation]
+    Closed-loop neuromodulation [adaptive DBS; biofeedback]
+    Focused ultrasound models
+  Brain-computer interfaces [BCI; neuroprosthetics]
+    Motor BCI decoders
+    Speech BCI decoders
+    P300 and motor imagery BCI
+  Sensory prostheses [cochlear implant; retinal implant]
+  Neuromorphic computing [neuromorphic hardware]
+    Digital neuromorphic chips [Loihi; SpiNNaker; TrueNorth]
+    Analog neuromorphic circuits [BrainScaleS; Neurogrid; silicon neuron]
+    Event-based vision [dynamic vision sensor]
+    Memristive synapses
+  Organoid and cultured network models [multi-electrode array; organoid intelligence]
+Simulation, fitting and infrastructure : How models get built, tuned and shared
+  Neural simulators [simulation environment]
+    Compartmental simulators [NEURON; Arbor; GENESIS]
+    Point-neuron network simulators [NEST; Brian; GeNN]
+    Differentiable simulators [Jaxley; BrainPy]
+    Rate and mass model simulators
+    Molecular and subcellular simulators [STEPS; MCell; Smoldyn]
+    Multi-simulator co-simulation [MUSIC]
+  Numerical methods
+    ODE solvers [exponential Euler; Runge-Kutta; Crank-Nicolson]
+    Event-driven simulation
+    SDE integration [Euler-Maruyama]
+    GPU and HPC simulation
+    Code generation for models
+  Parameter estimation [parameter fitting; model fitting]
+    Evolutionary optimization of neuron models [BluePyOpt; CMA-ES]
+    Gradient-based fitting
+    Bayesian optimization
+    Maximum likelihood estimation
+    Markov chain Monte Carlo [MCMC; Hamiltonian Monte Carlo]
+    Variational inference
+    Simulation-based inference [SBI; likelihood-free; approximate Bayesian computation]
+    Data assimilation [Kalman smoothing]
+    Regularization and cross-validation
+  Sensitivity and uncertainty analysis [parameter sensitivity; Sobol indices]
+  Model selection and recovery [AIC; BIC; parameter recovery; modeling practice]
+  Model description standards
+    NeuroML and LEMS
+    PyNN and simulator-independent languages [NESTML; NMODL]
+    SBML and SED-ML
+    SONATA format
+  Data standards
+    Neurodata Without Borders [NWB]
+    Brain Imaging Data Structure [BIDS]
+    Neo data model
+  Model and data repositories
+    ModelDB and Open Source Brain
+    DANDI and OpenNeuro
+    Allen Brain Observatory and atlases
+    NeuroMorpho.Org
+    Channel model databases [Channelpedia; ICGenealogy]
+  Reproducible workflows [pipelines; provenance; DataJoint; Nipype]
+  Experiment control and stimulus presentation [PsychoPy; closed-loop experiments]
+  Neural data visualization
+  Ontologies and knowledge graphs [CNO; neuroinformatics]

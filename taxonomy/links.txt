@@ -1,0 +1,151 @@
+# Cross-links between branches:  Name ~ Name : why
+Hopfield network ~ Ising model of neural activity : same energy function
+Hopfield network ~ Hebbian learning : weights set by the Hebb rule
+Hopfield network ~ Hippocampal circuit models : CA3 as associative memory
+Hopfield network ~ Spin-glass theory of networks : capacity calculations
+Modern Hopfield network ~ Transformer : attention is its update rule
+Boltzmann machine ~ Hopfield network : stochastic Hopfield network with hidden units
+Boltzmann machine ~ Contrastive Hebbian learning : same learning signal
+Restricted Boltzmann machine ~ Autoencoder : early deep pretraining
+Continuous attractor network ~ Amari model : bump attractor in a neural field
+Ring attractor ~ Insect navigation models : heading in the fly central complex
+Ring attractor ~ Orientation tuning ring model : same ring connectivity
+Grid cell attractor models ~ Path integration models : grid cells integrate self-motion
+Grid cell attractor models ~ Topological data analysis : torus found by persistent homology
+Bump solutions ~ Point attractor working memory : memory held as a bump
+Synaptic theory of working memory ~ Point attractor working memory : competing accounts
+FitzHugh-Nagumo model ~ Phase plane analysis : textbook example
+FitzHugh-Nagumo model ~ Hodgkin-Huxley model : two-variable reduction
+Morris-Lecar model ~ Bifurcation analysis : shows SNIC and Hopf onsets
+Bursting models ~ Slow-fast analysis : bursts dissected by timescale
+Theta model ~ Phase reduction : a phase model of spiking
+Theta model ~ Quadratic integrate-and-fire : equivalent by change of variable
+Type I and type II excitability ~ Bifurcation analysis : class set by bifurcation type
+Quadratic integrate-and-fire ~ Next-generation neural mass models : exact reduction
+Ott-Antonsen reduction ~ Next-generation neural mass models : same reduction family
+Ott-Antonsen reduction ~ Kuramoto model : first derived there
+Leaky integrate-and-fire ~ Brunel network : its unit
+Leaky integrate-and-fire ~ Drift-diffusion model : same first-passage problem
+Leaky integrate-and-fire ~ Surrogate gradient learning : the usual trained unit
+Diffusive noise models ~ Fokker-Planck population density : density of a noisy neuron
+Spike response model ~ Generalized linear model : near-identical form
+Generalized integrate-and-fire ~ Parameter estimation : fitted to recordings
+Markov channel models ~ Molecular dynamics of channels : rates from structure
+Multi-compartment models ~ Compartmental simulators : run there
+Multi-compartment models ~ Evolutionary optimization of neuron models : how they are tuned
+Multi-compartment models ~ Line-source LFP modelling : currents produce LFP
+Two-layer neuron model ~ Multilayer perceptron : a neuron as a small network
+Active dendrites ~ Dendritic error learning : dendrites carry errors
+Axon models ~ Activating function and axon recruitment : what stimulation excites
+Synthetic morphology generation ~ NeuroMorpho.Org : reference morphologies
+Neuronal degeneracy ~ Simulation-based inference : finds all fitting parameter sets
+Reaction-diffusion modelling ~ Molecular and subcellular simulators : run there
+Dopamine signalling models ~ Temporal-difference learning : reward prediction error
+Dopamine signalling models ~ Three-factor learning rules : dopamine as third factor
+Dopamine signalling models ~ Parkinson's disease models : loss of dopamine
+Neurovascular coupling ~ Haemodynamic response modelling : origin of BOLD
+Ion concentration dynamics ~ Depolarization block and spreading depression : potassium drives it
+Oja's rule ~ Principal component analysis : learns the first component
+Independent component learning ~ Independent component analysis : neural version
+Sparse coding learning ~ Sparse coding : learns the basis
+Sparse coding ~ Gabor and simple cell models : yields Gabor filters
+Efficient coding ~ Retina models : whitening in the retina
+Reward-modulated STDP ~ Reinforcement learning : spiking form
+Eligibility traces ~ Temporal-difference learning : TD(lambda)
+e-prop ~ Backpropagation through time : online approximation
+e-prop ~ Eligibility traces : built from them
+Feedback alignment ~ Backpropagation : random feedback weights
+Predictive coding learning ~ Predictive coding : learning on the same errors
+Behavioural time-scale plasticity ~ Place cell models : forms place fields
+Systems consolidation ~ Complementary learning systems : hippocampus teaches cortex
+Sleep replay models ~ Replay detection : model and measurement
+Sleep replay models ~ Continual learning : replay prevents forgetting
+Synaptic scaling ~ Balanced networks : keeps rates stable
+Inhibitory plasticity ~ Balanced networks : learns the balance
+Tightly balanced spike coding networks ~ Predictive coding : spikes correct errors
+Wilson-Cowan model ~ Stabilized supralinear network : same E-I form
+Wilson-Cowan model ~ PING and ING gamma : E-I oscillation
+Wilson-Cowan model ~ Phase plane analysis : planar system
+Jansen-Rit model ~ Dynamic causal modelling : generative model for EEG
+Jansen-Rit model ~ Event-related potentials : simulates ERPs
+Wendling model ~ Epilepsy models : built for seizures
+Wong-Wang reduced model ~ Attractor decision model : reduced from it
+Wong-Wang reduced model ~ Virtual brain modelling : common node model
+Kuramoto model ~ Virtual brain modelling : simplest node model
+Kuramoto model ~ Coherence and phase locking value : order parameter
+Stuart-Landau network ~ Structure-function coupling models : fits resting state
+Neuronal avalanches ~ Complexity and entropy measures : markers of criticality
+Geometric visual hallucination models ~ Partial differential equations in neuroscience : pattern formation
+Dynamical mean-field theory ~ Sompolinsky chaos : how chaos was derived
+Vanilla rate RNN ~ Wilson-Cowan model : same rate equations
+Task-trained RNN ~ Fixed-point analysis of RNNs : how they are opened up
+Fixed-point analysis of RNNs ~ Linear stability analysis : linearise at each point
+Low-rank RNN ~ Latent variable dynamics models : low-dimensional dynamics
+Data-constrained RNN ~ LFADS : both fit recorded activity
+Neural ordinary differential equations ~ Universal and physics-informed networks : learned vector fields
+Echo state network ~ Liquid state machine : rate and spiking versions
+FORCE learning ~ FORCE training of spiking networks : extended to spikes
+Convolutional neural network ~ Encoding models from deep networks : predicts ventral stream
+Convolutional neural network ~ Neocognitron and HMAX : descended from it
+Variational autoencoder ~ LFADS : a sequential VAE
+Variational autoencoder ~ Helmholtz machine : direct ancestor
+Self-supervised and contrastive learning ~ Contrastive latent embedding : applied to neural data
+Transformer ~ Neural data transformers : applied to spikes
+Language model brain alignment ~ Voxelwise encoding models : method used
+Graph neural networks ~ Connectomics : learning on connectomes
+Deep reinforcement learning ~ Reinforcement learning : with function approximation
+Meta-learning ~ Prefrontal circuit models : prefrontal cortex as meta-learner
+Neuro-symbolic and vector architectures ~ Semantic pointer architecture : shared algebra
+Neural engineering framework ~ Semantic pointer architecture : implementation layer
+Tolman-Eichenbaum machine ~ Transformer : closely related forms
+Tolman-Eichenbaum machine ~ Successor representation : maps as prediction
+Successor representation ~ Place cell models : predictive map
+Probabilistic population codes ~ Cue combination : neural basis
+Kalman filter decoding ~ Motor BCI decoders : classic cursor decoder
+Kalman filter decoding ~ Linear dynamical systems : same model
+Bayesian decoding ~ Replay detection : main step
+Classification decoding ~ fMRI analysis : MVPA
+Spectrotemporal receptive field ~ Auditory models : auditory cortex tuning
+Spectrotemporal receptive field ~ Temporal response functions for M/EEG : same regression
+Generalized linear model ~ Functional coupling GLM : with coupling filters
+Transfer entropy ~ Granger causality : equal for Gaussian data
+Integrated information theory ~ Global workspace models : rival theories
+Drift-diffusion model ~ Attractor decision model : reduction near bifurcation
+Drift-diffusion model ~ Stochastic differential equations : drift plus noise
+Hierarchical Bayesian DDM ~ Markov chain Monte Carlo : how it is fitted
+Actor-critic models ~ Basal ganglia models : striatal actor and critic
+Active inference ~ Predictive coding : shared free-energy basis
+Active inference ~ Variational inference : same bound
+Hierarchical Gaussian filter ~ Computational psychiatry : common fitted model
+Hidden Markov models ~ State-dependent behaviour models : states of engagement
+Switching linear dynamical systems ~ Behavioural segmentation : syllables as states
+Optimal feedback control ~ Network control theory : control theory
+Motor adaptation state-space models ~ Linear dynamical systems : same form
+Cerebellar models ~ Internal forward and inverse models : proposed site
+Central pattern generators ~ Stomatogastric neuron models : best-known example
+Central pattern generators ~ Neuromechanical simulation : drive bodies
+Winner-take-all circuits ~ Competitive learning : supplies the competition
+Divisive normalization ~ Feature-similarity gain and normalization model of attention : gain mechanism
+Cortical dynamics of reaching ~ jPCA and rotational dynamics : how rotations were found
+Whole-organism circuit models ~ Electron microscopy reconstruction : supplies wiring
+Thalamocortical models ~ Sleep spindle and slow oscillation models : spindle generator
+Graph theory ~ Functional connectivity : networks from correlations
+Graph theory ~ Connectomics : networks from wiring
+Dynamic mode decomposition ~ Dimensionality reduction : dynamic counterpart
+Spike-field coherence ~ Theta-gamma coding : measures phase coding
+Phase-amplitude coupling ~ Theta-gamma coding : its field signature
+Aperiodic component analysis ~ Balanced networks : slope linked to E-I balance
+Electric field simulation ~ EEG and MEG head models : reciprocal problem
+Epileptor ~ Personalised brain models : virtual epileptic patient
+Epileptor ~ Slow-fast analysis : slow variable drives seizures
+Digital neuromorphic chips ~ Spiking neural networks : run on hardware
+Digital neuromorphic chips ~ GPU and HPC simulation : alternative accelerators
+ANN-to-SNN conversion ~ Convolutional neural network : common source network
+Differentiable simulators ~ Gradient-based fitting : what they allow
+Point-neuron network simulators ~ Spiking neural networks : run there
+PyNN and simulator-independent languages ~ Point-neuron network simulators : one script, many simulators
+Neurodata Without Borders ~ Spike sorting : standard output
+Brain Imaging Data Structure ~ fMRI analysis : standard input
+Pose estimation ~ Musculoskeletal models : drives biomechanics
+Deep brain stimulation models ~ Parkinson's disease models : main target
+Closed-loop neuromodulation ~ Seizure detection and prediction : trigger signal
