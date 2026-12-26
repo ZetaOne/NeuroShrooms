@@ -39,7 +39,7 @@ aside{background:var(--panel);border-left:1px solid var(--line);display:flex;fle
 <main id="stage"><canvas id="c" tabindex="0" role="img" aria-label="Rotatable graph of neuroscience methods and tools. The same content is in the outline beside it."></canvas>
 <header><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><title>NeuroShrooms</title><path d="M26 34 Q28 46 23 53 H41 Q36 46 38 34Z" fill="#f3ead2"/><path d="M5 35 C5 17 17 7 32 7 S59 17 59 35 Q46 41 32 41 T5 35Z" fill="#e5484d"/><g stroke="#fff6df" stroke-width="1.8" fill="none"><path d="M14 30 L23 19 L35 14 L46 21 L51 31 L38 29 L23 19 M14 30 L27 34 L38 29 L35 14 M46 21 L38 29"/></g><g fill="#fff6df"><circle cx="14" cy="30" r="3"/><circle cx="23" cy="19" r="4"/><circle cx="35" cy="14" r="3"/><circle cx="46" cy="21" r="3.6"/><circle cx="51" cy="31" r="2.6"/><circle cx="38" cy="29" r="4.4"/><circle cx="27" cy="34" r="2.4"/></g><g stroke="#7be0b0" stroke-width="1.8" fill="none" stroke-linecap="round"><path d="M25 53 Q20 56 11 57 M30 53 Q29 58 24 61 M35 53 Q37 58 42 61 M39 53 Q45 56 53 57"/></g><g fill="#7be0b0"><circle cx="10" cy="57" r="2.3"/><circle cx="23.500" cy="61" r="2"/><circle cx="42.500" cy="61" r="2"/><circle cx="54" cy="57" r="2.3"/></g></svg><div><h1>NeuroShrooms</h1><p id="count"></p></div></header>
 <div id="bar"><button id="b3" aria-pressed="true">3D</button><button id="b2" aria-pressed="false">Flat</button><button id="bx" aria-pressed="false">Related</button><button id="bs" aria-pressed="false">Shared tools</button><button id="bp" aria-label="Zoom in">+</button><button id="bm" aria-label="Zoom out">−</button><button id="br">Reset</button></div></main>
-<aside><div id="find"><input id="q" type="search" placeholder="Search tools" aria-label="Search topics and tools" autocomplete="off"><select id="lang" aria-label="Programming language"></select></div><div id="info"></div><div id="list"></div></aside>
+<aside><div id="find"><input id="q" type="search" placeholder="Search models, tools" aria-label="Search topics and tools" autocomplete="off"><select id="lang" aria-label="Programming language"></select></div><div id="info"></div><div id="list"></div></aside>
 <script>{
 const G=/*DATA*/null,N=G.nodes,L=G.links,$=i=>document.getElementById(i),TAU=Math.PI*2;
 const el=(t,c,s)=>{const e=document.createElement(t);if(c)e.className=c;if(s!=null)e.textContent=s;return e};
@@ -71,18 +71,23 @@ const relax=(A,min,pull,it)=>{for(let s=0;s<it;s++){for(let i=0;i<A.length;i++)f
  if(d<min){const f=(min-d)/d*.4;p[0]+=x*f;p[1]+=y*f;p[2]+=z*f;q[0]-=x*f;q[1]-=y*f;q[2]-=z*f}}
  for(const n of A){const h=N[n.p].u;n.u=norm(n.u.map((v,m)=>v+(h[m]-v)*pull))}}};
 hubs.forEach(n=>spread(n,.36));const d2=N.filter(n=>n.d==2);relax(d2,.21,.03,50);
-d2.forEach(n=>spread(n,.11));relax(N.filter(n=>n.d==3),.1,.03,30);
-N.filter(n=>n.d==3).forEach(n=>spread(n,.06));
-const RAD=[0,170,300,430,500];N.forEach(n=>n.A=n.u.map(v=>v*RAD[n.d]));
+d2.forEach(n=>spread(n,.13));const d3=N.filter(n=>n.d==3);relax(d3,.088,.03,24);
+d3.forEach(n=>spread(n,.05));relax(N.filter(n=>n.d==4),.052,.04,12);
+N.filter(n=>n.d==4).forEach(n=>spread(n,.03));
+const RAD=[0,170,290,400,490,545];N.forEach(n=>n.A=n.u.map(v=>v*RAD[n.d]));
 // Flat layout: radial tree
-let lf=0;const leaves=N.filter(n=>!n.k.length).length,FR=[0,300,620,1000,1120];
+let lf=0;const leaves=N.filter(n=>!n.k.length).length,FR=[0,260,520,790,1030,1150];
 (function f(n){n.th=n.k.length?(n.k.forEach(k=>f(N[k])),(N[n.k[0]].th+N[n.k[n.k.length-1]].th)/2):(lf++)/leaves*TAU})(N[0]);
 N.forEach(n=>n.B=[Math.cos(n.th)*FR[n.d],Math.sin(n.th)*FR[n.d],0]);
 
+// Well-known models: named on the map from the start and offered as shortcuts
+const FAME={'Hopfield network':0,'Recurrent neural networks':'RNN','Hodgkin-Huxley model':'Hodgkin-Huxley','Leaky integrate-and-fire':'LIF neuron','Izhikevich model':'Izhikevich','Spike-timing-dependent plasticity':'STDP','Spiking neural networks':'Spiking networks','Wilson-Cowan model':'Wilson-Cowan','Boltzmann machine':0,'Reservoir computing':0,'Kuramoto model':'Kuramoto','Transformer':0,'Convolutional neural network':'CNN','Drift-diffusion model':'Drift-diffusion','Reinforcement learning':0,'Long short-term memory':'LSTM'};
+const fam=[];N.forEach(n=>{if(n.n in FAME){n.fam=FAME[n.n]||n.n;fam.push(n)}});const order0=Object.keys(FAME);fam.sort((a,b)=>order0.indexOf(a.n)-order0.indexOf(b.n));
 const cv=$('c'),g=cv.getContext('2d'),still=matchMedia('(prefers-reduced-motion:reduce)');
-let W=1,H=1,yaw=.5,pit=.25,vy=.0016,vp=0,zoom=1,px=0,py=0,mix=0,flat=false,goal=null,sel=null,hov=null,cross=false,share=false,hits=null,auto=true,dirty=true;
+const Y0=Math.atan2(-fam[0].A[0],fam[0].A[2])+.25;
+let W=1,H=1,yaw=Y0,pit=.25,vy=.0016,vp=0,zoom=1,px=0,py=0,mix=0,flat=false,goal=null,sel=null,hov=null,cross=false,share=false,hits=null,auto=true,dirty=true;
 const rel=new Set();
-const ease=t=>t*t*(3-2*t),fit=()=>Math.min(W,H)/(1010+1340*ease(mix));
+const ease=t=>t*t*(3-2*t),fit=()=>Math.min(W,H)/(1100+1250*ease(mix));
 new ResizeObserver(()=>{const d=Math.min(2,devicePixelRatio||1);W=cv.clientWidth;H=cv.clientHeight;cv.width=W*d;cv.height=H*d;g.setTransform(d,0,0,d,0,0);dirty=true}).observe(cv);
 const spores=Array.from({length:46},()=>[Math.random(),Math.random(),.6+Math.random()*1.6,Math.random()*TAU]);
 function project(){const m=ease(mix),k=fit()*zoom,cy=Math.cos(yaw),sy=Math.sin(yaw),cp=Math.cos(pit),sp=Math.sin(pit);
@@ -103,16 +108,17 @@ function draw(t){g.clearRect(0,0,W,H);
  const se=share?SH.slice(0,260):[],hi=sel?SH.filter(e=>e[0]==sel.i||e[1]==sel.i).slice(0,14):[];
  for(const E of [se,hi])for(const[a,b,c]of E){const A=N[a],B=N[b],m=E==hi;g.globalAlpha=m?.75:Math.min(A.f,B.f)*(focus?.08:.45);g.strokeStyle='#ffb38a';g.lineWidth=Math.min(9,.5+c*.75);g.beginPath();g.moveTo(A.X,A.Y);g.quadraticCurveTo((A.X+B.X)/2*.9+(W/2+px)*.1,(A.Y+B.Y)/2*.9+(H/2+py)*.1,B.X,B.Y);g.stroke()}
  const order=[...N].sort((a,b)=>a.Z-b.Z||b.d-a.d),sc=Math.max(.5,Math.min(2.4,Math.sqrt(zoom)))*(W<600?.8:1);
- for(const n of order){n.R=n.r*n.q*sc*(flat&&n.d>2?.8:1);if(n.X<-60||n.X>W+60||n.Y<-60||n.Y>H+60)continue;g.globalAlpha=n.f*(focus&&!on(n)?.16:1);
+ for(const n of order){n.R=n.r*n.q*sc*(n.d>3?.75:flat&&n.d>2?.8:1);if(n.X<-60||n.X>W+60||n.Y<-60||n.Y>H+60)continue;g.globalAlpha=n.f*(focus&&!on(n)?.16:1);
   if(n.d<2)shroom(n.X,n.Y,n.R*1.25,n.d?n.col:'#e5484d');else{g.fillStyle=n.col;g.beginPath();g.arc(n.X,n.Y,n.R,0,TAU);g.fill()}
+  if(n.fam&&!focus&&n!=hov){g.globalAlpha=n.f;g.strokeStyle='#fff6df';g.lineWidth=1.5;g.beginPath();g.arc(n.X,n.Y,n.R+2.5,0,TAU);g.stroke()}
   if(n==sel||n==hov){g.globalAlpha=1;g.strokeStyle='#fff6df';g.lineWidth=2;g.beginPath();g.arc(n.X,n.Y,n.R*(n.d<2?1.5:1)+4,0,TAU);g.stroke()}}
- const pr=n=>(n==sel||n==hov?1e5:0)+(focus&&on(n)?5e3:0)+(4-n.d)*1e3+n.f*300+Math.min(200,n.w),boxes=[];
+ const pr=n=>(n==sel||n==hov?1e5:0)+(focus&&on(n)?5e3:0)+(n.fam&&!focus?3600:(4-n.d)*1e3)+n.f*300+Math.min(200,n.w),boxes=[];
  g.textBaseline='middle';g.lineJoin='round';
- for(const n of [...N].sort((a,b)=>pr(b)-pr(a))){if(!n.d)continue;const top=n==sel||n==hov,lit=focus&&on(n);if(!top){if(focus&&!lit&&n.d>1)continue;if(n.f<.5&&!(lit&&n.f>.4))continue;if(!lit&&n.d==2&&zoom<(flat?1.5:1.15))continue;if(!lit&&n.d>2&&zoom<(flat?3:2))continue}
-  if(n.X<0||n.X>W||n.Y<0||n.Y>H)continue;const fs=n.d==1?15:n.d==2?13.5:13;g.font=`${n.d==1||top?600:400} ${fs}px Figtree,system-ui,sans-serif`;const mk=g.font,w=(n.mw&&n.mf==mk)?n.mw:(n.mf=mk,n.mw=g.measureText(n.n).width),left=n.X>W/2+px?0:1,off=n.R*(n.d==1?1.35:1)+6;
+ for(const n of [...N].sort((a,b)=>pr(b)-pr(a))){if(!n.d)continue;const top=n==sel||n==hov,lit=focus&&on(n);if(!top){if(focus&&!lit&&n.d>1)continue;if(n.f<.5&&!(lit&&n.f>.4))continue;if(!lit&&!(n.fam&&!focus)&&(n.d==2&&zoom<(flat?1.5:1.15)||n.d==3&&zoom<(flat?3:2)||n.d>3&&zoom<(flat?4.5:3)))continue}
+  if(n.X<0||n.X>W||n.Y<0||n.Y>H)continue;const fs=n.d==1?15:n.d==2?13.5:13;g.font=`${n.d==1||top||n.fam?600:400} ${fs}px Figtree,system-ui,sans-serif`;const mk=g.font,w=(n.mw&&n.mf==mk)?n.mw:(n.mf=mk,n.mw=g.measureText(n.fam||n.n).width),left=n.X>W/2+px?0:1,off=n.R*(n.d==1?1.35:1)+6;
   let x=left?n.X-off-w:n.X+off;x=Math.max(6,Math.min(W-w-6,x));const y=n.Y,b=[x-3,y-fs*.65,x+w+3,y+fs*.65];
   if(boxes.some(q=>b[0]<q[2]&&b[2]>q[0]&&b[1]<q[3]&&b[3]>q[1]))continue;boxes.push(b);
-  g.globalAlpha=focus&&!on(n)?.35:Math.max(.75,n.f);g.lineWidth=4;g.strokeStyle='#0b1513';g.strokeText(n.n,x,y);g.fillStyle=n.d==1?n.col:'#f1ead8';g.fillText(n.n,x,y)}
+  g.globalAlpha=focus&&!on(n)?.35:Math.max(.75,n.f);g.lineWidth=4;g.strokeStyle='#0b1513';g.strokeText(n.fam||n.n,x,y);g.fillStyle=n.d==1?n.col:n.fam?'#fff6df':'#f1ead8';g.fillText(n.fam||n.n,x,y)}
  g.globalAlpha=1}
 let drag=null;const pts=new Map();
 function tick(t){const mv=!still.matches,tm=flat?1:0;
@@ -123,7 +129,7 @@ function tick(t){const mv=!still.matches,tm=flat?1:0;
  if(dirty||mv){project();draw(mv?t:0);dirty=false}requestAnimationFrame(tick)}
 const pick=(x,y)=>{let b=null,bd=1e9;for(const n of N){if(!n.d||n.f<.35)continue;const d=Math.hypot(n.X-x,n.Y-y)-n.R;if(d<(matchMedia('(pointer:coarse)').matches?18:9)&&d-n.Z*.02<bd){bd=d-n.Z*.02;b=n}}return b};
 const xy=e=>{const r=cv.getBoundingClientRect();return[e.clientX-r.left,e.clientY-r.top]};
-const setZoom=(z,x=W/2,y=H/2)=>{goal=null;z=Math.max(.5,Math.min(9,z));if(flat){const f=z/zoom;px=(x-W/2)-((x-W/2)-px)*f;py=(y-H/2)-((y-H/2)-py)*f}zoom=z;dirty=true};
+const setZoom=(z,x=W/2,y=H/2)=>{goal=null;z=Math.max(.5,Math.min(16,z));if(flat){const f=z/zoom;px=(x-W/2)-((x-W/2)-px)*f;py=(y-H/2)-((y-H/2)-py)*f}zoom=z;dirty=true};
 cv.addEventListener('pointerdown',e=>{cv.setPointerCapture(e.pointerId);const p=xy(e);pts.set(e.pointerId,p);drag={p,m:0};goal=null;vy=vp=0;cv.classList.add('drag')});
 cv.addEventListener('pointermove',e=>{const p=xy(e);if(!drag){const h=pick(...p);if(h!=hov){hov=h;dirty=true;cv.style.cursor=h?'pointer':''}return}
  const o=pts.get(e.pointerId);if(!o)return;
@@ -133,14 +139,14 @@ cv.addEventListener('pointermove',e=>{const p=xy(e);if(!drag){const h=pick(...p)
 const up=e=>{pts.delete(e.pointerId);if(pts.size)return;if(drag&&drag.m<6&&e.type=='pointerup'){const n=pick(...xy(e));choose(n,false)}drag=null;cv.classList.remove('drag')};
 cv.addEventListener('pointerup',up);cv.addEventListener('pointercancel',up);
 cv.addEventListener('wheel',e=>{e.preventDefault();setZoom(zoom*Math.exp(-e.deltaY*.0014),...xy(e))},{passive:false});
-const reset=()=>{choose(null);$('q').value='';hits=null;list();goal={yaw:flat?null:.5,pit:.25,zoom:1,px:0,py:0};auto=true};
+const reset=()=>{choose(null);$('q').value='';hits=null;list();goal={yaw:flat?null:Y0,pit:.25,zoom:1,px:0,py:0};auto=true};
 cv.addEventListener('dblclick',reset);
 cv.addEventListener('keydown',e=>{const s={ArrowLeft:[-1,0],ArrowRight:[1,0],ArrowUp:[0,-1],ArrowDown:[0,1]}[e.key];if(s){e.preventDefault();if(flat){px-=s[0]*60;py-=s[1]*60}else{yaw+=s[0]*.12;pit=Math.max(-1.45,Math.min(1.45,pit+s[1]*.12))}auto=false;dirty=true}else if(e.key=='+'||e.key=='=')setZoom(zoom*1.25);else if(e.key=='-')setZoom(zoom/1.25);else if(e.key=='Escape')reset()});
 const mode=f=>{flat=f;$('b3').setAttribute('aria-pressed',!f);$('b2').setAttribute('aria-pressed',f);goal={yaw:null,zoom:1,px:0,py:0};if(sel)fly(sel)};
 $('b3').onclick=()=>mode(false);$('b2').onclick=()=>mode(true);$('br').onclick=reset;$('bp').onclick=()=>setZoom(zoom*1.35);$('bm').onclick=()=>setZoom(zoom/1.35);
 $('bs').onclick=()=>{share=!share;$('bs').setAttribute('aria-pressed',share);dirty=true};
 $('bx').onclick=()=>{cross=!cross;$('bx').setAttribute('aria-pressed',cross);dirty=true};
-function fly(n){auto=false;const z=n.d==1?1.5:n.d==2?2:2.4;if(flat){const k=Math.min(W,H)/2350*z*1.4;goal={yaw:null,zoom:z*1.4,px:-n.B[0]*k,py:-n.B[1]*k}}else{const[x,y,q]=n.A;goal={yaw:Math.atan2(-x,q),pit:Math.max(-1.45,Math.min(1.45,Math.atan2(y,Math.hypot(x,q)))),zoom:z,px:0,py:0}}}
+function fly(n){auto=false;const z=n.d==1?1.5:n.d==2?2:n.d==3?2.6:3.6;if(flat){const k=Math.min(W,H)/2350*z*1.4;goal={yaw:null,zoom:z*1.4,px:-n.B[0]*k,py:-n.B[1]*k}}else{const[x,y,q]=n.A;goal={yaw:Math.atan2(-x,q),pit:Math.max(-1.45,Math.min(1.45,Math.atan2(y,Math.hypot(x,q)))),zoom:z,px:0,py:0}}}
 const open=new Set(),slug=n=>'t-'+n.n.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');let quiet=false;
 function choose(n,go=true){sel=n;document.body.classList.toggle('sel',!!n);rel.clear();dirty=true;if(n){for(let a=n;a;a=N[a.p]){rel.add(a.i);if(a!=n)open.add(a.i)}(function f(m){rel.add(m.i);m.k.forEach(k=>f(N[k]))})(n);n.x.forEach(([b])=>rel.add(b));n.sh.slice(0,14).forEach(([b])=>rel.add(b));if(go)fly(n);else auto=false}if(!quiet){try{n?location.hash=slug(n):location.hash&&history.replaceState(null,'',location.pathname+location.search)}catch{}}info();list();if(n)$('info').scrollTop=0;if(n)document.querySelector('.nm.on')?.scrollIntoView({block:'nearest'})}
 const goBtn=(i,why)=>{const b=el('button','go',N[i].n);if(why)b.append(el('small','',why));b.onclick=()=>{hits=null;$('q').value='';choose(N[i])};return b};
@@ -150,7 +156,7 @@ const by=(a,b)=>(X[b].s??150)-(X[a].s??150);
 function card(i,chips){const t=X[i],d=el('div','tool');d.append(link('',t.n,t.u),el('p','',t.d),el('small','',[t.l,t.s!=null?'★ '+star(t.s):'',t.p?'updated '+t.p:'',t.z?'archived':''].filter(Boolean).join(' · ')));
  if(chips){const c=el('div','chips');t.t.slice(0,6).forEach(k=>{const b=el('button','',N[k].n);b.onclick=()=>{hits=null;$('q').value='';choose(N[k])};c.append(b)});d.append(c)}return d}
 function cards(I,ids,n){ids.slice(0,n).forEach(i=>I.append(card(i)));if(ids.length>n){const b=el('button','more',`Show ${ids.length-n} more`);b.onclick=()=>{const f=document.createDocumentFragment();ids.slice(n).forEach(i=>f.append(card(i)));b.replaceWith(f)};I.append(b)}}
-function info(){const I=$('info');I.replaceChildren();if(!sel){I.append(el('h2','','Find the tool for your method'),el('p','','Tap a mushroom or search. Bigger nodes have more tools. Drag to turn, pinch or scroll to zoom, double-tap to reset.'),suggest());return}
+function info(){const I=$('info');I.replaceChildren();if(!sel){I.append(el('h2','','Find the tool for your method'),el('p','','Tap a mushroom or search. Bigger nodes have more tools. Drag to turn, pinch or scroll to zoom, double-tap to reset.'),el('h3','','Well-known models'),(()=>{const c=el('div','chips');fam.forEach(n=>{const b=el('button','',n.fam);b.onclick=()=>choose(n);c.append(b)});return c})(),suggest());return}
  const n=sel,path=[],bk=el('button','more back','‹ All topics');bk.onclick=reset;I.append(bk);for(let a=N[n.p];a&&a.d;a=N[a.p])path.unshift(a.n);if(path.length)I.append(el('p','',path.join(' › ')));I.append(el('h2','',n.n));if(n.t)I.append(el('p','note',n.t));if(n.a.length)I.append(el('p','','Also: '+n.a.join(', ')));
  if(n.k.length){const c=el('div','chips');n.k.forEach(k=>{const b=el('button','',N[k].n+(N[k].w?' '+N[k].w:''));b.onclick=()=>choose(N[k]);c.append(b)});I.append(c)}
  const own=[...n.own].sort(by),sub=[...n.all].filter(i=>!n.own.includes(i)).sort(by);
