@@ -9439,11 +9439,13 @@
 },
 "https://sourceforge.net/projects/matcont/ {MATLAB}": {
 "status": "ok",
-"url": "https://sourceforge.net/projects/matcont/"
+"url": "https://sourceforge.net/projects/matcont/",
+"gone": 0
 },
 "https://sourceforge.net/projects/ddebiftool/ {MATLAB}": {
 "status": "ok",
-"url": "https://sourceforge.net/projects/ddebiftool/"
+"url": "https://sourceforge.net/projects/ddebiftool/",
+"gone": 0
 },
 "https://sites.google.com/site/bctnet/ {MATLAB}": {
 "status": "ok",
@@ -9455,8 +9457,7 @@
 },
 "https://fsl.fmrib.ox.ac.uk/fsl/docs/ {C++}": {
 "status": "ok",
-"url": "https://fsl.fmrib.ox.ac.uk/fsl/docs/",
-"gone": 0
+"url": "https://fsl.fmrib.ox.ac.uk/fsl/docs/"
 },
 "http://act-r.psy.cmu.edu/software/ {Common Lisp}": {
 "status": "URLError",
