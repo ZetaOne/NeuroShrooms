@@ -4,10 +4,10 @@ from pathlib import Path
 here = Path(__file__).parent; web = here.parent / 'web'
 # GitHub guesses a repo's language from file sizes; these guesses are wrong or unhelpful for the filter
 LANG = {n: l for l, ns in {
-    'Python': 'PyNN|neuron_reduce|HAMUX|NeuralPlayground|tensortools|OASIS|AMICO|fMRIPrep|AutoRA|speechBCI|nejm-brain-to-text|MEArec|ArviZ|FlyBrainLab|Connectome Mapper 3|Ethoscope|AlphaPept|hBayesDM',
-    'MATLAB': 'cbm|ISETBio|BCILAB|NIRS Brain AnalyzIR|BrainNet Viewer', 'R': 'lme4', 'C++': 'cuSNN|SpikeGLX|Lab Streaming Layer', 'Java': 'Fiji|OpenBCI GUI', 'NMODL': 'ICGenealogy channels',
+    'Python': 'PyBoolNet|VesSAP|PyNN|neuron_reduce|HAMUX|NeuralPlayground|tensortools|OASIS|AMICO|fMRIPrep|AutoRA|speechBCI|nejm-brain-to-text|MEArec|ArviZ|FlyBrainLab|Connectome Mapper 3|Ethoscope|AlphaPept|hBayesDM',
+    'MATLAB': 'cbm|ISETBio|BCILAB|NIRS Brain AnalyzIR|BrainNet Viewer', 'R': 'lme4|nlmixr2', 'C++': 'openSMILE|CasADi|cuSNN|SpikeGLX|Lab Streaming Layer', 'Java': 'Fiji|OpenBCI GUI', 'NMODL': 'ICGenealogy channels|Hay L5b pyramidal cell|Blue Brain showcase',
     'Hardware': 'Open Ephys acquisition board|ONIX|BioAmp EXG Pill|UCLA Miniscope V4|FED3|Apollo implant|Cyclops|PUMA|UC2|MINI2P|Pulse Pal|Cerebro',
-    'Data or list': 'CNO|SNIRF|NWB schema|Electrophysiology data list|Electrophysiology software list|EEG-Datasets|awesome-neuroscience|Open computational neuroscience resources|awesome-connectomics|awesome-fly|awesome-neuroimaging|awesome-bci|awesome-computational-neuroscience|awesome-neural-geometry|imaging_tools|Computational Cognitive Neuroscience|ModelDB|Open Source Brain|NeuroMorpho.Org|Channelpedia'}.items() for n in ns.split('|')}
+    'Data or list': 'CNO|SNIRF|NWB schema|Electrophysiology data list|Electrophysiology software list|EEG-Datasets|awesome-neuroscience|Open computational neuroscience resources|awesome-connectomics|awesome-fly|awesome-neuroimaging|awesome-bci|awesome-computational-neuroscience|awesome-neural-geometry|imaging_tools|Computational Cognitive Neuroscience|ModelDB|Open Source Brain|NeuroMorpho.Org|Channelpedia|awesome_neuropixels|Open Neuromorphic|Event-based vision resources|PRIME-RE|Cell Ontology|Brain Data Standards Ontology|NIF Ontology|Speech health datasets|Natural Stories'}.items() for n in ns.split('|')}
 nodes, ids, stack, errs = [{'n': 'Neuroscience', 'p': -1, 'd': 0, 'a': [], 't': ''}], {}, [0], []
 for ln, raw in enumerate((here / 'tree.txt').read_text().splitlines(), 1):
     if not raw.strip() or raw.startswith('#'): continue
@@ -58,4 +58,4 @@ data = json.dumps({'nodes': nodes, 'links': links, 'tools': tools}, ensure_ascii
 leaf = len(nodes) - len({n['p'] for n in nodes if n['p'] >= 0})
 print(f'{len(nodes)-1} topics, {sum(n["d"]==1 for n in nodes)} branches, {leaf} leaves, {len(links)} cross-links, {sum(len(n["a"]) for n in nodes)} aliases')
 has = {t for x in tools for t in x[7]} | {i for i, n in enumerate(nodes) if n.get('m')}; par = {n['p'] for n in nodes}
-print(f'{len(tools)} tools, {len(skipped)} skipped as unverified {skipped}; {sum(i in has for i in range(len(nodes)) if i not in par)} of {leaf} leaf topics have a tool or model')
+print(f'{len(tools)} tools, {len(skipped)} skipped as unverified {skipped[:5]}; {sum(i in has for i in range(len(nodes)) if i not in par)} of {leaf} leaf topics have a tool or model')

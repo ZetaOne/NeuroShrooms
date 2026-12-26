@@ -6,12 +6,12 @@ neuronsimulator/nrn | NEURON | Compartmental simulators; Neural simulators; Cond
 arbor-sim/arbor | Arbor | Compartmental simulators; Multi-compartment models; Cable theory; GPU and HPC simulation; Gap junctions; GPU compartmental simulation; Parallel simulation with MPI | Detailed-cell simulator for GPUs and clusters
 genesis-sim/genesis-2.4 | GENESIS | Compartmental simulators; Multi-compartment models; Hodgkin-Huxley model | Early general neural simulator
 BhallaLab/moose-core | MOOSE | Compartmental simulators; Molecular and subcellular simulators; Reaction-diffusion modelling; G-protein and second-messenger cascades; Stochastic chemical kinetics | Multiscale simulator from molecules to networks
-brian-team/brian2 | Brian 2 | Point-neuron network simulators; Neural simulators; Integrate-and-fire models; Leaky integrate-and-fire; Exponential integrate-and-fire; Adaptive exponential integrate-and-fire; Quadratic integrate-and-fire; Conductance-based integrate-and-fire; Hodgkin-Huxley model; Izhikevich model; Diffusive noise models; Brunel network; Pair-based STDP; Triplet STDP; Tsodyks-Markram model; Synfire chains; Sound localization models; Code generation for models; Conductance-based synapse; Current-based synapse; Spiking neural networks; Wang-Buzsaki model; Traub-Miles model; PING and ING gamma; Brian ecosystem | Equation-based spiking simulator with a large example gallery
+brian-team/brian2 | Brian 2 | Point-neuron network simulators; Neural simulators; Integrate-and-fire models; Leaky integrate-and-fire; Exponential integrate-and-fire; Adaptive exponential integrate-and-fire; Quadratic integrate-and-fire; Conductance-based integrate-and-fire; Hodgkin-Huxley model; Izhikevich model; Diffusive noise models; Brunel network; Pair-based STDP; Triplet STDP; Tsodyks-Markram model; Synfire chains; Sound localization models; Code generation for models; Conductance-based synapse; Current-based synapse; Spiking neural networks; Wang-Buzsaki model; Traub-Miles model; PING and ING gamma; Brian ecosystem; Current-based LIF; LIF with synaptic conductances; Refractory period models; Additive and multiplicative STDP; Nearest-neighbour and all-to-all pairing; Exponential integrators | Equation-based spiking simulator with a large example gallery
 brian-team/brian2genn | Brian2GeNN | GPU and HPC simulation; Code generation for models; Brian ecosystem | Runs Brian models on GPUs through GeNN
 brian-team/brian2cuda | Brian2CUDA | GPU and HPC simulation; Code generation for models; Brian ecosystem; GPU spiking simulators | Runs Brian models on NVIDIA GPUs
 brian-team/brian2modelfitting | brian2modelfitting | Parameter estimation; Gradient-based fitting; Simulation-based inference; Generalized integrate-and-fire; Fitting GIF models to recordings | Fits Brian neuron models to recordings
 brian-team/brian2tools | brian2tools | Neural data visualization; NeuroML and LEMS; Brian ecosystem | Plotting and NeuroML export for Brian
-nest/nest-simulator | NEST | Point-neuron network simulators; Neural simulators; Leaky integrate-and-fire; Adaptive exponential integrate-and-fire; Generalized integrate-and-fire; Brunel network; Cortical column models; Balanced networks; Structural plasticity; Synaptogenesis and pruning; Tsodyks-Markram model; Triplet STDP; Voltage-based plasticity; Gap junctions; GPU and HPC simulation; Astrocyte models; Spiking neural networks; Alpha and double-exponential synapse; e-prop; Potjans-Diesmann microcircuit; NEST ecosystem; Parallel simulation with MPI | Large-scale spiking network simulator
+nest/nest-simulator | NEST | Point-neuron network simulators; Neural simulators; Leaky integrate-and-fire; Adaptive exponential integrate-and-fire; Generalized integrate-and-fire; Brunel network; Cortical column models; Balanced networks; Structural plasticity; Synaptogenesis and pruning; Tsodyks-Markram model; Triplet STDP; Voltage-based plasticity; Gap junctions; GPU and HPC simulation; Astrocyte models; Spiking neural networks; Alpha and double-exponential synapse; e-prop; Potjans-Diesmann microcircuit; NEST ecosystem; Parallel simulation with MPI; Current-based LIF; LIF with synaptic conductances; AMPA receptor models; Additive and multiplicative STDP | Large-scale spiking network simulator
 nest/nestml | NESTML | PyNN and simulator-independent languages; Code generation for models; NEST ecosystem | Language for neuron and synapse models in NEST
 nest/nest-gpu | NEST GPU | GPU and HPC simulation; Point-neuron network simulators; NEST ecosystem; GPU spiking simulators | GPU library for NEST-style networks
 genn-team/genn | GeNN | Point-neuron network simulators; GPU and HPC simulation; Code generation for models; Spiking neural networks; GPU spiking simulators | Generates GPU code for spiking networks
@@ -23,8 +23,8 @@ ANNarchy/ANNarchy | ANNarchy | Rate and mass model simulators; Point-neuron netw
 brainpy/BrainPy | BrainPy | Differentiable simulators; Neural simulators; Continuous attractor network; Task-trained RNN; Phase plane analysis; Bifurcation analysis; Fixed-point analysis of RNNs; Echo state network; Vanilla rate RNN; Surrogate gradient learning; Rate and mass model simulators; Lyapunov spectrum analysis of RNNs; Brunel network | JIT-compiled brain dynamics framework with analysis tools
 chaobrain/brainstate | BrainState | Differentiable simulators | State-based JAX programming for brain models
 jaxleyverse/jaxley | Jaxley | Differentiable simulators; Gradient-based fitting; Multi-compartment models; Hodgkin-Huxley model; GPU and HPC simulation; Spiking networks in JAX; GPU compartmental simulation; Differentiable compartmental simulation | Differentiable biophysical neurons in JAX
-suny-downstate-medical-center/netpyne | NetPyNE | Compartmental simulators; Cortical column models; Balanced networks; Line-source LFP modelling; SONATA format; NEURON modelling tools | High-level network modelling on NEURON
-AllenInstitute/bmtk | Brain Modeling Toolkit | Cortical column models; SONATA format; Compartmental simulators; Point-neuron network simulators; Vision models; Allen V1 model | Multi-resolution network models from the Allen Institute
+suny-downstate-medical-center/netpyne | NetPyNE | Compartmental simulators; Cortical column models; Balanced networks; Line-source LFP modelling; SONATA format; NEURON modelling tools; Large-scale network construction | High-level network modelling on NEURON
+AllenInstitute/bmtk | Brain Modeling Toolkit | Cortical column models; SONATA format; Compartmental simulators; Point-neuron network simulators; Vision models; Allen V1 model; Large-scale network construction | Multi-resolution network models from the Allen Institute
 AllenInstitute/sonata | SONATA | SONATA format | File format for large network models
 jonescompneurolab/hnn-core | HNN | Cortical column models; EEG and MEG head models; Event-related potentials; Beta oscillation models; Multi-simulator co-simulation; Line-source LFP modelling; Laminar evoked response models; Human Neocortical Neurosolver | Links cortical circuits to EEG and MEG signals
 LFPy/LFPy | LFPy | Line-source LFP modelling; Forward modelling of extracellular signals; Multi-compartment models; EEG and MEG head models; NEURON modelling tools | LFP and EEG from detailed neurons
@@ -61,7 +61,7 @@ JuliaDynamics/DynamicalSystems.jl | DynamicalSystems.jl | Chaos and Lyapunov exp
 JuliaDynamics/ChaosTools.jl | ChaosTools.jl | Chaos and Lyapunov exponents; Strange attractor analysis | Lyapunov exponents and related measures
 SciML/DifferentialEquations.jl | DifferentialEquations.jl | ODE solvers; SDE integration; Delay differential equations; Stochastic differential equations; Event-driven simulation; Stiff ODE solvers | Broad differential equation suite
 SciML/NeuralPDE.jl | NeuralPDE.jl | Universal and physics-informed networks; Partial differential equations in neuroscience; Neural operators | Physics-informed neural networks
-patrick-kidger/diffrax | Diffrax | ODE solvers; SDE integration; Neural ordinary differential equations; Universal and physics-informed networks; Neural stochastic differential equations; Neural controlled differential equations; Stiff ODE solvers; GPU ODE solvers | Differentiable solvers in JAX
+patrick-kidger/diffrax | Diffrax | ODE solvers; SDE integration; Neural ordinary differential equations; Universal and physics-informed networks; Neural stochastic differential equations; Neural controlled differential equations; Stiff ODE solvers; GPU ODE solvers; Exponential integrators | Differentiable solvers in JAX
 rtqichen/torchdiffeq | torchdiffeq | Neural ordinary differential equations; ODE solvers; Latent ODE; GPU ODE solvers | Differentiable ODE solvers in PyTorch
 google-research/torchsde | torchsde | SDE integration; Stochastic differential equations; Neural stochastic differential equations | Differentiable SDE solvers
 lululxvi/deepxde | DeepXDE | Universal and physics-informed networks; Partial differential equations in neuroscience | Physics-informed learning library
@@ -69,22 +69,22 @@ CSchoel/nolds | nolds | Chaos and Lyapunov exponents; Complexity and entropy mea
 neurophysik/jitcdde | JiTCDDE | Delay differential equations; Chaos and Lyapunov exponents | Compiled delay equation solver
 neurophysik/jitcode | JiTCODE | ODE solvers; Chaos and Lyapunov exponents; Coupled oscillator networks | Compiled ODE integration
 neurophysik/jitcsde | JiTCSDE | SDE integration | Compiled SDE integration
-fabridamicelli/kuramoto | kuramoto | Kuramoto model; Kuramoto on brain networks | Kuramoto model in Python
+fabridamicelli/kuramoto | kuramoto | Kuramoto model; Kuramoto on brain networks; Phase oscillator networks | Kuramoto model in Python
 GUDHI/gudhi-devel | GUDHI | Topological data analysis; Persistent homology | Topological data analysis library
 scikit-tda/ripser.py | Ripser.py | Topological data analysis; Grid cell attractor models; Persistent homology | Fast persistent homology
 giotto-ai/giotto-tda | giotto-tda | Topological data analysis; Persistent homology; Mapper algorithm | Topological machine learning
 networkx/networkx | NetworkX | Graph theory; Small-world and rich-club analysis; Community detection; Centrality and hubs | Network analysis in Python
-https://sites.google.com/site/bctnet/ {MATLAB} | Brain Connectivity Toolbox | Graph theory; Small-world and rich-club analysis; Community detection; Network motif analysis; Null models for brain networks; Generative network models; Centrality and hubs; Network efficiency; Weighted and signed networks; Degree-preserving rewiring; Wiring cost models | Standard MATLAB graph measures for brain networks
-aestrivex/bctpy | bctpy | Graph theory; Small-world and rich-club analysis; Community detection; Network motif analysis; Null models for brain networks; Generative network models; Centrality and hubs; Network efficiency; Weighted and signed networks; Modularity maximization; Communication models of brain networks; Degree-preserving rewiring | Python port of the Brain Connectivity Toolbox
+https://sites.google.com/site/bctnet/ {MATLAB} | Brain Connectivity Toolbox | Graph theory; Small-world and rich-club analysis; Community detection; Network motif analysis; Null models for brain networks; Generative network models; Centrality and hubs; Network efficiency; Weighted and signed networks; Degree-preserving rewiring; Wiring cost models; Growth and homophily models | Standard MATLAB graph measures for brain networks
+aestrivex/bctpy | bctpy | Graph theory; Small-world and rich-club analysis; Community detection; Network motif analysis; Null models for brain networks; Generative network models; Centrality and hubs; Network efficiency; Weighted and signed networks; Modularity maximization; Communication models of brain networks; Degree-preserving rewiring; Growth and homophily models | Python port of the Brain Connectivity Toolbox
 braph-software/BRAPH-2 | BRAPH 2 | Graph theory; Small-world and rich-club analysis; Community detection | Brain graph analysis with deep learning
 cwatson/brainGraph | brainGraph | Graph theory; Small-world and rich-club analysis; Community detection | Graph theory for brain MRI in R
 vtraag/leidenalg | leidenalg | Community detection; Modularity maximization | Leiden community detection
-LindenParkesLab/nctpy | nctpy | Network control theory; Average and modal controllability; Optimal control energy | Network control theory for connectomes
+LindenParkesLab/nctpy | nctpy | Network control theory; Average and modal controllability; Optimal control energy; Linear autoregressive whole-brain model | Network control theory for connectomes
 netneurolab/netneurotools | netneurotools | Null models for brain networks; Community detection; Structure-function coupling models; Communication models of brain networks; Degree-preserving rewiring; Spatially constrained nulls | Network neuroscience utilities
 wiheto/teneto | Teneto | Dynamic functional connectivity; Graph theory; Temporal networks; Sliding-window connectivity | Temporal network measures
 python-control/python-control | python-control | Network control theory; Optimal feedback control; Linear quadratic Gaussian control | Control systems library
 pwollstadt/IDTxl | IDTxl | Transfer entropy; Partial information decomposition; Causal discovery and perturbation; Nearest-neighbour information estimators; Multivariate transfer entropy | Multivariate information dynamics toolkit
-jlizier/jidt | JIDT | Transfer entropy; Entropy and mutual information estimation; Information theory; Nearest-neighbour information estimators | Java information dynamics toolkit
+jlizier/jidt | JIDT | Transfer entropy; Entropy and mutual information estimation; Information theory; Nearest-neighbour information estimators; Transfer entropy on spike trains | Java information dynamics toolkit
 Abzinger/BROJA_2PID | BROJA-2PID | Partial information decomposition; Synergy and redundancy | Bivariate information decomposition estimator
 dit/dit | dit | Partial information decomposition; Entropy and mutual information estimation; Rate-distortion and information bottleneck; Information theory; Synergy and redundancy | Discrete information theory
 nmtimme/Neuroscience-Information-Theory-Toolbox | Neuroscience Information Theory Toolbox | Entropy and mutual information estimation; Information theory; Partial information decomposition; Bias correction of information | MATLAB information analysis tutorials and code
@@ -94,8 +94,8 @@ raphaelvallat/antropy | AntroPy | Complexity and entropy measures; Sample and pe
 neuropsychology/NeuroKit | NeuroKit2 | Complexity and entropy measures; Microstate analysis; Filtering and preprocessing; Sample and permutation entropy; Lempel-Ziv complexity; Detrended fluctuation analysis; Multiscale entropy; Heart rate variability; ECG peak detection; Electrodermal activity; Respiration analysis; Physiological signal toolkits; Skin conductance models | Physiological signal processing
 
 # --- mass, field and whole-brain models
-the-virtual-brain/tvb-root | The Virtual Brain | Virtual brain modelling; Whole-brain network models; Neural mass models; Jansen-Rit model; Epileptor; Wong-Wang reduced model; Kuramoto model; Wilson-Cowan model; Larter-Breakspear model; Next-generation neural mass models; Personalised brain models; Structure-function coupling models; Delay differential equations; Seizure propagation models; Stuart-Landau network; Montbrio-Pazo-Roxin model; Coupled Wilson-Cowan networks; Kuramoto on brain networks; Patient-specific virtual brains; Virtual mouse and macaque brains | Personalised whole-brain simulation
-neurolib-dev/neurolib | neurolib | Whole-brain network models; Wilson-Cowan model; Neural mass models; Structure-function coupling models; Rate and mass model simulators; Stuart-Landau network; FitzHugh-Nagumo model; Evolutionary optimization of neuron models; Wong-Wang reduced model; Haemodynamic response modelling; Coupled Wilson-Cowan networks; Hopf whole-brain model | Whole-brain modelling framework in Python
+the-virtual-brain/tvb-root | The Virtual Brain | Virtual brain modelling; Whole-brain network models; Neural mass models; Jansen-Rit model; Epileptor; Wong-Wang reduced model; Kuramoto model; Wilson-Cowan model; Larter-Breakspear model; Next-generation neural mass models; Personalised brain models; Structure-function coupling models; Delay differential equations; Seizure propagation models; Stuart-Landau network; Montbrio-Pazo-Roxin model; Coupled Wilson-Cowan networks; Kuramoto on brain networks; Patient-specific virtual brains; Virtual mouse and macaque brains; Kuramoto with delays; Conduction delays in networks | Personalised whole-brain simulation
+neurolib-dev/neurolib | neurolib | Whole-brain network models; Wilson-Cowan model; Neural mass models; Structure-function coupling models; Rate and mass model simulators; Stuart-Landau network; FitzHugh-Nagumo model; Evolutionary optimization of neuron models; Wong-Wang reduced model; Haemodynamic response modelling; Coupled Wilson-Cowan networks; Hopf whole-brain model; Kuramoto with delays; Conduction delays in networks | Whole-brain modelling framework in Python
 murraylab/hbnm | hbnm | Large-scale cortical hierarchy models; Wong-Wang reduced model | Hierarchical brain network model
 amnsbr/cubnm | cuBNM | Whole-brain network models; GPU and HPC simulation; Wong-Wang reduced model; Whole-brain models in JAX and GPU | GPU brain network models
 decolab/cb-neuromod | Deco lab neuromodulation model | Serotonin models; Whole-brain network models; Stuart-Landau network; Hopf whole-brain model | Whole-brain model with serotonin receptor maps
@@ -104,9 +104,9 @@ BrainDynamicsUSYD/nftsim | NFTsim | Corticothalamic field model; Neural field mo
 cedar/cedar | cedar | Dynamic field theory; Amari model; Bump solutions; Embodied cognition robots | Framework for dynamic neural fields
 rougier/dana | DANA | Dynamic field theory; Amari model; Neural field models | Distributed numerical neural computation
 INM-6/nnmt | NNMT | Mean-field theory; Self-consistent mean-field for LIF networks; Linear response theory; Fokker-Planck population density; Potjans-Diesmann microcircuit | Mean-field toolbox for LIF networks
-AllenInstitute/dipde | DiPDE | Fokker-Planck population density; Self-consistent mean-field for LIF networks | Population density equations simulator
-dekamps/miind | MIIND | Fokker-Planck population density; Neural mass models | Population density simulator for any 2D neuron model
-schwalger/mesopopdyn_gif | Mesoscopic GIF populations | Finite-size fluctuations; Refractory density approach; Generalized integrate-and-fire | Mesoscopic equations for GIF populations
+AllenInstitute/dipde | DiPDE | Fokker-Planck population density; Self-consistent mean-field for LIF networks; Voltage density methods | Population density equations simulator
+dekamps/miind | MIIND | Fokker-Planck population density; Neural mass models; Voltage density methods | Population density simulator for any 2D neuron model
+schwalger/mesopopdyn_gif | Mesoscopic GIF populations | Finite-size fluctuations; Refractory density approach; Generalized integrate-and-fire; Population density with refractoriness | Mesoscopic equations for GIF populations
 INM-6/multi-area-model | Multi-area model | Large-scale cortical hierarchy models; Cortical column models; Whole-brain network models | Spiking model of macaque visual cortex
 OpenBrainInstitute/neurodamus | Neurodamus | Cortical column models; GPU and HPC simulation | Runs circuit-scale NEURON simulations
 powerlaw-devs/powerlaw | powerlaw | Neuronal avalanches; Criticality and avalanches; Power-law fitting | Power-law fitting for heavy tails
@@ -115,11 +115,11 @@ Priesemann-Group/mrestimator | mrestimator | Neuronal avalanches; Criticality an
 # --- morphology and channels
 BlueBrain/NeuroM | NeuroM | Morphology reconstruction and analysis; Compartmental and dendritic models; SWC file tools; Morphometrics and Sholl analysis | Morphology analysis
 BlueBrain/NeuroTS | NeuroTS | Synthetic morphology generation; Topological neuron synthesis | Topological synthesis of neurons
-BlueBrain/TMD | TMD | Synthetic morphology generation; Morphology reconstruction and analysis; Topological data analysis; Topological neuron synthesis | Topological morphology descriptor
+BlueBrain/TMD | TMD | Synthetic morphology generation; Morphology reconstruction and analysis; Topological data analysis; Topological neuron synthesis; Morphology clustering | Topological morphology descriptor
 cuntzlab/treestoolbox | TREES toolbox | Synthetic morphology generation; Morphology reconstruction and analysis; Cable theory; Minimum spanning tree dendrites; Electrotonic length and Rall's law; Morphometrics and Sholl analysis | Dendrite analysis and generation in MATLAB
 Vaa3D/Vaa3D_tools | Vaa3D | Morphology reconstruction and analysis; Automatic neuron tracing | 3D image tracing of neurons
 morphonets/SNT | SNT | Morphology reconstruction and analysis; Automatic neuron tracing; Manual neuron tracing; Morphometrics and Sholl analysis | Neuron tracing and analysis in Fiji
-navis-org/navis | navis | Morphology reconstruction and analysis; Electron microscopy reconstruction; Cell-type classification from waveforms; SWC file tools; Morphology visualisation | Neuron morphology and connectome analysis
+navis-org/navis | navis | Morphology reconstruction and analysis; Electron microscopy reconstruction; Cell-type classification from waveforms; SWC file tools; Morphology visualisation; Synapse-resolution statistics | Neuron morphology and connectome analysis
 natverse/nat | natverse (nat) | Morphology reconstruction and analysis; Electron microscopy reconstruction; Histology and atlas registration; Fly connectome analysis in R; SWC file tools | Neuroanatomy toolbox in R
 NeuroML/pyNeuroML | pyNeuroML | NeuroML and LEMS; NeuroMorpho.Org | Tools for NeuroML models
 NeuroML/NeuroML2 | NeuroML 2 | NeuroML and LEMS; Ion channel models | Model description language
@@ -170,12 +170,12 @@ trieschlab/PymoNNto | PymoNNto | Intrinsic plasticity; Homeostatic plasticity; S
 
 # --- spiking and neuromorphic
 fangwei123456/spikingjelly | SpikingJelly | Training spiking networks; Surrogate gradient learning; ANN-to-SNN conversion; Reward-modulated STDP; Event-based vision; Spiking transformers; Threshold balancing; Spiking convolutional networks | Deep learning framework for SNNs
-jeshraghian/snntorch | snnTorch | Surrogate gradient learning; Training spiking networks; Leaky integrate-and-fire; Backpropagation through time; Spiking recurrent networks | Gradient learning with spiking neurons
+jeshraghian/snntorch | snnTorch | Surrogate gradient learning; Training spiking networks; Leaky integrate-and-fire; Backpropagation through time; Spiking recurrent networks; SuperSpike | Gradient learning with spiking neurons
 norse/norse | Norse | Surrogate gradient learning; Training spiking networks; Adaptive exponential integrate-and-fire | Spiking primitives for PyTorch
 synsense/rockpool | Rockpool | Digital neuromorphic chips; Surrogate gradient learning; Training spiking networks; Learning synaptic delays; DYNAP mixed-signal chips | Trains and deploys SNNs to chips
 synsense/sinabs | Sinabs | ANN-to-SNN conversion; Digital neuromorphic chips; Event-based vision; Quantized activation conversion; Spiking convolutional networks; DYNAP mixed-signal chips | Convolutional SNNs for neuromorphic chips
 kmheckel/spyx | Spyx | Surrogate gradient learning; GPU and HPC simulation; Spiking networks in JAX | Spiking networks in JAX
-fzenke/spytorch | SpyTorch | Surrogate gradient learning | Surrogate gradient tutorials
+fzenke/spytorch | SpyTorch | Surrogate gradient learning; SuperSpike | Surrogate gradient tutorials
 bamsumit/slayerPytorch | SLAYER | Surrogate gradient learning; Delay learning; Learning synaptic delays | Spike layer error reassignment
 NeuromorphicProcessorProject/snn_toolbox | SNN toolbox | ANN-to-SNN conversion; Quantized activation conversion; Threshold balancing | Converts trained networks to SNNs
 Efficient-Scalable-Machine-Learning/EvNN | EvNN | Gated recurrent unit; SpikeProp and exact gradients; Sparse spiking and energy regularization | Event-based recurrent units
@@ -204,7 +204,7 @@ SciML/ReservoirComputing.jl | ReservoirComputing.jl | Echo state network; Reserv
 nschaetti/EchoTorch | EchoTorch | Echo state network; Deep echo state networks | Echo state networks in PyTorch
 quantinfo/ng-rc-paper-code | NG-RC | Next-generation reservoir computing | Next-generation reservoir computing
 ml-jku/hopfield-layers | hopfield-layers | Modern Hopfield network; Transformer; Hopfield attention layers; Dense associative memory | Modern Hopfield layers for PyTorch
-bhoov/hamux | HAMUX | Modern Hopfield network; Energy-based networks; Hopfield network; Dense associative memory | Hierarchical associative memories
+bhoov/hamux | HAMUX | Modern Hopfield network; Energy-based networks; Hopfield network; Dense associative memory; Continuous Hopfield network | Hierarchical associative memories
 takyamamoto/Hopfield-Network | Hopfield-Network | Hopfield network | Small Hopfield network in Python
 neurogym/neurogym | NeuroGym | Task-trained RNN; Working memory tasks; Perceptual decision tasks; Multitask cognitive networks | Cognitive tasks for training networks
 gyyang/multitask | multitask RNN | Task-trained RNN; Mixed selectivity; Dale's law RNN; Multitask cognitive networks | Networks trained on 20 cognitive tasks
@@ -220,12 +220,12 @@ state-spaces/mamba | Mamba | State-space sequence models; Selective state-space 
 mlech26l/ncps | ncps | Liquid time-constant network; Whole-organism circuit models | Neural circuit policies and liquid networks
 raminmh/liquid_time_constant_networks | Liquid time-constant networks | Liquid time-constant network | Original LTC code
 pytorch/pytorch | PyTorch | Backpropagation; Multilayer perceptron; Long short-term memory; Gated recurrent unit; Convolutional neural network; Backpropagation through time; Elman and Jordan networks; Autoencoder; Deep learning frameworks; Automatic differentiation | General deep learning library
-scikit-learn/scikit-learn | scikit-learn | Principal component analysis; Factor analysis; Non-negative matrix factorization; Independent component analysis; Classification decoding; Restricted Boltzmann machine; Perceptron; Regularization and cross-validation; Nonlinear manifold learning; Linear decoders; Dimensionality reduction; Canonical correlation analysis; Multilayer perceptron; FastICA and Infomax; Isomap and diffusion maps; Partial least squares; General machine learning | General machine learning library
+scikit-learn/scikit-learn | scikit-learn | Principal component analysis; Factor analysis; Non-negative matrix factorization; Independent component analysis; Classification decoding; Restricted Boltzmann machine; Perceptron; Regularization and cross-validation; Nonlinear manifold learning; Linear decoders; Dimensionality reduction; Canonical correlation analysis; Multilayer perceptron; FastICA and Infomax; Isomap and diffusion maps; Partial least squares; General machine learning; Radial basis function network | General machine learning library
 yell/boltzmann-machines | boltzmann-machines | Boltzmann machine; Restricted Boltzmann machine; Contrastive divergence; Deep belief network | RBM, DBN and DBM implementations
 eltrompetero/coniii | ConIII | Ising model of neural activity; Pairwise maximum entropy models; Inverse Ising inference | Fits pairwise maximum entropy models
 orimaoz/maxent_toolbox | maxent_toolbox | Ising model of neural activity; Pairwise maximum entropy models | Maximum entropy models for spike data
 hyperdimensional-computing/torchhd | torchhd | Neuro-symbolic and vector architectures; Sparse distributed memory; Vector symbolic algebra; Hyperdimensional classification | Hyperdimensional computing
-RatInABox-Lab/RatInABox | RatInABox | Place cell models; Path integration models; Spatial navigation models; Grid cell attractor models; Successor representation; Ring attractor; Boundary vector cells; Head direction integration | Simulates movement and spatial cells
+RatInABox-Lab/RatInABox | RatInABox | Place cell models; Path integration models; Spatial navigation models; Grid cell attractor models; Successor representation; Ring attractor; Boundary vector cells; Head direction integration; Predictive maps in hippocampus; Head direction models | Simulates movement and spatial cells
 ClementineDomine/NeuralPlayground | NeuralPlayground | Spatial navigation models; Tolman-Eichenbaum machine; Successor representation; Place cell models | Hippocampal model comparison
 google-deepmind/grid-cells | grid-cells | Path integration models; Long short-term memory; Path-integrating grid networks; Learned grid representations | Vector navigation with grid-like units
 ganguli-lab/grid-pattern-formation | grid-pattern-formation | Path integration models; Grid cell attractor models; Task-trained RNN; Path-integrating grid networks; Learned grid representations | Grid patterns in trained networks
@@ -243,10 +243,10 @@ dicarlolab/vonenet | VOneNet | Gabor and simple cell models; Convolutional and v
 neuroailab/TDANN | TDANN | Topographic neural networks | Topographic deep networks
 wmvanvliet/pytorch_hmax | pytorch_hmax | Neocognitron and HMAX | HMAX in PyTorch
 ViCCo-Group/thingsvision | thingsvision | Encoding models from deep networks; Representational similarity analysis; Centered kernel alignment; Image-computable encoding models; THINGS datasets | Extracts network activations for comparison
-rsagroup/rsatoolbox | rsatoolbox | Representational similarity analysis; Bayesian model comparison; Representational dissimilarity matrices; Searchlight RSA; Noise ceiling estimation | Representational similarity analysis
+rsagroup/rsatoolbox | rsatoolbox | Representational similarity analysis; Bayesian model comparison; Representational dissimilarity matrices; Searchlight RSA; Noise ceiling estimation; Coding geometry and manifolds | Representational similarity analysis
 mne-tools/mne-rsa | MNE-RSA | Representational similarity analysis; Representational dissimilarity matrices; Searchlight RSA; Time-resolved RSA | Searchlight RSA for M/EEG
 ZitongLu1996/NeuroRA | NeuroRA | Representational similarity analysis; Representational dissimilarity matrices; Time-resolved RSA | RSA across recording types
-ahwillia/netrep | netrep | Centered kernel alignment; Model-brain comparison; Procrustes and shape metrics | Shape metrics for representations
+ahwillia/netrep | netrep | Centered kernel alignment; Model-brain comparison; Procrustes and shape metrics; Coding geometry and manifolds | Shape metrics for representations
 mklabunde/resi | ReSi | Centered kernel alignment | Benchmark of similarity measures
 TransformerLensOrg/TransformerLens | TransformerLens | Mechanistic interpretability; Circuit discovery; Activation patching | Interpretability of language models
 decoderesearch/SAELens | SAELens | Mechanistic interpretability; Sparse coding learning; Sparse autoencoders | Sparse autoencoder training
@@ -260,8 +260,8 @@ AntixK/PyTorch-VAE | PyTorch-VAE | Variational autoencoder; Disentangled represe
 eriklindernoren/PyTorch-GAN | PyTorch-GAN | Generative adversarial network | Collection of GANs
 bayesflow-org/bayesflow | BayesFlow | Simulation-based inference; Normalizing flows; Model selection and recovery; Amortized inference; Neural posterior estimation; Simulation-based calibration | Amortised Bayesian workflows
 VincentStimper/normalizing-flows | normflows | Normalizing flows | Normalizing flows in PyTorch
-pyg-team/pytorch_geometric | PyTorch Geometric | Graph neural networks | Graph learning library
-HennyJie/BrainGB | BrainGB | Graph neural networks; Connectome graph matching; Graph convolution on connectomes | Graph network benchmark for connectomes
+pyg-team/pytorch_geometric | PyTorch Geometric | Graph neural networks; Graph transformers | Graph learning library
+HennyJie/BrainGB | BrainGB | Graph neural networks; Connectome graph matching; Graph convolution on connectomes; Graph transformers | Graph network benchmark for connectomes
 facebookresearch/vissl | VISSL | Self-supervised and contrastive learning | Self-supervised vision library
 learnables/learn2learn | learn2learn | Meta-learning; Model-agnostic meta-learning | Meta-learning library
 mtrazzi/meta_rl | meta_rl | Meta-learning; Learning to reinforcement learn | Prefrontal meta-RL reimplementation
@@ -276,13 +276,13 @@ wjq-learning/CBraMod | CBraMod | Large brain-signal foundation models; EEG found
 facebookresearch/neuroai | NeuroAI (Meta) | Large brain-signal foundation models; Encoding models from deep networks | Tools for brain and AI research
 
 # --- coding, encoding, decoding, spike trains
-NeuralEnsemble/elephant | Elephant | Spike train statistics; Interspike interval analysis; Peristimulus time histogram; Spike train distance metrics; Noise correlations; Spike pattern detection; Current source density analysis; Spike-field coherence; Gaussian process factor analysis; Cross-correlation connectivity; Shuffle and surrogate data methods; Coherence and phase locking value; Granger causality; Coefficient of variation and Fano factor; Local variation of spiking; Victor-Purpura distance; van Rossum distance; Unitary events; SPADE pattern mining; Cell assembly detection; Spike-triggered LFP; Phase locking of spikes | Electrophysiology analysis toolkit
+NeuralEnsemble/elephant | Elephant | Spike train statistics; Interspike interval analysis; Peristimulus time histogram; Spike train distance metrics; Noise correlations; Spike pattern detection; Current source density analysis; Spike-field coherence; Gaussian process factor analysis; Cross-correlation connectivity; Shuffle and surrogate data methods; Coherence and phase locking value; Granger causality; Coefficient of variation and Fano factor; Local variation of spiking; Victor-Purpura distance; van Rossum distance; Unitary events; SPADE pattern mining; Cell assembly detection; Spike-triggered LFP; Phase locking of spikes; Burst detection | Electrophysiology analysis toolkit
 NeuralEnsemble/python-neo | Neo | Neo data model; Data standards; Raw recording file readers; Electrophysiology file readers | Reads many electrophysiology formats
 INM-6/viziphant | Viziphant | Neural data visualization; Spike pattern detection | Plots for Elephant
 mariomulansky/PySpike | PySpike | Spike train distance metrics; ISI and SPIKE distance | ISI and SPIKE distances
-nelpy/nelpy | nelpy | Bayesian decoding; Replay detection; Hidden Markov models; Position decoding from place cells; Reactivation analysis | Neural data objects and decoding
-pynapple-org/pynapple | pynapple | Bayesian decoding; Peristimulus time histogram; Tuning and statistical testing; Neural data analysis; Population coding; Naive Bayes decoders | Time series analysis for neurophysiology
-flatironinstitute/nemos | NeMoS | Generalized linear model; Functional coupling GLM; Linear-nonlinear-Poisson model; Encoding models; Coupled GLMs; Spike-history filters; Basis functions for tuning; Poisson GLM on GPU | GLMs for neural data in JAX
+nelpy/nelpy | nelpy | Bayesian decoding; Replay detection; Hidden Markov models; Position decoding from place cells; Reactivation analysis; Place field detection | Neural data objects and decoding
+pynapple-org/pynapple | pynapple | Bayesian decoding; Peristimulus time histogram; Tuning and statistical testing; Neural data analysis; Population coding; Naive Bayes decoders; Rate coding; Tuning curve models; Place field detection | Time series analysis for neurophysiology
+flatironinstitute/nemos | NeMoS | Generalized linear model; Functional coupling GLM; Linear-nonlinear-Poisson model; Encoding models; Coupled GLMs; Spike-history filters; Basis functions for tuning; Poisson GLM on GPU; Tuning curve models | GLMs for neural data in JAX
 glm-tools/pyglmnet | pyglmnet | Generalized linear model; Regularization and cross-validation | Regularised GLMs
 pillowlab/neuroGLM | neuroGLM | Generalized linear model; Encoding models; Coupled GLMs; Spike-history filters; Basis functions for tuning | Trial-based spike GLMs in MATLAB
 pillowlab/GLMspiketools | GLMspiketools | Generalized linear model; Functional coupling GLM; Linear-nonlinear-Poisson model; Spike-history filters | Coupled spike GLMs in MATLAB
@@ -295,7 +295,7 @@ theunissenlab/strflab | STRFlab | Spectrotemporal receptive field; Auditory STRF
 mickcrosse/mTRF-Toolbox | mTRF-Toolbox | Temporal response functions for M/EEG; Spectrotemporal receptive field; Speech envelope tracking; Boosting and ridge TRF estimation | Temporal response functions
 powerfulbean/mTRFpy | mTRFpy | Temporal response functions for M/EEG; Spectrotemporal receptive field; Speech envelope tracking; Boosting and ridge TRF estimation | Python version of mTRF
 Eelbrain/Eelbrain | Eelbrain | Temporal response functions for M/EEG; Permutation and cluster statistics; Speech envelope tracking; Boosting and ridge TRF estimation | M/EEG statistics and TRFs
-KordingLab/Neural_Decoding | Neural_Decoding | Decoding; Linear decoders; Kalman filter decoding; Deep learning decoders; Classification decoding; Naive Bayes decoders; Recurrent decoders | Neural decoding comparison package
+KordingLab/Neural_Decoding | Neural_Decoding | Decoding; Linear decoders; Kalman filter decoding; Deep learning decoders; Classification decoding; Naive Bayes decoders; Recurrent decoders; Population vector | Neural decoding comparison package
 Eden-Kramer-Lab/replay_trajectory_classification | replay_trajectory_classification | Replay detection; Bayesian decoding; Position decoding from place cells; Clusterless replay decoding | State-space replay decoding
 lposani/decodanda | Decodanda | Classification decoding; Mixed selectivity; Multivariate pattern analysis; Pseudo-population decoding; Cross-validated decoding statistics | Decoding and representational geometry
 alphacsc/alphacsc | alphacsc | Sparse coding; Oscillatory burst detection | Convolutional sparse coding for signals
@@ -305,7 +305,7 @@ cornellius-gp/gpytorch | GPyTorch | Gaussian process tuning models; Gaussian pro
 SheffieldML/GPy | GPy | Gaussian process tuning models; Gaussian process latent models | Gaussian processes in Python
 
 # --- latent dynamics and dimensionality reduction
-AdaptiveMotorControlLab/CEBRA | CEBRA | Contrastive latent embedding; Dimensionality reduction; Supervised manifold methods | Embeddings from joint behaviour and activity
+AdaptiveMotorControlLab/CEBRA | CEBRA | Contrastive latent embedding; Dimensionality reduction; Supervised manifold methods; Neural alignment across sessions | Embeddings from joint behaviour and activity
 machenslab/dPCA | dPCA | Demixed PCA | Demixed principal components
 bantin/jPCA | jPCA (Python) | jPCA and rotational dynamics | Rotational dynamics
 ahwillia/tensortools | tensortools | Tensor component analysis; Nonnegative tensor factorization | Tensor decomposition for trials
@@ -316,14 +316,14 @@ pavlin-policar/openTSNE | openTSNE | Nonlinear manifold learning; t-SNE | Fast t
 MouseLand/rastermap | Rastermap | Nonlinear manifold learning; Neural data visualization | Sorts neurons to show structure
 Dynamics-of-Neural-Systems-Lab/MARBLE | MARBLE | Latent variable dynamics models; Nonlinear manifold learning | Geometric deep learning of dynamics
 jameschapman19/cca_zoo | cca-zoo | Canonical correlation analysis; Partial least squares; Deep CCA | Canonical correlation variants
-joao-semedo/communication-subspace | communication-subspace | Canonical correlation analysis; Communication subspaces | Communication subspaces between areas
+joao-semedo/communication-subspace | communication-subspace | Canonical correlation analysis; Communication subspaces; Multi-region latent models | Communication subspaces between areas
 scikit-learn-contrib/scikit-dimension | scikit-dimension | Intrinsic dimensionality estimation | Intrinsic dimension estimators
 sbi-dev/sbi | sbi | Simulation-based inference; Parameter estimation; Neuronal degeneracy; Amortized inference; Neural posterior estimation; Neural likelihood estimation; Simulation-based calibration | Simulation-based inference toolkit
-lindermanlab/ssm | SSM | Hidden Markov models; Switching linear dynamical systems; Linear dynamical systems; State-dependent behaviour models; Latent variable dynamics models; Autoregressive HMM; GLM-HMM; Metastable state sequences | State-space models in Python
-probml/dynamax | Dynamax | Hidden Markov models; Linear dynamical systems; Data assimilation; Switching linear dynamical systems; Autoregressive HMM | State-space models in JAX
+lindermanlab/ssm | SSM | Hidden Markov models; Switching linear dynamical systems; Linear dynamical systems; State-dependent behaviour models; Latent variable dynamics models; Autoregressive HMM; GLM-HMM; Metastable state sequences; Poisson latent dynamics | State-space models in Python
+probml/dynamax | Dynamax | Hidden Markov models; Linear dynamical systems; Data assimilation; Switching linear dynamical systems; Autoregressive HMM; Poisson latent dynamics; Hidden semi-Markov models | State-space models in JAX
 hmmlearn/hmmlearn | hmmlearn | Hidden Markov models | Hidden Markov models
 zashwood/glm-hmm | glm-hmm | State-dependent behaviour models; GLM-HMM | Fits GLM-HMMs to choices
-arsedler9/lfads-torch | lfads-torch | LFADS; Latent variable dynamics models; Sequential autoencoders for spikes; Hyperparameter search for LFADS | LFADS in PyTorch
+arsedler9/lfads-torch | lfads-torch | LFADS; Latent variable dynamics models; Sequential autoencoders for spikes; Hyperparameter search for LFADS; Sequential VAE | LFADS in PyTorch
 snel-repo/autolfads-tf2 | AutoLFADS | LFADS; Sequential autoencoders for spikes; Hyperparameter search for LFADS | LFADS with automatic tuning
 snel-repo/neural-data-transformers | Neural Data Transformers | Neural data transformers; Masked modelling of spikes | Transformer for spiking activity
 joel99/context_general_bci | NDT2 | Neural data transformers; Motor BCI decoders; Spiking activity foundation models; Multi-session pretraining | Multi-context neural transformer
@@ -354,22 +354,22 @@ churchlandlab/wfield | wfield | Widefield and voltage imaging analysis; Haemodyn
 LernerLab/GuPPy | GuPPy | Fibre photometry analysis; Isosbestic correction; Photometry peak analysis | Fibre photometry analysis
 brainglobe/cellfinder | cellfinder | Histology and atlas registration; cFos mapping; Nucleus counting | Whole-brain cell detection
 brainglobe/brainreg | brainreg | Histology and atlas registration; Regional quantification | Registers brains to atlases
-brainglobe/brainglobe-atlasapi | BrainGlobe Atlas API | Histology and atlas registration; Brain parcellation and atlases; Allen Brain Observatory and atlases | Access to anatomical atlases
+brainglobe/brainglobe-atlasapi | BrainGlobe Atlas API | Histology and atlas registration; Brain parcellation and atlases; Allen Brain Observatory and atlases; Atlas generation tools; Allen mouse CCF; Zebrafish atlases; Waxholm rat atlas | Access to anatomical atlases
 brainglobe/brainrender | brainrender | Neural data visualization | 3D anatomical rendering
 scverse/scanpy | Scanpy | Transcriptomic and cell-type analysis; Clustering and marker genes | Single-cell expression analysis
 satijalab/seurat | Seurat | Transcriptomic and cell-type analysis; Clustering and marker genes; Reference mapping | Single-cell analysis in R
-AllenInstitute/AllenSDK | AllenSDK | Allen Brain Observatory and atlases; Generalized integrate-and-fire; Tract-tracing connectomes; Mouse connectivity atlas tools; Allen mouse CCF; Visual stimulus-response datasets | Access to Allen Institute data
+AllenInstitute/AllenSDK | AllenSDK | Allen Brain Observatory and atlases; Generalized integrate-and-fire; Tract-tracing connectomes; Mouse connectivity atlas tools; Allen mouse CCF; Visual stimulus-response datasets; Projection mapping | Access to Allen Institute data
 AllenInstitute/abc_atlas_access | ABC Atlas access | Transcriptomic and cell-type analysis; Allen Brain Observatory and atlases | Whole-brain cell type atlas
 
 # --- signals: EEG, MEG, LFP
-mne-tools/mne-python | MNE-Python | Spectral analysis; Minimum norm estimation; Beamforming; Dipole fitting; Event-related potentials; Filtering and preprocessing; Artifact removal; Fourier and multitaper methods; Wavelet analysis; EEG and MEG head models; Permutation and cluster statistics; Source localization; Line noise removal and re-referencing; Hilbert transform and instantaneous phase; Current source density analysis; Classification decoding; Time-resolved decoding; Temporal generalization; Cluster-based permutation test; Threshold-free cluster enhancement; Welch power spectrum; Morlet wavelet transform; Average and REST reference; Laplacian and current source density reference; Boundary element head models; Template head models; Electrode coregistration; dSPM and sLORETA; Exact LORETA; LCMV beamformer; DICS beamformer; Signal space separation; Common spatial patterns; Topographic maps | MEG and EEG analysis in Python
-mne-tools/mne-connectivity | MNE-Connectivity | Coherence and phase locking value; Envelope correlation; Granger causality; Spectral Granger causality; Phase lag index; Imaginary coherence; Pairwise phase consistency; Amplitude envelope correlation; Source space connectivity; Chord and circle diagrams | Connectivity measures for M/EEG
+mne-tools/mne-python | MNE-Python | Spectral analysis; Minimum norm estimation; Beamforming; Dipole fitting; Event-related potentials; Filtering and preprocessing; Artifact removal; Fourier and multitaper methods; Wavelet analysis; EEG and MEG head models; Permutation and cluster statistics; Source localization; Line noise removal and re-referencing; Hilbert transform and instantaneous phase; Current source density analysis; Classification decoding; Time-resolved decoding; Temporal generalization; Cluster-based permutation test; Threshold-free cluster enhancement; Welch power spectrum; Morlet wavelet transform; Average and REST reference; Laplacian and current source density reference; Boundary element head models; Template head models; Electrode coregistration; dSPM and sLORETA; Exact LORETA; LCMV beamformer; DICS beamformer; Signal space separation; Common spatial patterns; Topographic maps; Distributed source imaging; Cardiac artifact removal; Mismatch negativity | MEG and EEG analysis in Python
+mne-tools/mne-connectivity | MNE-Connectivity | Coherence and phase locking value; Envelope correlation; Granger causality; Spectral Granger causality; Phase lag index; Imaginary coherence; Pairwise phase consistency; Amplitude envelope correlation; Source space connectivity; Chord and circle diagrams; Connectivity matrix plots | Connectivity measures for M/EEG
 mne-tools/mne-bids | MNE-BIDS | Brain Imaging Data Structure; BIDS for electrophysiology | BIDS for electrophysiology
 mne-tools/mne-icalabel | MNE-ICALabel | Artifact removal; Component classification; Ocular artifact correction; Muscle artifact removal | Labels ICA components
 fieldtrip/fieldtrip | FieldTrip | Beamforming; Permutation and cluster statistics; Fourier and multitaper methods; Event-related potentials; Source localization; Coherence and phase locking value; Granger causality; Cluster-based permutation test; Phase lag index; Pairwise phase consistency; Phase locking of spikes; LCMV beamformer | MATLAB toolbox for M/EEG
-sccn/eeglab | EEGLAB | Artifact removal; Event-related potentials; Filtering and preprocessing; Independent component analysis | MATLAB EEG processing
-ucdavis/erplab | ERPLAB | Event-related potentials; ERP data quality measures; P300 component | ERP analysis in MATLAB
-brainstorm-tools/brainstorm3 | Brainstorm | Source localization; Minimum norm estimation; Event-related potentials; EEG and MEG head models; dSPM and sLORETA | M/EEG and intracranial analysis
+sccn/eeglab | EEGLAB | Artifact removal; Event-related potentials; Filtering and preprocessing; Independent component analysis; High-density EEG pipelines | MATLAB EEG processing
+ucdavis/erplab | ERPLAB | Event-related potentials; ERP data quality measures; P300 component; N400 and P600; Error-related negativity; Lateralized readiness potential | ERP analysis in MATLAB
+brainstorm-tools/brainstorm3 | Brainstorm | Source localization; Minimum norm estimation; Event-related potentials; EEG and MEG head models; dSPM and sLORETA; Distributed source imaging; Interictal spike detection | M/EEG and intracranial analysis
 sccn/clean_rawdata | clean_rawdata | Artifact removal; Artifact subspace reconstruction | Artifact subspace reconstruction
 DiGyt/asrpy | asrpy | Artifact removal; Artifact subspace reconstruction | Artifact subspace reconstruction in Python
 autoreject/autoreject | autoreject | Artifact removal; Automatic bad channel detection | Automatic trial rejection
@@ -377,8 +377,8 @@ sappelhoff/pyprep | PyPREP | Line noise removal and re-referencing; Filtering an
 nbara/python-meegkit | MEEGkit | Artifact removal; Line noise removal and re-referencing; Steady-state evoked potentials; Artifact subspace reconstruction; Notch and Zapline cleaning | Denoising and SSVEP methods
 fooof-tools/fooof | specparam (FOOOF) | Aperiodic component analysis; Spectral analysis; Spectral parameterization | Separates rhythms from 1/f background
 bycycle-tools/bycycle | bycycle | Oscillatory burst detection; Cycle-by-cycle analysis | Cycle-by-cycle waveform analysis
-neurodsp-tools/neurodsp | NeuroDSP | Spectral analysis; Oscillatory burst detection; Filtering and preprocessing; Hilbert transform and instantaneous phase; Linear systems and convolution; Aperiodic component analysis; Welch power spectrum; Morlet wavelet transform | Signal processing for neural time series
-EtienneCmb/tensorpac | Tensorpac | Phase-amplitude coupling; Modulation index; Comodulograms | Phase-amplitude coupling
+neurodsp-tools/neurodsp | NeuroDSP | Spectral analysis; Oscillatory burst detection; Filtering and preprocessing; Hilbert transform and instantaneous phase; Linear systems and convolution; Aperiodic component analysis; Welch power spectrum; Morlet wavelet transform; Burst detection | Signal processing for neural time series
+EtienneCmb/tensorpac | Tensorpac | Phase-amplitude coupling; Modulation index; Comodulograms; Time-resolved coupling | Phase-amplitude coupling
 voytekresearch/pacpy | pacpy | Phase-amplitude coupling; Modulation index; Comodulograms | Phase-amplitude coupling measures
 Eden-Kramer-Lab/spectral_connectivity | spectral_connectivity | Coherence and phase locking value; Granger causality; Fourier and multitaper methods; Spectral analysis; Spectral Granger causality; Directed transfer function; Partial directed coherence; Multitaper spectrogram; Phase lag index; Imaginary coherence | Multitaper connectivity
 https://chronux.org {MATLAB} | Chronux | Fourier and multitaper methods; Spike-field coherence; Spectral analysis; Multitaper spectrogram | Multitaper analysis for spikes and fields
@@ -402,7 +402,7 @@ PytorchConnectomics/pytorch_connectomics | PyTorch Connectomics | Electron micro
 google/ffn | Flood-filling networks | Electron microscopy reconstruction; Neuron instance segmentation; Flood-filling networks | Neuron segmentation in EM volumes
 catmaid/CATMAID | CATMAID | Electron microscopy reconstruction; Collaborative proofreading | Collaborative tracing
 CAVEconnectome/CAVEclient | CAVEclient | Electron microscopy reconstruction; Collaborative proofreading | Access to MICrONS and FlyWire
-connectome-neuprint/neuprint-python | neuprint-python | Electron microscopy reconstruction; Connectomics; Whole-organism circuit models; Hemibrain and neuPrint | Queries fly connectomes
+connectome-neuprint/neuprint-python | neuprint-python | Electron microscopy reconstruction; Connectomics; Whole-organism circuit models; Hemibrain and neuPrint; Synapse-resolution statistics | Queries fly connectomes
 graspologic-org/graspologic | graspologic | Connectome graph matching; Graph theory; Connectomics | Network statistics and matching
 philshiu/Drosophila_brain_model | Drosophila brain model | Whole-organism circuit models; Leaky integrate-and-fire; Fly whole-brain models; Fly connectome simulation | Spiking model of the whole fly brain
 TuragaLab/flyvis | flyvis | Whole-organism circuit models; Motion detection models; Data-constrained RNN; Fly T4 and T5 motion circuit; Fly visual system models | Connectome-constrained fly vision model
@@ -413,13 +413,13 @@ MRtrix3/mrtrix3 | MRtrix3 | Diffusion tractography; Connectomics; Probabilistic 
 frankyeh/DSI-Studio | DSI Studio | Diffusion tractography; Deterministic tractography; Tractography visualisation | Tractography tool
 AthenaEPI/dmipy | Dmipy | Microstructure modelling; NODDI | Diffusion microstructure modelling
 daducci/AMICO | AMICO | Microstructure modelling; NODDI | Fast NODDI fitting
-nilearn/nilearn | Nilearn | fMRI analysis; General linear model for fMRI; Seed-based and ICA networks; Functional connectivity; Partial correlation networks; Brain parcellation and atlases; Classification decoding; Searchlight decoding; Resting-state network maps; Confound regression; First-level design matrices; Group-level inference; Schaefer and Yeo parcellations; Glass brain and slice plots | Statistics and learning for neuroimaging
-nipreps/fmriprep | fMRIPrep | fMRI preprocessing; Surface-based preprocessing | Robust fMRI preprocessing
+nilearn/nilearn | Nilearn | fMRI analysis; General linear model for fMRI; Seed-based and ICA networks; Functional connectivity; Partial correlation networks; Brain parcellation and atlases; Classification decoding; Searchlight decoding; Resting-state network maps; Confound regression; First-level design matrices; Group-level inference; Schaefer and Yeo parcellations; Glass brain and slice plots; Finite impulse response models; HRF estimation libraries; Connectivity matrix plots; Non-parametric fMRI inference | Statistics and learning for neuroimaging
+nipreps/fmriprep | fMRIPrep | fMRI preprocessing; Surface-based preprocessing; Slice timing and realignment; BIDS derivatives | Robust fMRI preprocessing
 nipreps/mriqc | MRIQC | fMRI preprocessing; Automated MRI quality metrics | MRI quality control
-spm/spm | SPM | General linear model for fMRI; Dynamic causal modelling; Voxel-based morphometry; Effective connectivity; Haemodynamic response modelling; Psychophysiological interaction; Active inference; Bayesian model comparison; DCM for fMRI; DCM for EEG and MEG; Spectral and regression DCM; Parametric empirical Bayes; First-level design matrices; Group-level inference | Statistical parametric mapping
+spm/spm | SPM | General linear model for fMRI; Dynamic causal modelling; Voxel-based morphometry; Effective connectivity; Haemodynamic response modelling; Psychophysiological interaction; Active inference; Bayesian model comparison; DCM for fMRI; DCM for EEG and MEG; Spectral and regression DCM; Parametric empirical Bayes; First-level design matrices; Group-level inference; Slice timing and realignment; Balloon model | Statistical parametric mapping
 afni/afni | AFNI | General linear model for fMRI; fMRI preprocessing; Mixed-effects models | fMRI analysis suite
-https://fsl.fmrib.ox.ac.uk/fsl/docs/ {C++} | FSL | General linear model for fMRI; fMRI preprocessing; Seed-based and ICA networks; Diffusion tractography; Voxel-based morphometry; Linear registration; First-level design matrices; Group-level inference; Diffusion tensor imaging | MRI analysis library
-freesurfer/freesurfer | FreeSurfer | Cortical surface reconstruction; Structural imaging analysis; Brain parcellation and atlases; Subcortical and hippocampal segmentation; Cortical thickness; Surface registration | Cortical surface analysis
+https://fsl.fmrib.ox.ac.uk/fsl/docs/ {C++} | FSL | General linear model for fMRI; fMRI preprocessing; Seed-based and ICA networks; Diffusion tractography; Voxel-based morphometry; Linear registration; First-level design matrices; Group-level inference; Diffusion tensor imaging; Dual regression | MRI analysis library
+freesurfer/freesurfer | FreeSurfer | Cortical surface reconstruction; Structural imaging analysis; Brain parcellation and atlases; Subcortical and hippocampal segmentation; Cortical thickness; Surface registration; Longitudinal registration | Cortical surface analysis
 ANTsX/ANTs | ANTs | Structural imaging analysis; Histology and atlas registration; Linear registration; Diffeomorphic registration; Template construction; Bias field correction; Cortical thickness | Image registration
 Deep-MI/FastSurfer | FastSurfer | Cortical surface reconstruction; Skull stripping; Whole-brain parcellation networks; Deep learning surface reconstruction | Deep-learning FreeSurfer alternative
 ChristianGaser/cat12 | CAT12 | Voxel-based morphometry; Structural imaging analysis; Cortical thickness | Morphometry for SPM
@@ -436,7 +436,7 @@ bids-standard/bids-specification | BIDS specification | Brain Imaging Data Struc
 cosanlab/nltools | nltools | Inter-subject correlation; Hyperalignment; General linear model for fMRI | Neuroimaging analysis tools
 snastase/isc-tutorial | isc-tutorial | Inter-subject correlation; Inter-subject functional connectivity | Inter-subject correlation tutorial
 MICA-MNI/BrainSpace | BrainSpace | Functional gradients; Principal cortical gradient; Gradient alignment | Cortical gradients
-netneurolab/neuromaps | neuromaps | PET and molecular imaging models; Structural imaging analysis; Null models for brain networks; Spatial autocorrelation-preserving nulls; Spatially constrained nulls; Transcriptomic-imaging correlation; Receptor density maps | Compares brain maps
+netneurolab/neuromaps | neuromaps | PET and molecular imaging models; Structural imaging analysis; Null models for brain networks; Spatial autocorrelation-preserving nulls; Spatially constrained nulls; Transcriptomic-imaging correlation; Receptor density maps; Coordinate transforms between spaces | Compares brain maps
 netneurolab/hansen_receptors | hansen_receptors | PET and molecular imaging models; Receptor density maps | Neurotransmitter receptor maps
 makism/dyconnmap | dyconnmap | Dynamic functional connectivity; Coherence and phase locking value; Phase-amplitude coupling; Sliding-window connectivity | Dynamic connectome mapping
 OHBA-analysis/osl-dynamics | osl-dynamics | Dynamic functional connectivity; Hidden Markov models; Hidden Markov burst detection; Hidden Markov brain states | Dynamic brain state models
@@ -464,14 +464,14 @@ lnccbrown/HSSM | HSSM | Hierarchical Bayesian DDM; Drift-diffusion model; Linear
 mwshinn/PyDDM | PyDDM | Drift-diffusion model; Collapsing bounds and urgency models; Race and leaky competing accumulator models; Generalized drift-diffusion | Generalised drift-diffusion models
 rtdists/rtdists | rtdists | Linear ballistic accumulator; Drift-diffusion model | Response time distributions in R
 ampl-psych/EMC2 | EMC2 | Evidence accumulation models; Linear ballistic accumulator; Race and leaky competing accumulator models; Hierarchical Bayesian DDM; Racing diffusion model; Lognormal race model | Evidence accumulation in R
-laurafontanesi/rlssm | rlssm | Rescorla-Wagner model; Drift-diffusion model; Race and leaky competing accumulator models | Joint learning and decision models
-CCS-Lab/hBayesDM | hBayesDM | Rescorla-Wagner model; Computational phenotyping; Model-based and model-free control; Multi-armed bandits; Addiction models; Computational psychiatry; Pearce-Hall and associability models; Signal detection theory; Two-step task; Dual learning rates; Softmax choice models | Bayesian modelling of decision tasks
+laurafontanesi/rlssm | rlssm | Rescorla-Wagner model; Drift-diffusion model; Race and leaky competing accumulator models; Forgetting and perseveration | Joint learning and decision models
+CCS-Lab/hBayesDM | hBayesDM | Rescorla-Wagner model; Computational phenotyping; Model-based and model-free control; Multi-armed bandits; Addiction models; Computational psychiatry; Pearce-Hall and associability models; Signal detection theory; Two-step task; Dual learning rates; Softmax choice models; Forgetting and perseveration | Bayesian modelling of decision tasks
 payampiray/cbm | cbm | Model selection and recovery; Bayesian model comparison; Computational phenotyping; Softmax choice models; Random-effects model selection | Hierarchical Bayesian model comparison
 ComputationalPsychiatry/ActionModels.jl | ActionModels.jl | Computational phenotyping; Rescorla-Wagner model; Computational psychiatry | Behavioural modelling in Julia
 bgalbraith/bandits | bandits | Multi-armed bandits; Thompson sampling; Upper confidence bound exploration | Multi-armed bandit algorithms
-SMPyBandits/SMPyBandits | SMPyBandits | Multi-armed bandits; Thompson sampling; Upper confidence bound exploration | Bandit simulation library
-awjuliani/neuro-nav | neuro-nav | Successor representation; Temporal-difference learning; Q-learning and SARSA; Actor-critic models; Model-based and model-free control; Distributional reinforcement learning; Reinforcement learning; Eligibility traces | RL algorithms and tasks for neuroscience
-ShangtongZhang/reinforcement-learning-an-introduction | Sutton and Barto code | Temporal-difference learning; Q-learning and SARSA; Actor-critic models; Eligibility traces; Multi-armed bandits; Model-based and model-free control | Code for the RL textbook
+SMPyBandits/SMPyBandits | SMPyBandits | Multi-armed bandits; Thompson sampling; Upper confidence bound exploration; Restless bandits | Bandit simulation library
+awjuliani/neuro-nav | neuro-nav | Successor representation; Temporal-difference learning; Q-learning and SARSA; Actor-critic models; Model-based and model-free control; Distributional reinforcement learning; Reinforcement learning; Eligibility traces; Hierarchical reinforcement learning; Predictive maps in hippocampus; Successor features | RL algorithms and tasks for neuroscience
+ShangtongZhang/reinforcement-learning-an-introduction | Sutton and Barto code | Temporal-difference learning; Q-learning and SARSA; Actor-critic models; Eligibility traces; Multi-armed bandits; Model-based and model-free control; TD(lambda) and eligibility | Code for the RL textbook
 HumanCompatibleAI/imitation | imitation | Inverse reinforcement learning | Imitation and reward learning
 infer-actively/pymdp | pymdp | Active inference; Expected free energy planning | Active inference in discrete state spaces
 ComputationalPsychiatry/ActiveInference.jl | ActiveInference.jl | Active inference; Expected free energy planning | Active inference in Julia
@@ -495,7 +495,7 @@ SoarGroup/Soar | Soar | Soar; Cognitive architectures | Cognitive architecture
 PrincetonUniversity/PsyNeuLink | PsyNeuLink | Cognitive architectures; Race and leaky competing accumulator models; Contextual and top-down modulation models; Drift-diffusion model; Leaky competing accumulator | Block modelling of mind and brain
 AutoResearch/autora | AutoRA | Model selection and recovery | Automated behavioural research
 Farama-Foundation/PettingZoo | PettingZoo | Social and multi-agent models; Reinforcement learning environments; Cooperative games | Multi-agent environments
-DeepLabCut/DeepLabCut | DeepLabCut | Pose estimation; Behavioural quantification; 2D animal pose estimation; Multi-animal identity tracking | Markerless pose estimation
+DeepLabCut/DeepLabCut | DeepLabCut | Pose estimation; Behavioural quantification; 2D animal pose estimation; Multi-animal identity tracking; Primate behaviour tracking | Markerless pose estimation
 talmolab/sleap | SLEAP | Pose estimation; Behavioural quantification; 2D animal pose estimation; Real-time pose tracking; Multi-animal identity tracking | Multi-animal pose tracking
 lambdaloop/anipose | Anipose | Pose estimation; 3D pose triangulation | 3D pose estimation
 paninski-lab/lightning-pose | Lightning Pose | Pose estimation; 2D animal pose estimation | Semi-supervised pose estimation
@@ -505,8 +505,8 @@ LINCellularNeuroscience/VAME | VAME | Behavioural segmentation; Syllable discove
 YttriLab/B-SOID | B-SOiD | Behavioural segmentation; Unsupervised behaviour embedding | Unsupervised behaviour segmentation
 sgoldenlab/simba | SimBA | Behavioural segmentation; Social and multi-agent models; Supervised behaviour classifiers; Rodent social behaviour | Supervised behaviour classification
 MouseLand/facemap | Facemap | Pose estimation; Encoding models; Rodent eye tracking; Hand and face tracking | Mouse face tracking and neural prediction
-psychopy/psychopy | PsychoPy | Experiment control and stimulus presentation; Psychophysics; Adaptive staircases; Visual stimulus generation | Runs behavioural experiments
-Psychtoolbox-3/Psychtoolbox-3 | Psychtoolbox-3 | Experiment control and stimulus presentation; Adaptive staircases; Psychophysics; QUEST; Visual stimulus generation | MATLAB stimulus presentation
+psychopy/psychopy | PsychoPy | Experiment control and stimulus presentation; Psychophysics; Adaptive staircases; Visual stimulus generation; Auditory stimulus generation; Naturalistic image and video stimuli; Reaction time precision | Runs behavioural experiments
+Psychtoolbox-3/Psychtoolbox-3 | Psychtoolbox-3 | Experiment control and stimulus presentation; Adaptive staircases; Psychophysics; QUEST; Visual stimulus generation; Auditory stimulus generation; Stimulus timing and photodiodes; Reaction time precision | MATLAB stimulus presentation
 jspsych/jsPsych | jsPsych | Experiment control and stimulus presentation; Browser experiments | Browser experiments
 open-cogsci/OpenSesame | OpenSesame | Experiment control and stimulus presentation | Graphical experiment builder
 bonsai-rx/bonsai | Bonsai | Experiment control and stimulus presentation; Closed-loop neuromodulation; Real-time processing frameworks | Reactive closed-loop experiments
@@ -577,7 +577,7 @@ acerbilab/vbmc | VBMC | Variational inference; Bayesian model comparison | Varia
 meta-pytorch/botorch | BoTorch | Bayesian optimization; Gaussian process surrogates | Bayesian optimisation in PyTorch
 optuna/optuna | Optuna | Bayesian optimization; Parameter estimation; Tree-structured Parzen search | Hyperparameter optimisation
 MBB-team/VBA-toolbox | VBA toolbox | Variational inference; Bayesian model comparison; Model selection and recovery; Random-effects model selection | Variational Bayesian analysis in MATLAB
-NeurodataWithoutBorders/pynwb | PyNWB | Neurodata Without Borders | NWB in Python
+NeurodataWithoutBorders/pynwb | PyNWB | Neurodata Without Borders; NWB extensions | NWB in Python
 NeurodataWithoutBorders/matnwb | MatNWB | Neurodata Without Borders | NWB in MATLAB
 catalystneuro/neuroconv | NeuroConv | Neurodata Without Borders; NWB conversion | Converts data to NWB
 dandi/dandi-cli | DANDI client | DANDI and OpenNeuro | Uploads and downloads neurophysiology data
@@ -623,19 +623,19 @@ aplbrain/grandiso-networkx | Grand Isomorphisms | Connectome queries and motif s
 flyconnectome/cocoa | cocoa | Neuron matching across datasets; Fly connectome tools; Connectivity-based cell typing | Compares cell types across connectomes
 natverse/coconatfly | coconatfly | Neuron matching across datasets; Fly connectome tools; Connectivity-based cell typing; Fly connectome analysis in R | Comparative fly connectomics in R
 natverse/neuprintr | neuprintr | Fly connectome tools; Connectome queries and motif search; Hemibrain and neuPrint; Fly connectome analysis in R | R client for neuPrint
-natverse/nat.nblast | nat.nblast | Neuron matching across datasets; Fly connectome analysis in R | NBLAST neuron similarity in R
+natverse/nat.nblast | nat.nblast | Neuron matching across datasets; Fly connectome analysis in R; Morphology clustering | NBLAST neuron similarity in R
 navis-org/fafbseg-py | fafbseg-py | Fly connectome tools; FlyWire | FlyWire data in Python
-navis-org/navis-flybrains | navis-flybrains | Fly connectome tools; Brain atlases and coordinate frameworks; Fly template brains | Transforms between fly template brains
+navis-org/navis-flybrains | navis-flybrains | Fly connectome tools; Brain atlases and coordinate frameworks; Fly template brains; Coordinate transforms between spaces | Transforms between fly template brains
 flyconnectome/flywire_annotations | FlyWire annotations | Fly connectome tools; FlyWire | Cell type annotations for FlyWire
 YijieYin/connectome_interpreter | Connectome interpreter | Connectome queries and motif search; Fly connectome tools; Information flow in connectomes | Tracks influence through a connectome
 FlyBrainLab/FlyBrainLab | FlyBrainLab | Fly connectome tools; Whole-organism circuit models | Fly brain exploration and simulation
 eonsystemspbc/fly-brain | fly-brain | Whole-organism circuit models; Fly connectome tools; Fly whole-brain models; Fly connectome simulation | Fly brain emulation across simulators
 openworm/ConnectomeToolbox | ConnectomeToolbox | C. elegans connectome tools | Compares published worm connectomes
 openworm/owmeta | owmeta | C. elegans connectome tools; Ontologies and knowledge graphs; Worm gene expression | Worm anatomy and physiology data
-berenslab/MorphoPy | MorphoPy | Morphology reconstruction and analysis; Morphometrics and Sholl analysis | Neuron morphology statistics
+berenslab/MorphoPy | MorphoPy | Morphology reconstruction and analysis; Morphometrics and Sholl analysis; Morphology clustering | Neuron morphology statistics
 MICA-MNI/micapipe | micapipe | Structural connectome pipelines; Functional gradients | Multimodal connectome processing
 connectomicslab/connectomemapper3 | Connectome Mapper 3 | Structural connectome pipelines | BIDS connectome pipeline
-PennLINC/qsiprep | QSIPrep | Structural connectome pipelines; Diffusion tractography; Susceptibility distortion correction | Diffusion MRI preprocessing
+PennLINC/qsiprep | QSIPrep | Structural connectome pipelines; Diffusion tractography; Susceptibility distortion correction; BIDS derivatives | Diffusion MRI preprocessing
 MIC-DKFZ/TractSeg | TractSeg | Diffusion tractography; Tract segmentation | Fast white matter bundle segmentation
 SlicerDMRI/whitematteranalysis | whitematteranalysis | Diffusion tractography; Tract segmentation | Tractography clustering
 
@@ -761,10 +761,10 @@ cortex-lab/allenCCF | allenCCF | Probe track reconstruction; Brain atlases and c
 brainglobe/brainglobe-segmentation | brainglobe-segmentation | Probe track reconstruction; Regional quantification | Traces probes and regions in atlas space
 brainglobe/brainglobe-workflows | BrainGlobe workflows | Whole-brain clearing pipelines; Cell counting in sections | Cell mapping workflows
 ChristophKirst/ClearMap2 | ClearMap 2 | Whole-brain clearing pipelines; Light-sheet processing; cFos mapping; iDISCO analysis | Cleared-brain cell and vessel analysis
-AICONSlab/MIRACL | MIRACL | Whole-brain clearing pipelines; Section registration; CLARITY analysis | Cleared tissue registration
+AICONSlab/MIRACL | MIRACL | Whole-brain clearing pipelines; Section registration; CLARITY analysis; Projection mapping | Cleared tissue registration
 abria/TeraStitcher | TeraStitcher | Light-sheet processing; Whole-brain clearing pipelines; Stitching of tiled volumes | Stitches terabyte volumes
 AllenInstitute/ccf_streamlines | ccf_streamlines | Brain atlases and coordinate frameworks; Allen mouse CCF | Flattens Allen atlas data
-int-brain-lab/iblatlas | iblatlas | Brain atlases and coordinate frameworks; Allen mouse CCF | Mouse brain atlas objects
+int-brain-lab/iblatlas | iblatlas | Brain atlases and coordinate frameworks; Allen mouse CCF; Coordinate transforms between spaces | Mouse brain atlas objects
 marcomusy/vedo | vedo | 3D anatomical rendering; Neuron and connectome rendering | 3D scenes in Python
 brainglobe/brainrender-napari | brainrender-napari | 3D anatomical rendering | Atlas viewing in napari
 
@@ -821,7 +821,7 @@ eegdash/EEGDash | EEGDash | EEG and MEG datasets; EEG deep learning; EEG benchma
 wjq-learning/EEGMamba | EEGMamba | EEG deep learning; Large brain-signal foundation models; EEG foundation models | State-space EEG foundation model
 snailpt/CTNet | CTNet | EEG deep learning; P300 and motor imagery BCI; EEG transformers | EEG motor imagery transformer
 NeuroTechX/EEG-ExPy | EEG-ExPy | Online and human experiments; EEG acquisition hardware | Ready-made EEG experiments
-methlabUZH/automagic | Automagic | EEG preprocessing pipelines; Standardized EEG reporting; EEG quality metrics | Automated EEG preprocessing
+methlabUZH/automagic | Automagic | EEG preprocessing pipelines; Standardized EEG reporting; EEG quality metrics; High-density EEG pipelines | Automated EEG preprocessing
 VisLab/EEG-Clean-Tools | PREP | EEG preprocessing pipelines; Line noise removal and re-referencing; Automatic bad channel detection | PREP pipeline in MATLAB
 NeilwBailey/RELAX | RELAX | EEG preprocessing pipelines; Artifact removal; Ocular artifact correction; Muscle artifact removal | EEG cleaning pipeline
 PINE-Lab/HAPPE | HAPPE | EEG preprocessing pipelines; Infant and developmental EEG | Pipeline for developmental EEG
@@ -852,7 +852,7 @@ nipy/heudiconv | HeuDiConv | DICOM conversion and organisation; Brain Imaging Da
 UNFmontreal/Dcm2Bids | Dcm2Bids | DICOM conversion and organisation; Brain Imaging Data Structure; BIDS converters | DICOM to BIDS
 Donders-Institute/bidscoin | BIDScoin | DICOM conversion and organisation; Brain Imaging Data Structure; BIDS converters | Graphical BIDS conversion
 nipy/nibabel | NiBabel | File format readers; DICOM conversion and organisation; Neuroimaging file readers | Reads neuroimaging files
-ANTsX/ANTsPy | ANTsPy | Image registration and normalisation; Diffeomorphic registration | ANTs in Python
+ANTsX/ANTsPy | ANTsPy | Image registration and normalisation; Diffeomorphic registration; Elastic refinement of sections | ANTs in Python
 SuperElastix/elastix | elastix | Image registration and normalisation; Diffeomorphic registration | Medical image registration
 voxelmorph/voxelmorph | VoxelMorph | Image registration and normalisation; Deep learning for neuroimaging; Learning-based registration | Learned registration
 MIC-DKFZ/HD-BET | HD-BET | Brain extraction and segmentation; Skull stripping | Brain extraction
@@ -913,7 +913,7 @@ cbrnr/sigviewer | SigViewer | EEG and signal browsers; EDF viewers | Views biosi
 holgern/pyedflib | pyEDFlib | File format readers; EEG and signal browsers; EDF and BDF libraries | Reads EDF files
 NeuralEnsemble/ephyviewer | ephyviewer | EEG and signal browsers; Spike and raster visualisation; Time series scrolling | Synchronised ephys viewers
 SpikeInterface/spikeinterface-gui | SpikeInterface GUI | Spike and raster visualisation; Sorting quality metrics; Manual curation | Views sorting results
-flatironinstitute/figurl | Figurl | Spike and raster visualisation | Shareable interactive figures
+flatironinstitute/figurl | Figurl | Spike and raster visualisation; Interactive dashboards | Shareable interactive figures
 flatironinstitute/neurosift | Neurosift | Spike and raster visualisation; Neurodata Without Borders; DANDI and OpenNeuro; NWB viewers | Browses NWB files online
 paulcbogdan/NiChord | NiChord | Brain network visualisation; Chord and circle diagrams | Chord diagrams for connectivity
 sidchop/brainconn | brainconn | Brain network visualisation; 3D network renderers | Connectivity plots in R
@@ -929,7 +929,7 @@ teanijarv/yabplot | yabplot | Publication brain plots | Brain plots in Python
 razvanmarinescu/brain-coloring | BrainPainter | Publication brain plots | Brain colouring software
 
 # --- open data and learning
-NeurodataWithoutBorders/nwb-schema | NWB schema | Data standards; Neurodata Without Borders; Metadata schemas | NWB format specification
+NeurodataWithoutBorders/nwb-schema | NWB schema | Data standards; Neurodata Without Borders; Metadata schemas; NWB extensions | NWB format specification
 openlists/ElectrophysiologyData | Electrophysiology data list | Curated tool lists; EEG and MEG datasets | Open electrophysiology datasets
 openlists/ElectrophysiologySoftware | Electrophysiology software list | Curated tool lists | M/EEG software list
 meagmohit/EEG-Datasets | EEG-Datasets | EEG and MEG datasets; Curated tool lists | Public EEG datasets
@@ -944,7 +944,7 @@ neurreps/awesome-neural-geometry | awesome-neural-geometry | Curated tool lists;
 bahanonu/imaging_tools | imaging_tools | Curated tool lists; Calcium and voltage imaging analysis | Table of imaging tools
 NeuromatchAcademy/course-content | Neuromatch: computational neuroscience | Courses and textbooks; Neuromatch courses | Course notebooks
 NeuromatchAcademy/course-content-dl | Neuromatch: deep learning | Courses and textbooks; Neuromatch courses | Course notebooks
-EPFL-LCN/neuronaldynamics-exercises | Neuronal Dynamics exercises | Courses and textbooks; Leaky integrate-and-fire; Adaptive exponential integrate-and-fire; Hodgkin-Huxley model; Hopfield network; Drift-diffusion model; Attractor decision model; Phase plane analysis; FitzHugh-Nagumo model; Spiking network tutorials | Python exercises for the book
+EPFL-LCN/neuronaldynamics-exercises | Neuronal Dynamics exercises | Courses and textbooks; Leaky integrate-and-fire; Adaptive exponential integrate-and-fire; Hodgkin-Huxley model; Hopfield network; Drift-diffusion model; Attractor decision model; Phase plane analysis; FitzHugh-Nagumo model; Spiking network tutorials; Adaline and delta rule; Spurious states and basins | Python exercises for the book
 compcogneuro/book | Computational Cognitive Neuroscience | Courses and textbooks; Leabra and Emergent | Open textbook
 lyndond/Analyzing_Neural_Time_Series | Analyzing Neural Time Series in Python | Courses and textbooks; Wavelet analysis; EEG courses | Python code for the book
 RobertRosenbaum/ModelingNeuralCircuits | Modeling Neural Circuits Made Simple | Courses and textbooks; Balanced networks; Wilson-Cowan model; Feedback alignment; Spiking network tutorials | Code for the textbook
@@ -1003,7 +1003,7 @@ ColeLab/ColeAnticevicNetPartition | Cole-Anticevic networks | Brain parcellation
 feilong/brainplotlib | brainplotlib | Publication brain plots | Plots cortical surfaces
 markallenthornton/MatlabTFCE | MatlabTFCE | Permutation and cluster statistics; Threshold-free cluster enhancement | Cluster enhancement for fMRI
 IBT-FMI/SAMRI | SAMRI | Rodent and primate MRI | Small animal MRI
-bids-apps/rsHRF | rsHRF | Haemodynamic response modelling; HRF deconvolution | HRF from resting-state fMRI
+bids-apps/rsHRF | rsHRF | Haemodynamic response modelling; HRF deconvolution; HRF estimation libraries | HRF from resting-state fMRI
 trendscenter/fit | FIT | Independent component analysis | Multimodal data fusion
 nipreps/nibabies | NiBabies | fMRI preprocessing; Infant and rodent fMRI preprocessing | Infant fMRI preprocessing
 MASILab/SynBOLD-DisCo | SynBOLD-DisCo | MRI denoising and artefact correction; Susceptibility distortion correction | Distortion correction without field maps
@@ -1029,3 +1029,1069 @@ psychoinformatics-de/remodnav | REMoDNaV | Eye tracking and pupillometry; Saccad
 HARPLab/DReyeVR | DReyeVR | Virtual reality for animals and humans; Eye tracking and pupillometry; Human VR experiments | Driving simulator with eye tracking
 neural-data-science/NESC_3505_textbook | Neural Data Science textbook | Courses and textbooks; Neural data science books | Open course textbook
 hans/nn-decoding | nn-decoding | Language model brain alignment | Brain decoding with language models
+
+# ===== deeper tree =====
+unixpickle/hopfield | hopfield | Hopfield network; Storage capacity | Hopfield networks in TensorFlow
+nosratullah/hopfieldNeuralNetwork | hopfieldNeuralNetwork | Hopfield network | Hopfield network in Python
+crypto-code/Hopfield-Network | Hopfield-Network (crypto-code) | Hopfield network | Hopfield network for image recall
+bhoov/energy-transformer-jax | Energy Transformer | Dense associative memory; Modern Hopfield network | Energy-based transformer in JAX
+ml-jku/hopfield-boosting | Hopfield Boosting | Modern Hopfield network | Modern Hopfield energy for outlier detection
+yaringal/ConcreteDropout | Concrete Dropout | Deep learning frameworks | Learned dropout uncertainty
+echen/restricted-boltzmann-machines | restricted-boltzmann-machines | Restricted Boltzmann machine; Contrastive divergence | Simple RBM in Python
+albertbup/deep-belief-network | deep-belief-network | Deep belief network; Restricted Boltzmann machine | Deep belief networks with NumPy and TensorFlow
+jertubiana/PGM | PGM | Restricted Boltzmann machine | RBM training for biological data
+karpathy/char-rnn | char-rnn | Recurrent neural networks; Long short-term memory; Gated recurrent unit | Character-level recurrent networks
+karpathy/minGPT | minGPT | Transformer; Attention mechanisms | Small readable GPT
+google-research/computation-thru-dynamics | Computation Through Dynamics | Recurrent neural networks; LFADS; Fixed-point analysis of RNNs; Linearization around fixed points | RNN training and analysis in JAX
+DurstewitzLab/dendPLRNN | dendPLRNN | Dynamical system reconstruction; Data-constrained RNN | Piecewise-linear RNNs with dendrites
+mitchellostrow/DSA | DSA | Dynamical similarity analysis; Centered kernel alignment | Compares dynamics between systems
+engellab/latentcircuit | Latent circuit | Latent circuit models; Low-rank RNN | Fits latent circuits to RNN activity
+benhuh/RNN_multitask | RNN multitask | Multitask cognitive networks | RNNs for many tasks
+cknd/pyESN | pyESN | Echo state network; Spectral radius tuning | Echo state networks in NumPy
+stefanonardo/pytorch-esn | pytorch-esn | Echo state network; Deep echo state networks | Echo state networks in PyTorch
+YuliaRubanova/latent_ode | Latent ODEs | Latent ODE; Neural ordinary differential equations | Latent ODEs for irregular series
+patrick-kidger/torchcde | torchcde | Neural controlled differential equations | Controlled differential equations in PyTorch
+patrick-kidger/NeuralCDE | NeuralCDE | Neural controlled differential equations | Neural CDE examples
+HazyResearch/hippo-code | HiPPO | State-space sequence models; Structured state-space layers | Recurrent memory with polynomials
+i404788/s5-pytorch | s5-pytorch | Structured state-space layers | S5 layers in PyTorch
+lindermanlab/S5 | S5 | Structured state-space layers | Simplified state-space layers in JAX
+srush/annotated-s4 | Annotated S4 | Structured state-space layers | Explains S4 step by step
+hrshtv/pytorch-lmu | pytorch-lmu | Legendre memory unit | Legendre memory units in PyTorch
+swharden/pyHH | pyHH | Hodgkin-Huxley model; Fast sodium current; Delayed rectifier potassium current | Simple Hodgkin-Huxley model in Python
+openworm/hodgkin_huxley_tutorial | Hodgkin-Huxley tutorial | Hodgkin-Huxley model; Fast sodium current; Delayed rectifier potassium current; Squid giant axon model | Interactive Hodgkin-Huxley tutorial
+Mark-Kramer/Case-Studies-Python | Case Studies in Neural Data Analysis | Courses and textbooks; Neural data science books; Spike-field coherence | Neural data analysis lessons in Python
+Mark-Kramer/Case-Studies-Kramer-Eden | Case Studies (MATLAB) | Neural data science books | Neural data analysis lessons in MATLAB
+BlueBrain/CoreNeuron | CoreNEURON | GPU compartmental simulation; NEURON modelling tools | Optimised NEURON engine
+OpenSourceBrain/PotjansDiesmann2014 | Potjans-Diesmann on OSB | Potjans-Diesmann microcircuit; Cortical column models | Microcircuit in NeuroML
+OpenSourceBrain/Thalamocortical | Traub thalamocortical model | Thalamocortical models; Traub-Miles model | Traub 2005 column in NeuroML
+OpenSourceBrain/CA1PyramidalCell | CA1 pyramidal cell | CA1 pyramidal cell models | CA1 cell model in NeuroML
+OpenSourceBrain/L5bPyrCellHayEtAl2011 | Hay L5b pyramidal cell | Layer 5 pyramidal cell models; Dendritic calcium spikes | Hay 2011 cell in NeuroML
+OpenSourceBrain/GranuleCell | Cerebellar granule cell | Granule cell models | Granule cell in NeuroML
+OpenSourceBrain/PurkinjeCell | Purkinje cell | Purkinje cell models | Purkinje cell in NeuroML
+OpenSourceBrain/SolinasEtAl-GolgiCell | Golgi cell | Granular layer models | Cerebellar Golgi cell model
+OpenSourceBrain/WangBuzsaki1996 | Wang-Buzsaki on OSB | Wang-Buzsaki model; Interneuron gamma synchrony | Interneuron gamma network
+OpenSourceBrain/Brunel2000 | Brunel network on OSB | Brunel network; Phase diagram of network states; Sparse random connectivity | Brunel 2000 in several simulators
+OpenSourceBrain/PospischilEtAl2008 | Pospischil neurons | Regular spiking neurons; Fast spiking neurons; Conductance-based models | Minimal cortical neuron models
+OpenSourceBrain/IzhikevichModel | Izhikevich model on OSB | Izhikevich model; Regular spiking neurons; Chattering and bursting cells | Izhikevich model in many formats
+OpenSourceBrain/SadehEtAl2017-InhibitionStabilizedNetworks | Inhibition-stabilized networks | Inhibition-stabilized networks; Excitation-inhibition balance | Perturbed inhibition-stabilised networks
+OpenSourceBrain/M1NetworkModel | M1 network | Motor cortex column | Motor cortex network model
+OpenSourceBrain/BlueBrainProjectShowcase | Blue Brain showcase | Blue Brain microcircuit | Blue Brain cells in NeuroML
+OpenSourceBrain/AllenInstituteNeuroML | Allen neurons in NeuroML | Human neuron models; Multi-compartment models | Allen cell models in NeuroML
+OpenSourceBrain/WilsonCowan | Wilson-Cowan on OSB | Wilson-Cowan model; Excitatory-inhibitory oscillations | Wilson-Cowan model in NeuroML
+BlueBrain/snap | Blue Brain SNAP | SONATA format | Reads circuits and simulations
+BlueBrain/BlueCelluLab | BlueCelluLab | Compartmental simulators; Blue Brain microcircuit | Runs Blue Brain cells and circuits
+arbor-sim/nsuite | NSuite | Compartmental simulators | Benchmarks for neuron simulators
+INM-6/microcircuit-PD14-model | PD14 microcircuit | Potjans-Diesmann microcircuit; Cortical column models | Reference microcircuit in PyNEST
+combra-lab/pop-spiking-deep-rl | PopSAN | Spiking reinforcement learning | Population-coded spiking deep RL
+combra-lab/spiking-ddpg-mapless-navigation | Spiking DDPG | Spiking reinforcement learning; Loihi | Spiking robot navigation
+BICLab/EMS-YOLO | EMS-YOLO | Spiking object detection | Directly trained spiking detector
+BICLab/SpikeYOLO | SpikeYOLO | Spiking object detection | Spiking object detection
+ridgerchu/SpikeGPT | SpikeGPT | Spiking language models; Spiking transformers | Generative language model with spikes
+ZK-Zhou/spikformer | Spikformer | Spiking self-attention; Spiking transformers | Spiking transformer
+BICLab/Spike-Driven-Transformer | Spike-Driven Transformer | Spiking self-attention; Spiking transformers | Spike-driven attention
+fangwei123456/Spike-Element-Wise-ResNet | SEW-ResNet | Spiking convolutional networks | Deep residual spiking networks
+Thvnvtos/SNN-delays | SNN-delays | Learning synaptic delays; Delay learning | Learns delays with dilated convolutions
+npvoid/neural_heterogeneity | Neural heterogeneity | Heterogeneous time constants | Spiking networks with varied time constants
+fangwei123456/Parametric-Leaky-Integrate-and-Fire-Spiking-Neuron | PLIF | Heterogeneous time constants; Leaky integrate-and-fire | Learnable membrane time constants
+putshua/SNN_conversion_QCFS | QCFS conversion | Quantized activation conversion; ANN-to-SNN conversion | Low-latency conversion
+yhhhli/SNN_Calibration | SNN Calibration | Threshold balancing; ANN-to-SNN conversion | Layer-wise conversion calibration
+open-neuromorphic/open-neuromorphic | Open Neuromorphic | Neuromorphic computing; Curated tool lists | List of neuromorphic software
+uzh-rpg/event-based_vision_resources | Event-based vision resources | Event-based vision; Event camera datasets | List of event camera resources
+uzh-rpg/rpg_esim | ESIM | Event camera simulation | Event camera simulator
+uzh-rpg/rpg_vid2e | vid2e | Event camera simulation | Turns video into events
+tub-rip/event_based_optical_flow | Event-based optical flow | Event-based optical flow | Optical flow by contrast maximisation
+uzh-rpg/E-RAFT | E-RAFT | Event-based optical flow | Dense flow from event cameras
+prophesee-ai/openeb | OpenEB | Event camera drivers | Prophesee camera software
+SensorsINI/jaer | jAER | Event camera drivers | Java tools for event sensors
+aestream/aestream | AEStream | Event camera drivers | Streams address-event data
+jax-ml/jax | JAX | Automatic differentiation; Array programming on GPU; Deep learning frameworks | Array computing with gradients
+tensorflow/tensorflow | TensorFlow | Deep learning frameworks; Automatic differentiation | Machine learning framework
+keras-team/keras | Keras | Deep learning frameworks | High-level deep learning
+Lightning-AI/pytorch-lightning | PyTorch Lightning | Deep learning frameworks | Structures PyTorch training
+google/flax | Flax | Deep learning frameworks | Neural networks in JAX
+patrick-kidger/equinox | Equinox | Deep learning frameworks | Neural networks in JAX
+FluxML/Flux.jl | Flux.jl | Deep learning frameworks | Machine learning in Julia
+google/jaxopt | JAXopt | Implicit differentiation; Gradient-based fitting | Differentiable optimisers
+cupy/cupy | CuPy | Array programming on GPU | NumPy on the GPU
+numba/numba | Numba | Array programming on GPU; Code generation for models | Compiles Python to fast code
+neuraloperator/neuraloperator | neuraloperator | Neural operators | Learns maps between functions
+trevorstephens/gplearn | gplearn | Symbolic regression | Symbolic regression by genetic programming
+KindXiaoming/pykan | pykan | Symbolic regression | Kolmogorov-Arnold networks
+Ripser/ripser | Ripser | Persistent homology | Fast persistence barcodes
+scikit-tda/kepler-mapper | KeplerMapper | Mapper algorithm; Topological data analysis | Mapper graphs in Python
+scikit-tda/scikit-tda | scikit-tda | Persistent homology; Topological data analysis | Topology tools for Python
+xgi-org/xgi | XGI | Hypergraphs and simplicial complexes | Higher-order networks in Python
+HGX-Team/hypergraphx | Hypergraphx | Hypergraphs and simplicial complexes | Higher-order network analysis
+brainets/hoi | HOI | O-information; Synergy and redundancy; Hypergraphs and simplicial complexes | Higher-order interactions in JAX
+Imperial-MIND-lab/integrated-info-decomp | phiID | Integrated information decomposition | Integrated information decomposition
+GenLouvain/GenLouvain | GenLouvain | Multilayer community detection; Modularity maximization | Multilayer modularity in MATLAB
+igraph/python-igraph | python-igraph | Graph theory; Community detection; Centrality and hubs | Fast graph analysis
+gephi/gephi | Gephi | 3D network renderers; Brain network visualisation | Interactive network visualiser
+JuliaDynamics/RecurrenceAnalysis.jl | RecurrenceAnalysis.jl | Recurrence quantification analysis | Recurrence analysis in Julia
+manu-mannattil/nolitsa | NoLiTSA | Correlation dimension; Chaos and Lyapunov exponents; Delay embedding | Nonlinear time series analysis
+SciML/ModelingToolkit.jl | ModelingToolkit.jl | Phase plane analysis; Code generation for models | Symbolic modelling in Julia
+SciML/Catalyst.jl | Catalyst.jl | Chemical Langevin equation; Gillespie algorithm; Stochastic chemical kinetics | Reaction networks in Julia
+SciML/JumpProcesses.jl | JumpProcesses.jl | Tau-leaping; Gillespie algorithm | Jump processes in Julia
+SciML/DelayDiffEq.jl | DelayDiffEq.jl | Delay differential equations; Delayed feedback systems | Delay equations in Julia
+FEniCS/dolfinx | FEniCSx | Finite element solvers | Finite element solver
+firedrakeproject/firedrake | Firedrake | Finite element solvers | Automated finite elements
+usnistgov/fipy | FiPy | Finite difference solvers; Partial differential equations in neuroscience | Finite volume PDE solver
+zwicker-group/py-pde | py-pde | Finite difference solvers; Neural field pattern formation | Solves PDEs in Python
+RuleWorld/bionetgen | BioNetGen | Rule-based modelling | Rule-based biochemical modelling
+pysb/pysb | PySB | Rule-based modelling | Rule-based models in Python
+Kappa-Dev/KappaTools | Kappa | Rule-based modelling | Rule-based protein networks
+readdy/readdy | ReaDDy 2 | Particle-based simulators; Monte Carlo particle simulation | Particle reaction-diffusion
+colomoto/colomoto-docker | CoLoMoTo | Boolean gene networks | Logical model notebooks
+aertslab/GRNBoost | GRNBoost | Regulatory network inference | Infers gene networks
+aertslab/scenicplus | SCENIC+ | Regulatory network inference; Multiome integration | Enhancer-driven gene networks
+aertslab/arboreto | Arboreto | Regulatory network inference | Scalable network inference
+morris-lab/CellOracle | CellOracle | Regulatory network inference | Simulates gene perturbations
+marrink-lab/vermouth-martinize | Vermouth | Coarse-grained membrane simulation | Builds Martini protein models
+channotation/chap | CHAP | Pore and channel analysis; Ion permeation simulation | Annotates ion channel pores
+osmart/hole2 | HOLE | Pore and channel analysis | Measures pore radius
+LBC-LNBio/pyKVFinder | pyKVFinder | Pore and channel analysis | Finds protein cavities
+naplab/naplib-python | naplib | Auditory STRF fitting; Speech envelope tracking; Hearing science tools | Auditory neuroscience analysis
+TransylvanianInstituteOfNeuroscience/Superlets | Superlets (TINS) | Superlets and high-resolution spectra | Time-frequency super-resolution
+laszukdawid/PyEMD | PyEMD | Empirical mode decomposition | Empirical mode decomposition
+regeirk/pycwt | PyCWT | Wavelet coherence; Morlet wavelet transform | Continuous wavelets and coherence
+OverLordGoldDragon/ssqueezepy | ssqueezepy | Superlets and high-resolution spectra; Morlet wavelet transform | Synchrosqueezed time-frequency
+preraulab/multitaper_toolbox | Multitaper toolbox | Multitaper spectrogram; Sleep spectral analysis | Multitaper spectrograms
+neuromodulation/PyPARRM | PyPARRM | Stimulation artifact removal | Stimulation artefact removal in Python
+ncclabsustech/EEGdenoiseNet | EEGdenoiseNet | Deep learning EEG denoising | Benchmark for EEG denoising
+mne-tools/mne-denoise | MNE-Denoise | Deep learning EEG denoising; Artifact removal | Denoising for MNE
+mmagnuski/borsar | borsar | Cluster-based permutation test | EEG statistics helpers
+atpoulsen/Microstate-EEGlab-toolbox | Microstate EEGLAB toolbox | Microstate clustering; Microstate sequence statistics | Microstates in EEGLAB
+exporl/auditory-eeg-dataset | Auditory EEG dataset | Auditory attention decoding; Speech envelope tracking | EEG while listening to speech
+exporl/auditory-eeg-challenge-2024-code | Auditory EEG challenge | Auditory attention decoding | Baselines for decoding speech from EEG
+SPOClab-ca/BENDR | BENDR | EEG self-supervised learning; EEG foundation models | Pretrained EEG transformer
+ycq091044/BIOT | BIOT | EEG foundation models | Biosignal transformer
+BINE022/EEGPT | EEGPT | EEG foundation models | Pretrained EEG transformer
+yzz673/Brant | Brant | Intracranial foundation models | Foundation model for intracranial recordings
+vandijklab/BrainLM | BrainLM | fMRI foundation models | Foundation model for fMRI
+Eric-LRL/Brain-JEPA | Brain-JEPA | fMRI foundation models | Joint-embedding model for fMRI
+Transconnectome/SwiFT | SwiFT | fMRI foundation models; Self-supervised neuroimaging | 4D fMRI transformer
+AIM-KannLab/BrainIAC | BrainIAC | Brain MRI foundation models; Brain age prediction | Brain MRI foundation model
+NeuralAnalysis/PyalData | PyalData | Trial alignment and time warping; Dimensionality reduction | Trial-based neural data tools
+ShanechiLab/PSID | PSID | Behaviour-relevant subspace models; Linear dynamical systems | Preferential subspace identification
+ShanechiLab/DPAD | DPAD | Behaviour-relevant subspace models | Nonlinear behaviour-relevant dynamics
+ShanechiLab/PyPSID | PyPSID | Behaviour-relevant subspace models | Subspace identification in Python
+arthur-pe/slicetca | sliceTCA | Sliced tensor component analysis | Sliced tensor components
+py-why/causal-learn | causal-learn | Constraint-based causal discovery; Score-based causal discovery | Causal discovery in Python
+cdt15/lingam | LiNGAM | Score-based causal discovery | Non-Gaussian causal discovery
+xunzheng/notears | NOTEARS | Score-based causal discovery | Learns causal graphs
+PrinceJavier/causal_ccm | causal-ccm | Convergent cross mapping | Convergent cross mapping
+SugiharaLab/pyEDM | pyEDM | Convergent cross mapping; Delay embedding | Empirical dynamic modelling
+ACCLAB/DABEST-python | DABEST | Estimation statistics; Effect sizes and power analysis; Bootstrap confidence intervals | Estimation plots
+raphaelvallat/pingouin | Pingouin | Regression and hypothesis tests; Effect sizes and power analysis; Statistical modelling packages | Statistics in Python
+statsmodels/statsmodels | statsmodels | Regression and hypothesis tests; Multiple comparison correction; Statistical modelling packages; Generalized additive models | Statistical models in Python
+jasp-stats/jasp-desktop | JASP | Statistics with a graphical interface; Bayes factors | Statistics with a graphical interface
+jamovi/jamovi | jamovi | Statistics with a graphical interface | Statistics spreadsheet
+richarddmorey/BayesFactor | BayesFactor | Bayes factors | Bayes factors in R
+strengejacke/sjPlot | sjPlot | Mixed-effects models | Tables and plots of models
+runehaubo/lmerTestR | lmerTest | Generalized linear mixed models | Tests for mixed models
+glmmTMB/glmmTMB | glmmTMB | Generalized linear mixed models | Flexible mixed models
+JuliaStats/MixedModels.jl | MixedModels.jl | Generalized linear mixed models; Mixed-effects models | Mixed models in Julia
+ejolly/pymer4 | pymer4 | Generalized linear mixed models; Nested data in neuroscience | Mixed models in Python
+bambinos/bambi | Bambi | Bayesian multilevel models | Bayesian regression in Python
+stan-dev/loo | loo | Leave-one-out cross-validation | Cross-validation for Bayesian models
+easystats/easystats | easystats | Statistical modelling packages; Effect sizes and power analysis | Statistics toolkit in R
+rvlenth/emmeans | emmeans | Regression and hypothesis tests | Marginal means in R
+Lakens/TOSTER | TOSTER | Effect sizes and power analysis | Equivalence tests
+pitakakariki/simr | simr | Effect sizes and power analysis | Power analysis for mixed models
+dswah/pyGAM | pyGAM | Generalized additive models | Additive models in Python
+CamDavidsonPilon/lifelines | lifelines | Survival and longitudinal models | Survival analysis in Python
+dmlc/xgboost | XGBoost | General machine learning | Gradient boosted trees
+lightgbm-org/LightGBM | LightGBM | General machine learning | Fast gradient boosting
+shap/shap | SHAP | Interpretability and explanation | Explains model predictions
+marcotcr/lime | LIME | Interpretability and explanation | Local explanations
+mwaskom/seaborn | seaborn | Statistical plotting | Statistical plots in Python
+tidyverse/ggplot2 | ggplot2 | Statistical plotting | Graphics in R
+matplotlib/matplotlib | Matplotlib | Statistical plotting; Figure layout tools | Plotting in Python
+RainCloudPlots/RainCloudPlots | Raincloud plots | Raincloud and distribution plots | Distribution plots
+thomasp85/patchwork | patchwork | Figure layout tools | Combines ggplots
+trevismd/statannotations | statannotations | Statistical plotting | Adds significance marks to plots
+scikit-learn-contrib/hdbscan | HDBSCAN | Clustering toolkits; Density-based clustering of spikes | Density-based clustering
+pandas-dev/pandas | pandas | Tabular data tools | Data tables in Python
+pola-rs/polars | Polars | Tabular data tools | Fast data tables
+pydata/xarray | xarray | Tabular data tools | Labelled arrays
+blue-yonder/tsfresh | tsfresh | Time series feature extraction | Automatic time series features
+DynamicsAndNeuralSystems/catch22 | catch22 | Time series feature extraction | 22 useful time series features
+benfulcher/hctsa | hctsa | Time series feature extraction | Thousands of time series features
+DynamicsAndNeuralSystems/pyspi | pyspi | Time series feature extraction; Functional connectivity | Many pairwise interaction measures
+sktime/sktime | sktime | Time series classification; Time series forecasting; Time series toolkits | Time series machine learning
+aeon-toolkit/aeon | aeon | Time series classification; Clustering toolkits | Time series machine learning
+angus924/minirocket | MiniRocket | Time series classification | Fast time series classification
+deepcharles/ruptures | ruptures | Change point detection | Finds change points
+unit8co/darts | Darts | Time series forecasting | Forecasting in Python
+tslearn-team/tslearn | tslearn | Clustering toolkits; Time series toolkits | Time series clustering
+dfm/emcee | emcee | Parallel tempering and ensemble samplers | Ensemble MCMC sampler
+minaskar/pocomc | pocoMC | Parallel tempering and ensemble samplers | Preconditioned Monte Carlo
+blackjax-devs/blackjax | BlackJAX | Hamiltonian Monte Carlo; Parallel tempering and ensemble samplers | Samplers in JAX
+ICB-DCM/pyABC | pyABC | Approximate Bayesian computation | Likelihood-free inference
+elfi-dev/elfi | ELFI | Approximate Bayesian computation | Likelihood-free inference
+eth-cscs/abcpy | ABCpy | Approximate Bayesian computation | Parallel ABC
+nchopin/particles | particles | Particle filters | Sequential Monte Carlo
+probabilists/zuko | Zuko | Normalizing flows | Normalising flows in PyTorch
+google-deepmind/distrax | Distrax | Normalizing flows | Distributions in JAX
+desi-ivanova/idad | iDAD | Bayesian optimal experimental design | Adaptive experimental design
+pyro-ppl/pyro | Pyro | Probabilistic programming; Bayesian optimal experimental design; Stochastic variational inference | Deep probabilistic programming
+hyperopt/hyperopt | Hyperopt | Tree-structured Parzen search | Hyperparameter optimisation
+bayesian-optimization/BayesianOptimization | BayesianOptimization | Gaussian process surrogates | Simple Bayesian optimisation
+esa/pagmo2 | pagmo2 | Multi-objective optimization | Parallel optimisation
+icaros-usc/pyribs | pyribs | Quality-diversity search | Quality-diversity optimisation
+adaptive-intelligent-robotics/QDax | QDax | Quality-diversity search | Quality-diversity in JAX
+RobertTLange/evosax | evosax | Evolution strategies | Evolution strategies in JAX
+hardmaru/estool | ESTool | Evolution strategies | Evolution strategies examples
+cbfinn/maml | MAML | Model-agnostic meta-learning | Model-agnostic meta-learning
+google/brax | Brax | Reinforcement learning environments; Neuromechanical simulation | Physics simulation in JAX
+vwxyzjn/cleanrl | CleanRL | Deep Q-network; Policy gradient methods | Single-file reinforcement learning
+openai/spinningup | Spinning Up | Policy gradient methods | Teaches deep reinforcement learning
+Farama-Foundation/Minigrid | Minigrid | Reinforcement learning environments | Grid world tasks
+Farama-Foundation/Minari | Minari | Offline reinforcement learning | Offline RL datasets
+takuseno/d3rlpy | d3rlpy | Offline reinforcement learning | Offline RL library
+facebookresearch/jepa | V-JEPA | Joint embedding predictive models | Video joint-embedding model
+facebookresearch/ijepa | I-JEPA | Joint embedding predictive models | Image joint-embedding model
+danijar/daydreamer | DayDreamer | Latent imagination | World models on robots
+google-deepmind/mctx | Mctx | Planning and tree search | Tree search in JAX
+google-deepmind/open_spiel | OpenSpiel | Cooperative games; Planning and tree search | Games for learning research
+google-deepmind/meltingpot | Melting Pot | Cooperative games; Opinion and collective behaviour | Social multi-agent tests
+google-research/vision_transformer | Vision Transformer | Vision transformer | Official ViT code
+huggingface/pytorch-image-models | timm | Vision transformer; Residual networks; AlexNet and VGG as brain models | Image models in PyTorch
+huggingface/transformers | Transformers | Transformer; Attention mechanisms | Pretrained transformer models
+bethgelab/model-vs-human | model-vs-human | Robustness and shape bias | Compares vision models with people
+rgeirhos/texture-vs-shape | Texture vs shape | Robustness and shape bias | Shape and texture bias tests
+coxlab/prednet | PredNet | Predictive video networks; Predictive coding | Predictive coding video network
+leido/pytorch-prednet | PredNet (PyTorch) | Predictive video networks | PredNet in PyTorch
+NeuromorphicComputing/SoftHebb | SoftHebb | Hebbian learning in deep networks; Soft winner-take-all | Deep unsupervised Hebbian learning
+uber-research/differentiable-plasticity | Differentiable plasticity (Uber) | Learned plasticity rules | Trains plastic networks
+enajx/HebbianMetaLearning | Hebbian meta-learning | Learned plasticity rules | Evolves plasticity rules
+ChFrenkel/DirectRandomTargetProjection | DRTP | Direct feedback alignment | Feedback-free training
+iacolippo/Direct-Feedback-Alignment | Direct Feedback Alignment | Direct feedback alignment | Direct feedback alignment
+BerenMillidge/PredictiveCodingBackprop | Predictive coding backprop | Predictive coding networks in PyTorch and JAX | Links predictive coding and backprop
+Bogacz-Group/PredictiveCoding | Predictive Coding (Bogacz) | Predictive coding networks in PyTorch and JAX; Predictive coding learning | Prospective configuration code
+liukidar/pcx | PCX | Predictive coding networks in PyTorch and JAX; Incremental predictive coding | Predictive coding in JAX
+bjornvz/PRECO | PRECO | Predictive coding networks in PyTorch and JAX | Predictive coding networks and graphs
+rctn/sparsecoding | sparsecoding | Olshausen-Field dictionary learning; Locally competitive algorithm; Sparse coding | Sparse coding in PyTorch
+lanl/lca-pytorch | LCA-PyTorch | Locally competitive algorithm | Sparse coding by competition
+saprmarks/dictionary_learning | dictionary_learning | Sparse autoencoders | Dictionary learning on networks
+ndif-team/nnsight | nnsight | Activation patching; Mechanistic interpretability | Inspects model internals
+ArthurConmy/Automatic-Circuit-Discovery | ACDC | Circuit discovery | Automatic circuit discovery
+stanfordnlp/pyvene | pyvene | Activation patching | Interventions on networks
+minyoungg/platonic-rep | Platonic representation | Centered kernel alignment | Compares representations across models
+google/svcca | SVCCA | Centered kernel alignment | Compares network representations
+PythonOT/POT | POT | Soft matching and optimal transport similarity; Optimal transport alignment | Optimal transport in Python
+ilkhem/iVAE | iVAE | Identifiable VAE | Identifiable autoencoders
+zhd96/pi-vae | pi-VAE | Identifiable VAE; Autoencoder embeddings | Poisson identifiable autoencoder for spikes
+google-research/disentanglement_lib | disentanglement_lib | Disentangled representations | Disentanglement benchmarks
+mackelab/neural_timeseries_diffusion | Neural timeseries diffusion | Diffusion for neural data | Diffusion models of neural signals
+mackelab/LDNS | LDNS | Diffusion for neural data; Latent diffusion decoding | Latent diffusion for spikes
+heyseth/worm-sim | Worm Brain Simulation | Worm neuron simulation | Worm nervous system in the browser
+Henryfud/nema | NEMA | Worm neuron simulation | 302-neuron worm network
+TuragaLab/flybody | flybody | Fly body simulation; Fly walking and flight | Fruit fly body in MuJoCo
+talmolab/stac-mjx | stac-mjx | Rodent body simulation | Fits body models to pose data
+talmolab/track-mjx | track-mjx | Rodent body simulation | Learns to imitate tracked movement
+lixiang1076/fly-brain | Fly brain simulation | Fly whole-brain models; Fly connectome simulation | Whole-brain fly simulation
+BruntonUWBio/plumetracknets | plumetracknets | Fly walking and flight; Task-trained RNN | Agents that track odour plumes
+iteal/wormpose | WormPose | Worm tracking; Worm behaviour quantification | Worm posture estimation
+kirkegaardlab/deeptangle | DeepTangle | Worm tracking | Tracks many worms at once
+Tierpsy/tierpsy-tracker | Tierpsy Tracker | Worm tracking; Worm behaviour quantification | Multi-worm behaviour tracker
+bozeklab/worm-swin | WormSwin | Worm tracking | Worm segmentation
+amin-nejat/CELL_ID | CELL_ID | Worm neuron identification | Statistical atlas of worm neurons
+leiferlab/pumpprobe | pumpprobe | Worm whole-brain imaging | Worm signal propagation analysis
+kristinbranson/JAABA | JAABA | Fly behaviour tracking; Supervised behaviour classifiers | Machine-learned behaviour annotation
+kristinbranson/APT | APT | Fly behaviour tracking; 2D animal pose estimation | Animal part tracker
+murthylab/fly-vr | fly-vr | Insect virtual reality | Virtual reality for flies
+rjdmoore/fictrac | FicTrac | Insect virtual reality; Fly walking and flight | Tracks animals on a ball
+strawlab/strand-braid | Strand Braid | Insect tracking; Fly walking and flight | Live 3D insect tracking
+rethomics/behavr | rethomics | Fly sleep and activity monitoring; Circadian rhythm metrics | High-throughput behaviour in R
+paulbrodersen/entropy_estimators | entropy_estimators | Nearest-neighbour information estimators | Entropy and information estimators
+gregversteeg/NPEET | NPEET | Nearest-neighbour information estimators | Entropy estimation toolbox
+paulbrodersen/somnotate | Somnotate | Rodent sleep staging | Automated rodent sleep scoring
+zekebarger/AccuSleep | AccuSleep | Rodent sleep staging | Automated mouse sleep scoring
+zekebarger/AccuSleePy | AccuSleePy | Rodent sleep staging | Mouse sleep scoring in Python
+stuartfogel/detect_spindles | detect_spindles | Spindle detection | Spindle detection for EEGLAB
+stuartfogel/CountingSheepPSG | Counting Sheep PSG | Polysomnography staging; Sleep architecture analysis | Sleep scoring in EEGLAB
+remnrem/luna-base | Luna | Sleep databases and tools; Spindle detection; Sleep spectral analysis | Sleep signal analysis at scale
+nsrr/nsrr-gem | NSRR downloader | Sleep databases and tools; Sleep datasets | Downloads sleep research data
+rfonod/deepsleep2 | DeepSleep2 | Polysomnography staging | Compact sleep network
+robvoe/apnea-detection | apnea-detection | Sleep apnoea detection | Detects apnoea in sleep recordings
+Dreem-Organization/dosed | DOSED | Spindle detection; K-complex detection | Detects sleep micro-events
+ojwalch/sleep_classifiers | sleep_classifiers | Wearable sleep staging | Sleep stages from smartwatch data
+Arcascope/circadian | circadian | Light exposure and phase models; Suprachiasmatic nucleus models | Circadian rhythm models
+mmoskon/CosinorPy | CosinorPy | Cosinor analysis; Rhythm detection in omics | Cosinor-based rhythmometry
+gangwug/MetaCycle | MetaCycle | Rhythm detection in omics | Finds rhythms in large data
+delosh653/ECHO | ECHO | Rhythm detection in omics | Finds circadian rhythms
+embodied-computation-group/Cardioception | Cardioception | Cardiac interoception tasks | Heartbeat perception tasks
+Aura-healthcare/hrv-analysis | hrv-analysis | Heart rate variability | Heart rate variability features
+PGomes92/pyhrv | pyHRV | Heart rate variability | Heart rate variability toolbox
+Aura-healthcare/ecg_qc | ecg_qc | ECG peak detection | ECG signal quality
+MIT-LCP/wfdb-python | WFDB | Physiological signal toolkits; ECG peak detection | Reads PhysioNet signals
+berndporr/py-ecg-detectors | py-ecg-detectors | ECG peak detection | ECG heartbeat detectors
+physiopy/peakdet | peakdet | Pulse wave analysis; Physiological noise correction | Peak detection for physiology
+physiopy/phys2denoise | phys2denoise | Physiological noise correction | Physiological regressors for fMRI
+lciti/cvxEDA | cvxEDA | Electrodermal activity; Skin conductance models | Convex model of skin conductance
+bachlab/PsPM | PsPM | Skin conductance models; Electrodermal activity | Psychophysiological modelling
+niwolpert/EGG_Scripts | EGG scripts | Electrogastrography; Gut-brain coupling | Stomach rhythm analysis
+zelanolab/breathmetrics | BreathMetrics | Respiration analysis | Breathing features
+GiacomoValliPhD/openhdemg | openhdemg | EMG decomposition | High-density EMG analysis
+LibEMG/libemg | LibEMG | EMG gesture recognition | EMG interaction toolkit
+facebookresearch/emg2qwerty | emg2qwerty | EMG gesture recognition | Typing from wrist EMG
+facebookresearch/emg2pose | emg2pose | EMG gesture recognition; Hand and face tracking | Hand pose from wrist EMG
+praat/praat.github.io | Praat | Pitch and formant tracking; Speech signal analysis | Doing phonetics by computer
+YannickJadoul/Parselmouth | Parselmouth | Praat interfaces; Pitch and formant tracking | Praat in Python
+kylebgorman/textgrid | textgrid | Praat interfaces; Phonetic corpora tools | Reads Praat annotations
+timmahrt/praatIO | praatIO | Praat interfaces; Phonetic corpora tools | Works with Praat annotations
+marl/crepe | CREPE | Pitch and formant tracking | Neural pitch tracker
+librosa/librosa | librosa | Speech feature extraction | Audio analysis in Python
+audeering/opensmile-python | openSMILE | Speech feature extraction | Speech and emotion features
+s3prl/s3prl | S3PRL | Speech feature extraction; Speech recognition models | Self-supervised speech models
+openai/whisper | Whisper | Speech recognition models; Transcription and annotation software | Speech recognition
+m-bain/whisperX | WhisperX | Speech recognition models; Forced alignment | Word-level timestamps
+speechbrain/speechbrain | SpeechBrain | Speech recognition models | Speech processing toolkit
+snakers4/silero-vad | Silero VAD | Voice activity detection | Detects speech
+wiseman/py-webrtcvad | py-webrtcvad | Voice activity detection | Voice activity detector
+pyannote/pyannote-audio | pyannote.audio | Voice activity detection | Who speaks when
+MontrealCorpusTools/Montreal-Forced-Aligner | Montreal Forced Aligner | Forced alignment | Aligns speech with text
+readbeyond/aeneas | aeneas | Forced alignment | Aligns audio and text
+MontrealCorpusTools/PolyglotDB | PolyglotDB | Phonetic corpora tools | Speech corpus database
+cldf/cldf | CLDF | Phonetic corpora tools | Cross-linguistic data formats
+CUNY-CL/wikipron | WikiPron | Phonetic corpora tools | Pronunciation mining
+rspeer/wordfreq | wordfreq | Word frequency and lexical norms | Word frequencies in many languages
+piskvorky/gensim | Gensim | Semantic embeddings for language studies | Word and topic embeddings
+explosion/spaCy | spaCy | Syntactic parsing measures | Language processing in Python
+stanfordnlp/stanza | Stanza | Syntactic parsing measures | Language processing for many languages
+kanishkamisra/minicons | minicons | Surprisal and reading times | Word probabilities from language models
+byungdoh/llm_surprisal | llm_surprisal | Surprisal and reading times | Surprisal from language models
+ropensci/pangoling | pangoling | Surprisal and reading times | Word probabilities in R
+tmalsburg/llm_surprisal | llm_surprisal (R) | Surprisal and reading times | Surprisal scripts
+languageMIT/naturalstories | Natural Stories | Reading corpora; Narrative listening datasets | Stories with reading times
+RePsychLing/MixedModelsSim.jl | MixedModelsSim.jl | Effect sizes and power analysis | Simulates mixed models
+mpariente/pystoi | pystoi | Speech intelligibility metrics | Speech intelligibility measure
+ludlows/PESQ | PESQ | Speech intelligibility metrics | Speech quality score
+claritychallenge/clarity | Clarity | Hearing aid processing; Speech intelligibility metrics | Hearing aid challenge tools
+HoerTech-gGmbH/openMHA | openMHA | Hearing aid processing | Open master hearing aid
+SiggiGue/pyfilterbank | pyfilterbank | Psychoacoustics toolkits | Acoustic filter banks
+Eomys/MoSQITo | MoSQITo | Psychoacoustics toolkits | Sound quality metrics
+sensein/senselab | senselab | Clinical speech analysis; Speech feature extraction | Speech and voice biomarkers
+novoic/surfboard | Surfboard | Speech markers of cognitive decline; Speech feature extraction | Audio features for health
+novoic/blabla | BlaBla | Speech markers of cognitive decline | Clinical language features
+talhanai/speech-nlp-datasets | Speech health datasets | Clinical speech analysis | List of speech datasets
+jcvasquezc/DisVoice | DisVoice | Aphasia and dysarthria analysis; Voice in Parkinson's | Features from pathological speech
+jrieke/cnn-interpretability | CNN interpretability | Alzheimer's MRI classification; Explainable neuroimaging models | Visualises CNNs on MRI
+noxtoby/TADPOLE | TADPOLE | Dementia progression prediction | Alzheimer's prediction challenge
+aramis-lab/leaspy | Leaspy | Atrophy progression models; Dementia progression prediction | Learns disease timelines
+mims-harvard/PROTON | PROTON | Ontologies and knowledge graphs | Graph model of neurological disease
+biomarkersParkinson/paradigma | ParaDigMa | Tremor and bradykinesia analysis; Accelerometer processing | Wearable markers for Parkinson's
+AccSrd/multimodal-Parkinson-data-processing | Multimodal FoG data | Freezing of gait detection | Freezing of gait dataset tools
+mlu355/PD-Motor-Severity-Estimation | PD motor severity | Tremor and bradykinesia analysis | Gait severity from video
+sameerd/ppmi | ppmi | Parkinson's and movement analysis | Analysis of the PPMI cohort
+Eldave93/Seizure-Detection-Tutorials | Seizure detection tutorials | EEG seizure detection; Seizure databases | Epilepsy machine learning lessons
+OpenSeizureDetector/OpenSeizureDatabase | Open Seizure Database | Seizure databases | Wearable seizure data
+MELDProject/meld_graph | MELD Graph | Cortical dysplasia detection | Finds cortical dysplasia
+MELDProject/meld_classifier | MELD Classifier | Cortical dysplasia detection | Lesion classifier for epilepsy
+NOEL-MNI/deepFCD | deepFCD | Cortical dysplasia detection | Detects cortical dysplasia
+MICA-MNI/z-brains | z-brains | Epilepsy surgery planning; Cortical dysplasia detection | Maps epileptic abnormalities
+fepegar/resseg-ijcars | RESSEG | Epilepsy surgery planning | Segments surgical cavities
+bnelair/best-toolbox | BEST toolbox | iEEG epilepsy features | Behavioural state from EEG
+roychowdhuryresearch/pyHFO | pyHFO | Epileptic HFO detection | HFO detection and classification
+npnl/ATLAS | ATLAS | Stroke lesion segmentation | Stroke lesion dataset
+ezequieldlrosa/isles22 | ISLES 22 | Stroke lesion segmentation | Stroke lesion ensemble
+Tabrisrei/ISLES22_Ensemble | ISLES 22 Ensemble | Stroke lesion segmentation | Stroke lesion ensemble
+npnl/PALS | PALS | Stroke lesion segmentation; Regional quantification | Lesion analysis pipeline
+dorianps/LESYMAP | LESYMAP | Lesion-symptom mapping | Lesion to symptom mapping in R
+MS-PINPOINT/mindGlide | MindGlide | White matter lesion segmentation; Multiple sclerosis analysis | Segments MS brain MRI
+jinghangli98/wmh_seg | wmh_seg | White matter lesion segmentation | White matter lesion segmentation
+sergivalverde/nicMSlesions | nicMSlesions | White matter lesion segmentation; Multiple sclerosis analysis | MS lesion segmentation
+BrainLesion/BraTS | BraTS algorithms | Glioma segmentation; Tumour segmentation | Winning tumour algorithms
+wolny/pytorch-3dunet | pytorch-3dunet | Tumour segmentation; Neuron instance segmentation; 3D CNNs for brain MRI | 3D U-Net for volumes
+CBICA/CaPTk | CaPTk | Glioma segmentation; Tumour genomics | Cancer imaging toolkit
+kharchenkolab/numbat | Numbat | Tumour genomics | Copy number from single cells
+broadinstitute/infercnv | inferCNV | Tumour genomics | Copy number in tumour cells
+MIT-LCP/mimic-code | MIMIC code | Neurocritical care monitoring | Critical care database code
+SlicerIGT/SlicerIGT | SlicerIGT | Neurosurgical planning | Image-guided interventions
+SciKit-Surgery/scikit-surgery | scikit-surgery | Neurosurgical planning | Image-guided surgery tools
+SachaEpskamp/qgraph | qgraph | Psychiatric symptom networks; Partial correlation networks | Network plots for psychometrics
+SachaEpskamp/bootnet | bootnet | Psychiatric symptom networks | Network accuracy checks
+jmbh/mgm | mgm | Psychiatric symptom networks | Mixed graphical models
+onnela-lab/beiwe-backend | Beiwe | Digital phenotyping | Smartphone research platform
+onnela-lab/forest | Forest | Digital phenotyping | Analyses phone sensor data
+carissalow/rapids | RAPIDS | Digital phenotyping | Behavioural features from phones
+preprocessed-connectomes-project/abide | ABIDE preprocessed | Multi-site psychiatric imaging | Shared autism imaging data
+parisots/population-gcn | population-gcn | Multi-site psychiatric imaging; Graph convolution on connectomes | Graph networks on patient populations
+james-cole/brainageR | brainageR | Brain age prediction | Brain age from MRI
+ha-ha-ha-han/UKBiobank_deep_pretrain | SFCN brain age | Brain age prediction; 3D CNNs for brain MRI | Pretrained brain age network
+Milan-BUAA/TSAN-brain-age-estimation | TSAN | Brain age prediction | Brain age network
+LemuelPuglisi/SynthBA | SynthBA | Brain age prediction | Brain age for any MRI contrast
+brainchart/Lifespan | BrainChart | Brain growth charts; Normative modelling | Lifespan brain charts
+BioMedIA/dhcp-structural-pipeline | dHCP structural pipeline | Developing connectome tools; Infant brain segmentation | Neonatal MRI pipeline
+DCAN-Labs/BIBSnet | BIBSNet | Infant brain segmentation | Infant brain segmentation
+rousseau/fbrain | fetal brain | Infant brain segmentation | Fetal brain tools
+gift-surg/NiftyMIC | NiftyMIC | Infant brain segmentation; MRI super-resolution | Fetal MRI reconstruction
+rousseau/BrainGrowth | BrainGrowth | Cortical folding models | Simulates cortical folding
+gnina/gnina | GNINA | Molecular docking | Docking with deep learning
+gcorso/DiffDock | DiffDock | Molecular docking | Diffusion model for docking
+rdkit/rdkit | RDKit | Cheminformatics | Chemistry toolkit
+openbabel/openbabel | Open Babel | Cheminformatics | Converts chemical files
+datamol-io/datamol | Datamol | Cheminformatics | Easier molecule handling
+deepchem/deepchem | DeepChem | Drug property prediction | Deep learning for drug discovery
+chemprop/chemprop | Chemprop | Drug property prediction | Predicts molecular properties
+mims-harvard/TDC | Therapeutics Data Commons | Drug property prediction | Drug discovery benchmarks
+swansonk14/admet_ai | ADMET-AI | Drug property prediction | Predicts drug safety properties
+chembl/chembl_webresource_client | ChEMBL client | Receptor and ligand databases | Queries ChEMBL
+protwis/protwis | GPCRdb | Receptor and ligand databases; Ligand and receptor design | GPCR database code
+metrumresearchgroup/mrgsolve | mrgsolve | Pharmacokinetic modelling | Pharmacology simulation in R
+metrumresearchgroup/Torsten | Torsten | Pharmacokinetic modelling | Pharmacometrics in Stan
+nlmixr2/nlmixr2 | nlmixr2 | Pharmacokinetic modelling | Nonlinear mixed-effects pharmacology
+Open-Systems-Pharmacology/Suite | Open Systems Pharmacology | Quantitative systems pharmacology; Pharmacokinetic modelling | PK-Sim and MoBi
+DoseResponse/drc | drc | Dose-response analysis | Dose-response curves in R
+tlint101/py50 | py50 | Dose-response analysis | Dose-response plots
+RosettaCommons/RFdiffusion | RFdiffusion | Ligand and receptor design; Protein language models | Designs proteins
+dauparas/ProteinMPNN | ProteinMPNN | Ligand and receptor design | Designs protein sequences
+agemagician/ProtTrans | ProtTrans | Protein language models | Protein language models
+aqlaboratory/openfold | OpenFold | Structure prediction | Trainable AlphaFold 2
+sokrypton/ColabFold | ColabFold | Structure prediction | Easy protein folding
+jwohlwend/boltz | Boltz | Structure prediction; Drug property prediction | Predicts complexes and affinity
+chaidiscovery/chai-lab | Chai-1 | Structure prediction | Predicts molecular structures
+schrodinger/pymol-open-source | PyMOL | Molecular visualisation | Molecular viewer
+molstar/molstar | Mol* | Molecular visualisation | Molecules in the browser
+nglviewer/nglview | NGLView | Molecular visualisation | Molecules in notebooks
+3dmol/3Dmol.js | 3Dmol.js | Molecular visualisation | Molecules in the browser
+teamtomo/teamtomo | teamtomo | Cryo-EM processing | Cryo tomography tools
+tbepler/topaz | Topaz | Cryo-EM processing | Particle picking
+ml-struct-bio/cryodrgn | cryoDRGN | Cryo-EM processing | Heterogeneous cryo-EM reconstruction
+COMBINE-lab/salmon | Salmon | Read alignment and quantification | Transcript quantification
+pachterlab/kallisto | kallisto | Read alignment and quantification | Transcript quantification
+pachterlab/kb_python | kb-python | Read alignment and quantification | Single-cell quantification
+swolock/scrublet | Scrublet | Quality control and doublets | Finds doublets
+chris-mcginnis-ucsf/DoubletFinder | DoubletFinder | Quality control and doublets | Finds doublets in R
+plger/scDblFinder | scDblFinder | Quality control and doublets | Finds doublets in R
+broadinstitute/CellBender | CellBender | Ambient RNA removal | Removes background RNA
+constantAmateur/SoupX | SoupX | Ambient RNA removal | Removes background RNA
+campbio/decontX | decontX | Ambient RNA removal | Removes contamination
+thelovelab/DESeq2 | DESeq2 | Differential expression; Pseudobulk analysis | Differential expression in R
+RGLab/MAST | MAST | Differential expression | Single-cell differential expression
+const-ae/glmGamPoi | glmGamPoi | Differential expression | Fast gamma-Poisson models
+HelenaLC/muscat | muscat | Pseudobulk analysis | Multi-sample single-cell analysis
+neurorestore/Libra | Libra | Pseudobulk analysis; Differential expression | Single-cell differential expression
+scverse/decoupler | decoupler | Pseudobulk analysis | Enrichment from omics data
+scverse/anndata | AnnData | Large single-cell data formats | Annotated data matrices
+bnprks/BPCells | BPCells | Large single-cell data formats | Fast single-cell matrices
+chanzuckerberg/cellxgene | cellxgene | Large single-cell data formats; Clustering and marker genes | Explores single-cell data
+chanzuckerberg/cellxgene-census | CELLxGENE Census | Large single-cell data formats | Queries many single-cell datasets
+scverse/rapids-singlecell | rapids-singlecell | GPU single-cell analysis | GPU version of scanpy
+KrishnaswamyLab/PHATE | PHATE | Isomap and diffusion maps; Trajectory and RNA velocity | Shows trajectories in data
+KrishnaswamyLab/MAGIC | MAGIC | Single-cell transcriptomics pipelines | Fills in missing expression
+mojaveazure/seurat-disk | SeuratDisk | Large single-cell data formats | Converts Seurat files
+dmcable/spacexr | spacexr (RCTD) | Spot deconvolution | Cell types in spatial data
+almaan/stereoscope | stereoscope | Spot deconvolution | Cell types in spatial data
+broadinstitute/Tangram | Tangram | Spot deconvolution; Spatial alignment of slices | Maps cells to space
+jianhuupenn/SpaGCN | SpaGCN | Spatial domain detection; Spatially variable genes | Finds spatial domains
+prabhakarlab/Banksy | BANKSY | Spatial domain detection | Clusters cells and tissue
+edward130603/BayesSpace | BayesSpace | Spatial domain detection | Bayesian spatial clustering
+weigertlab/spotiflow | Spotiflow | MERFISH and imaging-based analysis | Detects spots in images
+spacetx/starfish | starfish | MERFISH and imaging-based analysis | Image-based transcriptomics
+ZhuangLab/MERlin | MERlin | MERFISH and imaging-based analysis | MERFISH analysis
+prism-oncology/sopa | Sopa | MERFISH and imaging-based analysis; Cell segmentation for transcripts | Spatial omics pipeline
+Teichlab/SpatialDE | SpatialDE | Spatially variable genes | Finds spatial genes
+xzhoulab/SPARK | SPARK | Spatially variable genes | Finds spatial genes
+kharchenkolab/Baysor | Baysor | Cell segmentation for transcripts | Segments cells from transcripts
+JEFworks-Lab/STalign | STalign | Spatial alignment of slices | Aligns tissue sections
+raphael-group/paste | PASTE | Spatial alignment of slices | Aligns spatial slices
+Teichlab/bbknn | BBKNN | Batch correction | Batch balanced neighbours
+welch-lab/liger | LIGER | Batch correction; Multiome integration | Integrates single-cell datasets
+theislab/scarches | scArches | Reference mapping | Maps queries to reference atlases
+immunogenomics/symphony | Symphony (immunogenomics) | Reference mapping | Fast reference mapping
+satijalab/azimuth | Azimuth | Reference mapping; Automated cell type annotation | Reference-based annotation
+dviraran/SingleR | SingleR | Automated cell type annotation | Reference-based annotation
+theislab/scib | scIB | Integration benchmarks | Integration benchmark metrics
+YosefLab/scib-metrics | scib-metrics | Integration benchmarks | Fast integration metrics
+bowang-lab/scGPT | scGPT | Single-cell foundation models | Single-cell foundation model
+snap-stanford/UCE | UCE | Single-cell foundation models | Universal cell embeddings
+theislab/moscot | moscot | Optimal transport for development | Optimal transport for single cells
+broadinstitute/wot | Waddington-OT | Optimal transport for development | Developmental trajectories
+YosefLab/Cassiopeia | Cassiopeia | Lineage tracing | Lineage tracing analysis
+AllonKleinLab/cospar | CoSpar | Lineage tracing | Fate from lineage barcodes
+aristoteleo/dynamo-release | dynamo | RNA velocity | Transcriptomic vector fields
+velocyto-team/velocyto.py | velocyto | RNA velocity | RNA velocity counts
+kstreet13/slingshot | slingshot | Pseudotime inference | Trajectory inference in R
+dynverse/dyno | dyno | Pseudotime inference | Compares trajectory methods
+FelixKrueger/Bismark | Bismark | DNA methylation analysis | Maps bisulfite reads
+lhqing/ALLCools | ALLCools | DNA methylation analysis | Single-cell methylome analysis
+hansenlab/minfi | minfi | DNA methylation analysis | Methylation array analysis
+scverse/SnapATAC2 | SnapATAC2 | scATAC-seq analysis | Single-cell ATAC analysis
+kundajelab/chrombpnet | ChromBPNet | Motif and footprint analysis; Enhancer and AAV design | Models chromatin accessibility
+GreenleafLab/chromVAR | chromVAR | Motif and footprint analysis | Motif accessibility
+gao-lab/GLUE | GLUE | Multiome integration | Integrates multi-omics
+bioFAM/MOFA2 | MOFA2 | Multiome integration | Multi-omics factor analysis
+open2c/cooler | cooler | Hi-C and 3D genome | Stores contact matrices
+open2c/cooltools | cooltools | Hi-C and 3D genome | Analyses contact maps
+aidenlab/juicer | Juicer | Hi-C and 3D genome | Hi-C processing
+choishingwan/PRSice | PRSice-2 | Polygenic risk scores | Polygenic scores
+getian107/PRScs | PRS-CS | Polygenic risk scores | Bayesian polygenic scores
+privefl/bigsnpr | bigsnpr | Polygenic risk scores | Large genotype analysis in R
+stephenslab/susieR | susieR | Fine-mapping and colocalisation | Fine-mapping
+chr1swallace/coloc | coloc | Fine-mapping and colocalisation | Colocalisation tests
+MRCIEU/TwoSampleMR | TwoSampleMR | Mendelian randomization | Mendelian randomisation
+hakyimlab/MetaXcan | MetaXcan | Transcriptome-wide association | Expression-trait association
+gusevlab/fusion_twas | FUSION | Transcriptome-wide association | Transcriptome-wide association
+JianYang-Lab/gsMap | gsMap | Transcriptome-wide association; Heritability and genetic correlation | Maps traits to spatial cells
+jianyangqt/gcta | GCTA | Heritability and genetic correlation | Heritability analysis
+LeonDLotter/ABAnnotate | ABAnnotate | Gene set enrichment for brain maps | Enrichment for brain maps
+LeonDLotter/NiSpace | NiSpace | Transcriptomic-imaging correlation; Receptor density maps | Colocalises brain maps
+juryxy/JuSpace | JuSpace | Receptor density maps | Compares scans with receptor maps
+MannLabs/alphadia | alphaDIA | Mass spectrometry proteomics | Proteomics processing
+reactome/reactome2py | reactome2py | Pathway databases | Queries Reactome
+hartlab/BAGEL | BAGEL | CRISPR screens | Essential genes from CRISPR screens
+mhorlbeck/ScreenProcessing | ScreenProcessing | CRISPR screens | Screen analysis
+scverse/pertpy | pertpy | Perturb-seq analysis | Perturbation analysis
+snap-stanford/GEARS | GEARS | Perturb-seq analysis | Predicts perturbation effects
+theislab/scgen | scGen | Perturb-seq analysis | Predicts perturbation response
+calico/borzoi | Borzoi | Enhancer and AAV design | Predicts RNA from DNA
+google-deepmind/alphagenome | AlphaGenome | Enhancer and AAV design | Predicts gene regulation
+aertslab/CREsted | CREsted | Enhancer and AAV design | Enhancer models
+saeyslab/nichenetr | NicheNet | Ligand-receptor inference; Intercellular signalling networks | Ligands to target genes
+ventolab/CellphoneDB | CellPhoneDB | Ligand-receptor inference | Cell communication
+jinworks/CellChat | CellChat v2 | Ligand-receptor inference; Intercellular signalling networks | Cell communication in R
+ai-med/quickNAT_pytorch | QuickNAT | Whole-brain parcellation networks | Fast brain segmentation
+brainglobe/brainglobe-heatmap | brainglobe-heatmap | Regional quantification; 3D anatomical rendering | Anatomical heatmaps
+brainglobe/brainglobe-utils | brainglobe-utils | Regional quantification | Shared BrainGlobe tools
+brainglobe/brainglobe-stitch | brainglobe-stitch | Stitching of tiled volumes | Stitches tiled volumes
+brainglobe/slicereg | slicereg | 2D slice to atlas registration | Registers slices in 3D
+SWC-Advanced-Microscopy/BakingTray | BakingTray | Two-photon acquisition software; Whole-brain clearing pipelines | Serial-section imaging
+natverse/mouselightr | mouselightr | Morphology reconstruction and analysis; Fly connectome analysis in R | MouseLight neurons in R
+natverse/rcatmaid | rcatmaid | Fly connectome analysis in R; Collaborative proofreading | CATMAID access in R
+natverse/hemibrainr | hemibrainr | Hemibrain and neuPrint; Fly connectome analysis in R | Hemibrain analysis in R
+natverse/malevnc | malevnc | Ventral nerve cord connectomes | Male nerve cord data in R
+htem/FANC_auto_recon | FANC | Ventral nerve cord connectomes | Female nerve cord reconstruction
+CAVEconnectome/PyChunkedGraph | PyChunkedGraph | Chunked supervoxel graphs | Editable segmentation graphs
+funkelab/synister | synister | Neurotransmitter prediction | Predicts transmitter from EM
+funkelab/lsd | Local Shape Descriptors | Neuron instance segmentation; Affinity and watershed segmentation | Neuron segmentation in EM
+funkelab/gunpowder | gunpowder | Neuron instance segmentation | Training data pipelines for volumes
+funkelab/synful | synful | Synapse detection in EM | Synapse and partner detection
+funkelab/funlib.segment | funlib.segment | Affinity and watershed segmentation | Large volume segmentation
+volume-em/empanada-napari | empanada | Mitochondria and organelle segmentation; Volume SEM and FIB-SEM | Organelle segmentation in napari
+volume-em/empanada | empanada core | Mitochondria and organelle segmentation | Panoptic organelle segmentation
+computational-cell-analytics/synapse-net | SynapseNet | Synapse detection in EM; Active zone nanodomain models | Segments synaptic vesicles
+janelia-cellmap/cellmap-segmentation-challenge | CellMap challenge | Mitochondria and organelle segmentation | Organelle segmentation data
+AllenInstitute/asap-modules | ASAP modules | Serial section TEM | EM processing pipeline
+saalfeldlab/render | Render | EM alignment and stitching; Serial section TEM | Transforms large image stacks
+trakem2/TrakEM2 | TrakEM2 | Serial section TEM; Manual neuron tracing | Reconstruction in Fiji
+saalfeldlab/paintera | Paintera | Automated error correction; Proofreading and annotation | Annotates dense volumes
+saalfeldlab/n5 | N5 | N5 and precomputed volumes; Large image formats | Chunked array storage
+google/tensorstore | TensorStore | N5 and precomputed volumes | Large array storage
+open-ephys/bonsai-onix1 | Bonsai ONIX | Real-time processing frameworks; Extracellular acquisition systems | ONIX acquisition in Bonsai
+AllenNeuralDynamics/parallax | Parallax | Probe planning and channel maps | Finds probe positions
+Julie-Fabre/awesome_neuropixels | awesome_neuropixels | Neuropixels recording; Curated tool lists | List of Neuropixels resources
+EnnyvanBeest/UnitMatch | UnitMatch | Tracking units across days | Matches units across recordings
+AugustineY07/Neuron_Tracking | Neuron_Tracking | Tracking units across days | Tracks neurons across days
+jiumao2/DANT | DANT | Tracking units across days | Density-based neuron tracking
+EricKenjiLee/WaveMAP_Paper | WaveMAP | Contrastive cell-type embedding; Narrow and broad spiking cells | Clusters waveforms
+flatironinstitute/spikeforest | SpikeForest | Sorter comparison and ground truth | Compares spike sorters
+flatironinstitute/ironclust | IronClust | Sorting for Neuropixels probes; Density-based clustering of spikes | Drift-tolerant sorter
+magland/ml_ms4alg | MountainSort 4 | Density-based clustering of spikes | Density-based spike sorter
+paninski-lab/yass | YASS | Sorting for Neuropixels probes; Online and real-time sorting | Spike sorter
+LorenFrankLab/realtime_decoder | realtime_decoder | Online and real-time sorting; Clusterless replay decoding | Real-time replay decoding
+int-brain-lab/ibl-sorter | ibl-sorter | Drift-aware template matching | IBL spike sorting
+efharkin/ez-ephys | ez-ephys | Voltage-clamp analysis; Electrophysiology file readers | Handles intracellular recordings
+swharden/LJPcalc | LJPcalc | Voltage-clamp analysis | Liquid junction potentials
+berenslab/ephyspy | ephyspy | Action potential feature extraction; Patch-seq analysis | Intracellular features
+AllenInstitute/patchseqtools | patchseqtools | Patch-seq analysis | Patch-seq data tools
+RTXI/rtxi | RTXI | Dynamic clamp; Closed-loop neuromodulation | Real-time dynamic clamp
+nsdesai/dynamic_clamp | Dynamic clamp (Teensy) | Dynamic clamp | Low-cost dynamic clamp
+brain-bican/models | BICAN models | Neuron type ontologies; Metadata schemas | Brain cell atlas schemas
+obophenotype/cell-ontology | Cell Ontology | Neuron type ontologies | Ontology of cell types
+obophenotype/brain_data_standards_ontologies | Brain Data Standards Ontology | Neuron type ontologies | Ontology of brain cell types
+SciCrunch/NIF-Ontology | NIF Ontology | Neuron type ontologies; Ontologies and knowledge graphs | Neuroscience ontology
+poldrack/cogat | Cognitive Atlas | Cognitive ontologies | Ontology of cognition
+neuroquery/neuroquery | NeuroQuery | Large-scale text mining of studies | Predicts maps from text
+neuroquery/pubget | pubget | Large-scale text mining of studies; Literature mining for neuroscience | Collects papers for mining
+gallantlab/voxelwise_tutorials | Voxelwise tutorials | Voxelwise encoding models; Banded ridge regression; Semantic maps | Voxelwise modelling lessons
+csinva/imodelsX | imodelsX | Semantic maps; Language encoding from LLMs | Explains text models
+HuthLab/deep-fMRI-dataset | deep fMRI dataset | Narrative listening datasets; Language encoding from LLMs | Language fMRI encoding
+HuthLab/semantic-decoding | Semantic decoding | Language decoding from fMRI | Decodes language from fMRI
+snastase/narratives | Narratives | Narrative listening datasets; Inter-subject correlation | Story listening fMRI data
+naturalistic-data-analysis/naturalistic_data_analysis | Naturalistic data analysis | Movie-watching datasets; Inter-subject RSA; Neuroimaging courses | Course on naturalistic fMRI
+ljchang/dartbrains | DartBrains | Neuroimaging courses | fMRI analysis course
+carpentries-incubator/SDC-BIDS-fMRI | Carpentries fMRI | Neuroimaging courses | Functional MRI lessons
+carpentries-incubator/SDC-BIDS-dMRI | Carpentries dMRI | Neuroimaging courses; Diffusion tensor imaging | Diffusion MRI lessons
+courtois-neuromod/algonauts_2025.competitors | Algonauts 2025 | Movie-watching datasets; Video-computable encoding models | Movie fMRI challenge
+cvnlab/nsdcode | nsdcode | Natural Scenes Dataset | Natural Scenes Dataset tools
+cvnlab/GLMsingle | GLMsingle | Single-trial beta estimation | Better single-trial fMRI responses
+cvnlab/GLMdenoise | GLMdenoise | Single-trial beta estimation; Confound regression | Denoises task fMRI
+ViCCo-Group/THINGS-data | THINGS-data | THINGS datasets | Brain and behaviour data for objects
+bids-standard/bids-validator | BIDS Validator | BIDS validation and apps | Checks BIDS datasets
+bids-standard/bids-examples | BIDS examples | BIDS validation and apps | Example BIDS datasets
+bids-apps/example | BIDS Apps example | BIDS validation and apps | Template for a BIDS app
+poldracklab/pydeface | pydeface | Defacing and anonymisation | Removes faces from MRI
+mih/mridefacer | mridefacer | Defacing and anonymisation | Removes faces from MRI
+PeerHerholz/BIDSonym | BIDSonym | Defacing and anonymisation | De-identifies BIDS data
+pydicom/pydicom | pydicom | DICOM readers | Reads DICOM files
+moloney/dcmstack | dcmstack | DICOM readers | Stacks DICOM volumes
+neurolabusc/dcm_qa | dcm_qa | DICOM readers | DICOM conversion tests
+nipreps/sdcflows | SDCFlows | Susceptibility distortion correction | Distortion correction
+nipreps/smriprep | sMRIPrep | Structural imaging analysis; Surface-based preprocessing | Structural MRI preprocessing
+nipreps/dmriprep | dMRIPrep | Diffusion MRI denoising; Diffusion tractography | Diffusion preprocessing
+MASILab/Synb0-DISCO | Synb0-DISCO | Susceptibility distortion correction | Distortion correction without field maps
+SteenMoeller/NORDIC_Raw | NORDIC | Thermal noise removal | Removes thermal noise
+ShreyasFadnavis/patch2self | Patch2Self | Diffusion MRI denoising | Self-supervised denoising
+StanfordMIMI/DDM2 | DDM2 | Diffusion MRI denoising | Diffusion-model denoising
+MASILab/PreQual | PreQual | Diffusion MRI denoising; Automated MRI quality metrics | Diffusion preprocessing and checks
+RafaelNH/gibbs-removal | gibbs-removal | Gibbs ringing removal | Removes Gibbs ringing
+rordenlab/niimath | niimath | Neuroimaging file readers | Fast image maths
+bbfrederick/rapidtide | rapidtide | Cerebrovascular reactivity; Physiological noise correction | Finds delayed blood signals
+abhogal-lab/seeVR | seeVR | Cerebrovascular reactivity | Cerebrovascular reactivity toolbox
+RUB-Bioinf/VesselExpress | VesselExpress | Vasculature reconstruction; Vessel segmentation | Blood vessel analysis
+vessap/vessap | VesSAP | Vasculature reconstruction | Whole-brain vessel analysis
+pulseq/pulseq | Pulseq | Pulse sequence programming | Open pulse sequences
+JuliaHealth/KomaMRI.jl | KomaMRI | MRI simulation | GPU MRI simulator
+MRsources/MRzero-Core | MRzero | MRI simulation; Pulse sequence programming | Differentiable MRI simulation
+mrirecon/bart | BART | Image reconstruction from k-space | MRI reconstruction toolbox
+mikgroup/sigpy | SigPy | Image reconstruction from k-space | Signal processing for MRI
+facebookresearch/fastMRI | fastMRI | Deep learning MRI reconstruction | Accelerated MRI with deep learning
+ismrmrd/ismrmrd | ISMRMRD | Image reconstruction from k-space | Raw MRI data format
+gadgetron/gadgetron | Gadgetron | Image reconstruction from k-space | Streaming reconstruction
+utcsilab/deep-jsense | Deep J-Sense | Deep learning MRI reconstruction | Deep MRI reconstruction
+fzimmermann89/mr2 | mr2 | MR fingerprinting; Image reconstruction from k-space | MRI reconstruction in PyTorch
+PTB-MR/mrpro | MRpro | MR fingerprinting; Image reconstruction from k-space | MRI reconstruction in PyTorch
+QSMxT/QSMxT | QSMxT | Quantitative susceptibility mapping | Susceptibility mapping pipeline
+kamesy/QSM.jl | QSM.jl | Quantitative susceptibility mapping | Susceptibility mapping in Julia
+mfroeling/QMRITools | QMRITools | T1 and T2 mapping | Quantitative MRI in Mathematica
+wtclarke/fsl_mrs | FSL-MRS | Spectral fitting; Spectroscopic imaging | Spectroscopy in FSL
+markmikkelsen/Gannet | Gannet | GABA-edited spectroscopy | GABA spectroscopy
+openmrslab/suspect | suspect | Spectral fitting | Spectroscopy in Python
+martin3141/spant | spant | Spectral fitting; Spectroscopic imaging | Spectroscopy in R
+wtclarke/mrs_nifti_standard | NIfTI-MRS | Spectroscopic imaging | Spectroscopy file standard
+AChavignon/PALA | PALA | Ultrasound localisation microscopy | Ultrasound localisation microscopy
+bilgelm/dynamicpet | dynamicpet | PET kinetic modelling | Dynamic PET analysis
+mathesong/kinfitr | kinfitr | PET kinetic modelling | PET models in R
+UCL/STIR | STIR | PET reconstruction | PET image reconstruction
+SyneRBI/SIRF | SIRF | PET reconstruction | PET and MR reconstruction
+ENHANCE-PET/FALCON | FALCON | PET kinetic modelling | PET motion correction
+LeoIacca/rPOP | rPOP | Amyloid and tau PET quantification | Amyloid PET quantification
+freesurfer/surfa | surfa | Deep learning surface reconstruction | Surface tools
+m-qiang/CortexODE | CortexODE | Deep learning surface reconstruction | Surfaces with neural ODEs
+ecr05/MSM_HOCR | MSM HOCR | Surface registration; Multimodal parcellation | Multimodal surface matching
+kwagstyl/surface_tools | surface_tools | Gyrification and sulcal analysis; Cortical thickness | Cortical surface tools
+brainvisa/morphologist | Morphologist | Gyrification and sulcal analysis | Sulcus analysis
+khanlab/hippunfold | HippUnfold | Subcortical and hippocampal segmentation | Unfolds the hippocampus
+clementpoiret/HSF | HSF | Subcortical and hippocampal segmentation | Hippocampal subfields
+AICONSlab/HippMapp3r | HippMapp3r | Subcortical and hippocampal segmentation | Hippocampus segmentation
+pyushkevich/ashs | ASHS | Subcortical and hippocampal segmentation | Hippocampal subfields
+spinalcordtoolbox/spinalcordtoolbox | Spinal Cord Toolbox | Cerebellum and spinal cord segmentation | Spinal cord MRI analysis
+jdiedrichsen/suit | SUIT | Cerebellum and spinal cord segmentation | Cerebellum analysis
+DiedrichsenLab/PcmPy | PcmPy | Representational geometry; Representational dissimilarity matrices | Pattern component modelling
+ThomasYeoLab/CBIG | CBIG | Individualized parcellation; Schaefer and Yeo parcellations | Yeo lab parcellations and code
+inm7/cbptools | CBPtools | Connectivity-based parcellation | Parcellation from connectivity
+yeatmanlab/pyAFQ | pyAFQ | Tractometry; Tract segmentation | Automated fibre quantification
+yeatmanlab/AFQ | AFQ | Tractometry | Automated fibre quantification in MATLAB
+scil-vital/TrackToLearn | Track-to-Learn | Probabilistic tractography | Tractography by reinforcement learning
+scilus/scilpy | scilpy | Tractogram filtering; Tractometry | Diffusion MRI scripts
+daducci/COMMIT | COMMIT | Tractogram filtering | Filters tractograms by microstructure
+brain-life/encode | LiFE | Tractogram filtering | Evaluates tractograms
+marcotag93/TractEdit | TractEdit | Tractography visualisation | Edits tractograms
+MIC-DKFZ/MITK-Diffusion | MITK Diffusion | Tractography visualisation; Probabilistic tractography | Diffusion imaging workbench
+kerkelae/disimpy | Disimpy | Diffusion simulation | GPU diffusion MRI simulator
+jonhrafe/MCDC_Simulator_public | MC/DC Simulator | Diffusion simulation | Monte Carlo diffusion simulator
+NYU-DiffusionMRI/SMI | SMI | Microstructure modelling | White matter standard model
+NYU-DiffusionMRI/DESIGNER-v2 | DESIGNER | Diffusion kurtosis imaging; Diffusion MRI denoising | Diffusion preprocessing
+muscbridge/PyDKE | PyDesigner | Diffusion kurtosis imaging | Kurtosis pipeline
+wwu-mmll/photonai | PHOTONAI | Prediction pipelines and leakage | Machine learning pipelines
+juaml/julearn | julearn | Prediction pipelines and leakage | Leakage-safe learning
+juaml/junifer | junifer | Prediction pipelines and leakage | Neuroimaging feature extraction
+eminSerin/NBS-Predict | NBS-Predict | Network-based statistic; Connectome-based prediction | Prediction with network statistics
+brain-networks/edge-ts | edge-ts | Edge time series | Edge-centric connectivity
+juanitacabral/LEiDA | LEiDA | Leading eigenvector dynamics | Leading eigenvector dynamics
+PSYMARKER/leida-matlab | LEiDA toolbox | Leading eigenvector dynamics | Leading eigenvector dynamics
+PSYMARKER/leida-python | PyLEiDA | Leading eigenvector dynamics | LEiDA in Python
+MIPLabCH/nigsp | NiGSP | Structural decoupling index; Connectome harmonics | Graph signals on brains
+Raj-Lab-UCSF/spectrome | Spectrome | Spectral graph models | Spectral graph brain model
+open-mmlab/mmaction2 | MMAction2 | Behaviour from raw video | Video action recognition
+CMU-Perceptual-Computing-Lab/openpose | OpenPose | Human pose estimation; Hand and face tracking | Human pose estimation
+google-ai-edge/mediapipe | MediaPipe | Hand and face tracking; Human pose estimation | Body, hand and face tracking
+ViTAE-Transformer/ViTPose | ViTPose | Human pose estimation; Animal pose foundation models | Transformer pose model
+AlexTheBad/AP-10K | AP-10K | Animal pose foundation models | Animal pose dataset
+facebookresearch/sam2 | SAM 2 | Foundation models for microscopy; Tracking cells over time | Segments images and video
+facebookresearch/co-tracker | CoTracker | Animal pose foundation models | Tracks any point in video
+benjiebob/SMALify | SMALify | 3D pose triangulation | 3D animal shape models
+AdaptiveMotorControlLab/FMPose3D | FMPose3D | Animal pose foundation models; 3D pose triangulation | 3D animal pose
+jgraving/DeepPoseKit | DeepPoseKit | 2D animal pose estimation | Animal pose estimation
+neurobionics/opensourceleg | Open-Source Leg | Human biped simulation | Robotic leg software
+traja-team/traja | traja | Maze and arena tracking; Pose data cleaning | Trajectory analysis
+SchwarzNeuroconLab/DeepLabStream | DeepLabStream | Real-time pose tracking | Closed-loop from pose
+jpmyrmecol/AMADEUS | AMADEUS | Multi-animal identity tracking; Insect tracking | Multi-animal direction estimates
+swarm-lab/trackR | trackR | Maze and arena tracking; Insect tracking | Video tracking in R
+swarm-lab/swaRm | swaRm | Opinion and collective behaviour | Collective movement analysis
+gordonberman/MotionMapper | MotionMapper | Unsupervised behaviour embedding | Behavioural maps
+bermanlabemory/motionmapperpy | motionmapperpy | Unsupervised behaviour embedding | Behavioural maps in Python
+pyratlib/pyrat | PyRAT | Maze and arena tracking; Rodent maze tasks | Behaviour analysis from pose
+sollan/alma | ALMA | Rodent gait analysis | Limb motion analysis
+mahan-hosseini/AutoGaitA | AutoGaitA | Rodent gait analysis | Automated gait analysis
+jpgill86/neurotic | neurotic | Time series scrolling | Browses electrophysiology with video
+alexcwsmith/PiRATeMC | PiRATeMC | Raspberry Pi behaviour rigs; Rodent home-cage monitoring | Remote camera recording
+TheChymera/behaviopy | BehavioPy | Freezing and startle scoring | Behaviour analysis and plots
+sanworks/Bpod_StateMachine_Firmware | Bpod firmware | Task state machines; Arduino behaviour control | State machine firmware
+harp-tech/protocol | Harp protocol | TTL and clock alignment; Task state machines | Synchronised device protocol
+int-brain-lab/iblutil | iblutil | International Brain Laboratory data | IBL utilities
+google-deepmind/lab | DeepMind Lab | Spatial navigation models; Reinforcement learning environments | 3D learning environment
+BioMotionLab/TUX | bmlTUX | Human VR experiments | Unity experiment toolkit
+EvanCesanek/Ouvrai | Ouvrai | Human VR experiments; Browser experiments | Online VR experiments
+PerlinWarp/pyomyo | PyoMyo | EMG gesture recognition | Myo armband library
+ClandininLab/stimpack | stimpack | Visual stimulus generation; Fly visual system models | Multisensory stimuli
+ClandininLab/flystim | flystim | Visual stimulus generation; Fly visual system models | Visual stimuli for flies
+zfountas/deep-active-inference-mc | Deep active inference | Deep active inference | Deep active inference agents
+kach/memo | memo | Probabilistic programming of cognition; Theory of mind models | Models of minds reasoning about minds
+probmods/probmods2 | ProbMods | Probabilistic programming of cognition; Bayesian concept learning | Probabilistic models of cognition book
+piantado/LOTlib3 | LOTlib3 | Bayesian concept learning | Language of thought models
+piantado/Fleet | Fleet | Bayesian concept learning | Fast program induction
+DominiqueMakowski/CognitiveModels | Cognitive Models | Race and leaky competing accumulator models; Generalized drift-diffusion | Models of choice and reaction time
+nivlab/NivLink | NivLink | Eye tracking and pupillometry; Learning and bandit tasks | Eye tracking preprocessing
+nivlab/jspsych-demos | Niv lab jsPsych tasks | Learning and bandit tasks; Two-step task | Online learning tasks
+expfactory/expfactory-experiments | Experiment Factory tasks | Stroop flanker and conflict tasks; Working memory task implementations | Library of web tasks
+expfactory/expfactory | Experiment Factory | Cognitive task libraries | Containers for behavioural tasks
+vekteo/ASRT_jsPsych | ASRT | Learning and bandit tasks | Sequence learning task
+vekteo/Nback_jsPsych | N-back | Working memory task implementations | N-back task
+brown-ccv/honeycomb | Honeycomb | Browser experiments; Cognitive task libraries | Template for lab tasks
+rubenarslan/formr.org | formr | Survey and questionnaire tools | Survey framework
+surveyjs/survey-library | SurveyJS | Survey and questionnaire tools | Survey forms
+LimeSurvey/LimeSurvey | LimeSurvey | Survey and questionnaire tools | Online surveys
+EyeTrackVR/EyeTrackVR | EyeTrackVR | Eye tracker interfaces; Pupil detection | Eye tracking in VR
+NativeSensors/EyeGestures | EyeGestures | Webcam eye tracking | Webcam gaze tracking
+brownhci/WebGazer | WebGazer | Webcam eye tracking | Gaze tracking in the browser
+trishume/eyeLike | eyeLike | Pupil detection; Webcam eye tracking | Webcam pupil tracking
+Ahmednull/L2CS-Net | L2CS-Net | Webcam eye tracking | Gaze estimation network
+pupil-labs/hmd-eyes | hmd-eyes | Eye tracker interfaces; Human VR experiments | Eye tracking in headsets
+TobiasRoeddiger/GazePointHeatMap | GazePointHeatMap | Gaze visualisation | Gaze heatmaps
+esdalmaijer/PyGazeAnalyser | PyGazeAnalyser | Gaze visualisation; Saccade and fixation detection | Gaze plots
+tmalsburg/saccades | saccades | Saccade and fixation detection | Fixation detection in R
+dmirman/gazer | gazeR | Pupil preprocessing; Gaze visualisation | Gaze and pupil analysis in R
+ihrke/pypillometry | pypillometry | Pupil preprocessing | Pupil analysis in Python
+ElioS-S/pupil-size | pupil-size | Pupil preprocessing | Pupil size preprocessing
+rtachi-lab/usvseg | USVSEG | Ultrasonic vocalisation detection | Mouse call detection
+ahof1704/VocalMat | VocalMat | Ultrasonic vocalisation detection | Mouse call classification
+mvansegbroeck/mupet | MUPET | Ultrasonic vocalisation detection | Mouse call analysis
+yardencsGitHub/tweetynet | TweetyNet | Birdsong annotation; Song syllable segmentation | Birdsong segmentation
+birdnet-team/BirdNET-Analyzer | BirdNET | Bioacoustic event detection | Identifies birds by sound
+timsainb/python_spectrograms_and_inversion | spectrogram tools | Vocal embedding methods; Song syllable segmentation | Spectrogram tools
+pearsonlab/autoencoded-vocal-analysis | AVA | Vocal embedding methods | Autoencoder for vocalisations
+vocalpy/crowsetta | crowsetta | Birdsong annotation | Works with song annotations
+vocalpy/vocalpy | VocalPy | Vocalisation analysis; Song sequence syntax | Acoustic communication research
+earthspecies/avex | AVEX | Bioacoustic event detection; Vocal embedding methods | Animal sound models
+earthspecies/library | Earth Species library | Bioacoustic event detection | Animal sound models
+BadenLab/Zebrafish-visual-space-model | Zebrafish visual space | Zebrafish larva models | Larval field of view
+google-research/zapbench | ZAPBench | Zebrafish whole-brain imaging; Zebrafish larva models | Predicts zebrafish brain activity
+haesemeyer/GradientPrediction | GradientPrediction | Zebrafish larva models | Heat navigation networks
+jordan-g/Zebrafish-Tracking | Zebrafish-Tracking | Larval tail tracking | Tracks larval tails
+oliviermirat/ZebraZoom | ZebraZoom | Larval tail tracking; Zebrafish swimming kinematics; Fish tracking | Zebrafish movement analysis
+orger-lab/megabouts | Megabouts | Zebrafish swimming kinematics | Swim bout analysis
+portugueslab/bouter | bouter | Zebrafish swimming kinematics; Larval tail tracking | Tail bout analysis
+portugueslab/fimpy | fimpy | Zebrafish whole-brain imaging | Imaging data handling
+ElisabethKugler/ZFVascularQuantification | ZVQ | Zebrafish brain registration; Vasculature reconstruction | Zebrafish vessels
+PRIME-RE/prime-re.github.io | PRIME-RE | Primate neuroimaging pipelines | Primate imaging resources
+neurabenn/precon_all | precon_all | Primate neuroimaging pipelines; Dogs cats and farm animals | Surfaces for non-human brains
+Macatools/macapype | macapype | Primate neuroimaging pipelines | Primate anatomical segmentation
+llerussell/Naparm | Naparm | All-optical targeting | Targets photostimulation
+fangq/mcx | MCX | Light propagation in tissue; fNIRS image reconstruction | GPU photon transport
+scottprahl/iadpython | iadpython | Light propagation in tissue | Tissue optical properties
+alandolt/LITOS | LITOS | LED drivers | LED plate stimulation
+pachterlab/poseidon | poseidon | Syringe pumps; Microfluidic control | Open syringe pump and microscope
+Karpova-Lab/syringe-pump | Karpova syringe pump | Syringe pumps | Lab syringe pump
+BUNPC/AtlasViewer | AtlasViewer | fNIRS probe design; fNIRS image reconstruction | Probe design for fNIRS
+frankfishburn/TDDR | TDDR | fNIRS motion correction | Motion correction for fNIRS
+HanBnrd/NIRSimple | NIRSimple | fNIRS GLM | fNIRS processing
+tierneytim/OPM | OPM | Optically pumped magnetometers | OPM-MEG analysis
+FIL-OPMEG/optitrack | OPM motion tools | Optically pumped magnetometers | Movement data for OPM-MEG
+hichamjanati/groupmne | GroupMNE | Sparse source imaging | Multi-subject source imaging
+svendaehne/matlab_SPoC | SPoC | Spatiotemporal unmixing of sources | Source power comodulation
+pbashivan/EEGLearn | EEGLearn | Compact EEG CNNs | EEG as image sequences
+deepBrains/TSception | TSception | EEG emotion recognition | EEG emotion network
+yi-ding-cs/LGG | LGGNet | EEG graph networks; EEG emotion recognition | Local-global graph network
+yi-ding-cs/EmT | EmT | EEG transformers; EEG emotion recognition | EEG emotion transformer
+xueyunlong12589/DGCNN | DGCNN | EEG graph networks; EEG emotion recognition | Dynamic graph CNN
+neerajwagh/eeg-gcnn | EEG-GCNN | EEG graph networks; Clinical EEG datasets | Graph network for EEG
+tsy935/eeg-gnn-ssl | EEG-GNN-SSL | EEG graph networks; EEG seizure detection | Self-supervised seizure graphs
+tsy935/graphs4mer | GraphS4mer | EEG graph networks; Structured state-space layers | Graph state-space model
+zhangks98/eeg-adapt | eeg-adapt | EEG transfer learning; Motor imagery classification | Adaptive transfer learning
+drwuHUST/TLBCI | TLBCI | EEG transfer learning | Transfer learning for BCI
+chamwen/MEKT | MEKT | EEG transfer learning | Manifold transfer for BCI
+duanyiqun/DeWave | DeWave | EEG-to-text and image decoding | Text from EEG
+MikeWangWZHL/EEG-To-Text | EEG-To-Text | EEG-to-text and image decoding | Text from EEG
+bbaaii/DreamDiffusion | DreamDiffusion | EEG-to-text and image decoding; EEG image decoding | Images from EEG
+dongyangli-del/EEG_Image_decode | EEG image decode | EEG image decoding; EEG-to-text and image decoding | Images from EEG
+facebookresearch/brainmagick | BrainMagick | Imagined speech decoding; Speech model brain alignment | Speech from MEG and EEG
+N-Nieto/Inner_Speech_Dataset | Inner Speech | Imagined speech decoding | Inner speech EEG
+neuralinterfacinglab/SingleWordProductionDutch | SingleWordProductionDutch | Speech synthesis from cortex; Phoneme decoding | Speech from intracranial data
+flinkerlab/neural_speech_decoding | Neural speech decoding | Speech synthesis from cortex | Speech from cortex
+SuperBruceJia/EEG-Motor-Imagery-Classification-CNNs-TensorFlow | EEG motor imagery CNNs | Motor imagery classification | CNNs for motor imagery
+orvindemsy/BCICIV2a-FBCSP | FBCSP | Common spatial patterns | Filter bank CSP
+pikipity/SSVEP-Analysis-Toolbox | SSVEP Analysis Toolbox | SSVEP speller; SSVEP frequency tagging | SSVEP datasets and methods
+mnakanishi/TRCA-SSVEP | TRCA | SSVEP speller | SSVEP target detection
+sylvchev/dataset-ssvep-exoskeleton | SSVEP exoskeleton | SSVEP speller; EEG and MEG datasets | SSVEP recordings
+THU-BCI/uniBrain-Speller | uniBrain Speller | SSVEP speller | Brain-controlled speller
+rkobler/TSMNet | TSMNet | EEG transfer learning; Riemannian geometry for EEG | Domain adaptation on manifolds
+EEGSignalProcessing/TMSEEG | TMSEEG | TMS-evoked potentials | TMS-EEG cleaning
+nigelrogasch/TESA | TESA | TMS-evoked potentials; Stimulation artifact removal | TMS-EEG analysis
+invesalius/invesalius3 | InVesalius | TMS targeting and neuronavigation; Volume viewers | Medical imaging and neuronavigation
+dimst23/tTIS-FEM-and-Optimization | tTIS | Temporal interference stimulation | Temporal interference models
+ayakacxy/TIS_envelope | TIS envelope | Temporal interference stimulation | Interference envelope solver
+idossha/TI-Toolbox | TI-Toolbox | Temporal interference stimulation; Montage optimization | Temporal interference toolbox
+jws2f/Kranion | Kranion | Transcranial ultrasound planning | Focused ultrasound planning
+ProteusMRIgHIFU/BabelBrain | BabelBrain | Transcranial ultrasound planning; Acoustic field simulation | Transcranial ultrasound simulation
+Donders-Institute/PRESTUS | PRESTUS | Transcranial ultrasound planning | Ultrasound simulation pipeline
+neuralcodinglab/dynaphos | Dynaphos | Cortical visual prostheses | Phosphene simulator
+neuralcodinglab/viseon | viseon | Cortical visual prostheses | Visual prosthesis control
+SeanCole02/doom-neuron | doom-neuron | Living neurons in games | Neurons playing Doom
+Unlimited-Research-Cooperative/Bio-Silicon-Synergetic-Intelligence-System | Bio-Silicon | Living neurons in games | Living neurons as a computer
+bardylab/miscos_org_ephys | miscos_org_ephys | Brain organoid electrophysiology | Organoid recordings analysis
+mzabolocki/fusion_org_ephys | fusion_org_ephys | Brain organoid electrophysiology | Organoid recordings analysis
+SpikeInterface/spikeextractors | spikeextractors | Raw recording file readers | Older recording readers
+catalystneuro/roiextractors | ROIExtractors | Two-photon ROI detection; NWB conversion | Reads imaging data
+photon-mosaic/photon-mosaic-pipeline | photon-mosaic | Two-photon ROI detection | Multiphoton pipeline
+neuroinformatics-unit/derotation | derotation | Rigid registration | Derotates rotating images
+adamshch/GraFT-analysis | GraFT | Dendrite and axon ROI analysis | Finds morphology-free activity
+samuroi/SamuROI | SamuROI | Dendrite and axon ROI analysis | Structured ROI analysis
+PerezOrtegaJ/Xsembles2P | Xsembles2P | Cell assembly detection; Two-photon ROI detection | Finds neuronal ensembles
+zivlab/CellReg | CellReg | Cross-session cell registration | Tracks cells across days
+ransona/ROIMatchPub | ROIMatchPub | Cross-session cell registration | Matches ROIs across days
+RichieHakim/ROICaT | ROICaT | Cross-session cell registration; Two-photon ROI detection | Tracks and classifies ROIs
+BaselLaserMouse/ast_model | AST model | Neuropil correction | Neuropil correction by a robust model
+rochefort-lab/fissa | FISSA | Neuropil correction | Neuropil decontamination
+vazirilab/SID | SID | One-photon source extraction | Demixes light-field activity
+schnitzer-lab/EXTRACT-public | EXTRACT | One-photon source extraction; Two-photon ROI detection | Robust cell extraction
+etterguillaume/MiniscopeAnalysis | MiniscopeAnalysis | One-photon source extraction | Miniscope analysis
+zhoupc/CNMF_E | CNMF-E | One-photon source extraction | Extracts cells from miniscopes
+MLspike/spikes | MLspike | Deconvolution of calcium traces; Calcium indicator models | Maximum likelihood spike inference
+jewellsean/FastLZeroSpikeInference | FastLZeroSpikeInference | Deconvolution of calcium traces | Exact spike estimation
+zhuangjun1981/NeuroAnalysisTools | NeuroAnalysisTools | Retinotopic mapping | Retinotopic area maps
+zhuangjun1981/retinotopic_mapping | retinotopic_mapping | Retinotopic mapping | Maps visual areas
+noahbenson/neuropythy | Neuropythy | Retinotopic mapping; Population receptive field mapping | Predicts human visual maps
+ThomasAkam/photometry_preprocessing | photometry_preprocessing | Isosbestic correction | Photometry preprocessing guide
+djamesbarker/pMAT | pMAT | Photometry peak analysis | Photometry analysis suite
+mfbridge/FiPhA | FiPhA | Photometry peak analysis | Photometry analysis
+abr/keras-lmu | KerasLMU | Legendre memory unit | Legendre memory units in Keras
+nest-desktop/nest-desktop | NEST Desktop | NEST ecosystem; Point-neuron network simulators | Web interface for NEST
+dbbs-lab/bsb-core | Brain Scaffold Builder | Cerebellar models; Large-scale network construction | Builds detailed brain circuits
+dbbs-lab/bsb | Brain Scaffold Builder (monorepo) | Cerebellar models; Large-scale network construction | Builds detailed brain circuits
+astroautomata/PySR | PySR | Symbolic regression; Data-driven dynamics discovery | Finds equations from data
+decargroup/pykoop | pykoop | Koopman operator methods | Koopman operator identification
+erikher/GridCellTorus | GridCellTorus | Toroidal attractor; Topology of neural manifolds | Finds the torus in grid cell activity
+scikit-tda/DREiMac | DREiMac | Topology of neural manifolds | Coordinates from topology
+pik-copan/pyunicorn | pyunicorn | Recurrence quantification analysis; Phase-randomized surrogates; Chaos and Lyapunov exponents | Recurrence and complex networks
+mnets/pymnet | Pymnet | Multilayer networks | Multilayer networks in Python
+smilies-polito/Spiker | Spiker+ | FPGA spiking accelerators | FPGA spiking accelerators
+jiwoonl/Event-Driven-Spiking-Neural-Network-Accelerator-for-FPGA | Event-driven SNN accelerator | FPGA spiking accelerators | FPGA spiking accelerator
+cwq159/PyTorch-Spiking-YOLOv3 | Spiking YOLOv3 | Spiking object detection | Object detection with spikes
+aestream/faery | Faery | Event camera drivers | Streams neuromorphic events
+lava-nc/lava-dl | Lava-DL | Loihi; Surrogate gradient learning | Deep learning for Lava
+lava-nc/lava-dnf | Lava-DNF | Dynamic field theory; Lateral inhibition kernels; Loihi | Dynamic neural fields in Lava
+sandialabs/Whetstone | Whetstone | Quantized activation conversion | Trains networks towards spikes
+BasBuller/PySNN | PySNN | Spike-timing-dependent plasticity; Pair-based STDP | Spiking networks in PyTorch
+djsaunde/lm-snn | lm-snn | Pair-based STDP; Competitive learning; Lateral inhibition | Unsupervised spiking digit learning
+Shikhargupta/Spiking-Neural-Network | Spiking-Neural-Network | Pair-based STDP; Leaky integrate-and-fire | Spiking network in plain Python
+guillaume-chevalier/Spiking-Neural-Network-SNN-with-PyTorch-where-Backpropagation-engenders-STDP | SNN with PyTorch | Leaky integrate-and-fire; Pair-based STDP | Spiking network lesson
+computational-neuroscience/Computational-Neuroscience-UW | Computational Neuroscience UW | Courses and textbooks; Spike-triggered average | Course scripts
+mne-tools/mne-features | MNE-Features | Time series feature extraction; Spectral analysis | EEG features
+mne-tools/mne-hcp | MNE-HCP | MEG source pipelines | Human Connectome Project MEG
+nipreps/fmripost-aroma | fMRIPost-AROMA | ICA-based denoising; Confound regression | ICA denoising after fMRIPrep
+SIMEXP/load_confounds | load_confounds | Confound regression | Loads fMRIPrep confounds
+PennLINC/xcpEngine | xcpEngine | Confound regression | Older connectivity pipeline
+nipy/nipy | NIPY | Slice timing and realignment; General linear model for fMRI | Neuroimaging in Python
+poldracklab/fitlins | FitLins | First-level design matrices; BIDS derivatives | Fits linear models to BIDS data
+neurostuff/PyMARE | PyMARE | Image-based meta-analysis | Meta-regression in Python
+cpp-lln-lab/bidspm | bidspm | First-level design matrices; Slice timing and realignment | SPM pipelines for BIDS
+brainiak/brainiak-tutorials | BrainIAK tutorials | Neuroimaging courses; Shared response model | Advanced fMRI lessons
+feilong/hyperalignment | hyperalignment | Functional alignment templates | Hyperalignment tools
+SnPM-toolbox/SnPM-devel | SnPM | Non-parametric fMRI inference; Permutation and cluster statistics | Permutation tests for SPM
+andersonwinkler/PALM | PALM | Non-parametric fMRI inference; Threshold-free cluster enhancement | Permutation analysis of linear models
+TomMaullin/BLMM | BLMM | Non-parametric fMRI inference | Mixed models for images
+canlab/MediationToolbox | Mediation Toolbox | Multivariate brain-behaviour associations | Mediation for brain images
+rmarkello/pyls | pyls | Partial least squares; Multivariate brain-behaviour associations | Partial least squares in Python
+netneurolab/pypyls | pypyls | Partial least squares; Multivariate brain-behaviour associations | Partial least squares in Python
+danizoeller/myPLS | myPLS | Partial least squares; Multivariate brain-behaviour associations | Brain-behaviour PLS
+anaston/cca_pls_toolkit | CCA PLS toolkit | Multivariate brain-behaviour associations; Partial least squares | Brain-behaviour associations
+khanlab/snakebids | Snakebids | BIDS validation and apps; Workflow managers | BIDS apps with Snakemake
+nipype/pydra | Pydra | Workflow managers | Dataflow engine
+nextflow-io/nextflow | Nextflow | Workflow managers | Scalable workflows
+mlflow/mlflow | MLflow | Experiment tracking | Tracks experiments
+wandb/wandb | Weights & Biases | Experiment tracking | Tracks experiments
+aimhubio/aim | Aim | Experiment tracking | Tracks experiments
+treeverse/dvc | DVC | Data version control; Experiment tracking | Versions data and models
+jupyter-book/jupyter-book | Jupyter Book | Notebook publishing | Publishes notebooks as books
+quarto-dev/quarto-cli | Quarto | Notebook publishing | Scientific publishing
+jupyterhub/binderhub | BinderHub | Notebook publishing; Containers for neuroscience | Runs notebooks online
+plotly/dash | Dash | Interactive dashboards | Data apps in Python
+streamlit/streamlit | Streamlit | Interactive dashboards | Data apps in Python
+bokeh/bokeh | Bokeh | Interactive dashboards | Interactive plots
+holoviz/panel | Panel | Interactive dashboards | Data apps in Python
+fastplotlib/fastplotlib | fastplotlib | GPU plotting | Fast plots on the GPU
+vispy/vispy | VisPy | GPU plotting | GPU visualisation
+pyqtgraph/pyqtgraph | PyQtGraph | GPU plotting; Time series scrolling | Fast scientific plots
+flatironinstitute/neuropixels-data-sep-2020 | Neuropixels example data | Neuropixels recording | Example recordings for testing sorters
+1313e/CMasher | CMasher | Colour maps for neuroscience | Scientific colour maps
+matplotlib/cmocean | cmocean | Colour maps for neuroscience | Even colour maps
+callumrollo/cmcrameri | cmcrameri | Colour maps for neuroscience | Crameri colour maps
+wiheto/netplotbrain | netplotbrain | 3D network renderers | Plots brain networks
+neuroscout/neuroscout | Neuroscout | First-level design matrices; Movie-watching datasets | Naturalistic fMRI reanalysis
+openneuropet/PET2BIDS | PET2BIDS | BIDS converters; PET kinetic modelling | Converts PET to BIDS
+pyxnat/pyxnat | pyxnat | Laboratory data management | XNAT access in Python
+nipreps/eddymotion | eddymotion | Diffusion MRI denoising | Motion correction for diffusion and PET
+ANTsX/ANTsR | ANTsR | Longitudinal registration; Diffeomorphic registration | ANTs in R
+ANTsX/ANTsPyNet | ANTsPyNet | Whole-brain parcellation networks; MRI super-resolution; Brain age prediction | Deep learning for ANTs
+Warvito/generative_brain | generative brain | Brain MRI synthesis | Synthesises brain MRI
+Project-MONAI/GenerativeModels | MONAI Generative | Brain MRI synthesis | Generative medical imaging
+LemuelPuglisi/BrLP | BrLP | Brain MRI synthesis; Dementia progression prediction | Predicts brain ageing
+YohannThenaisie/PerceptToolbox | Percept Toolbox | Adaptive DBS; Wireless and implantable devices | Reads implanted stimulator data
+neuromodulation/perceive | perceive | Adaptive DBS | Reads implanted stimulator data
+SynapticSage/Neural_Realime-ClosedLoop-PhaseDisruption | Closed-loop phase disruption | Closed-loop phase-locked stimulation | Real-time phase disruption
+Eden-Kramer-Lab/SSPE-paper | SSPE | Closed-loop phase-locked stimulation | State-space phase estimation
+bnplab/phastimate | phastimate | Closed-loop phase-locked stimulation; TMS targeting and neuronavigation | Real-time phase estimation
+labstreaminglayer/pylsl | pylsl | Lab Streaming Layer tools; TTL and clock alignment | LSL in Python
+labstreaminglayer/App-LabRecorder | LabRecorder | Lab Streaming Layer tools | Records LSL streams
+xdf-modules/pyxdf | pyxdf | Lab Streaming Layer tools; Electrophysiology file readers | Reads XDF files
+bids-standard/pybv | pybv | EDF and BDF libraries; BIDS for electrophysiology | Writes BrainVision files
+the-siesta-group/edfio | edfio | EDF and BDF libraries | Reads and writes EDF
+jtcostello/bcisimulator | bcisimulator | Cursor control; Decoder recalibration | Simulates online BCI control
+cffan/CORP | CORP | Decoder recalibration; Handwriting decoding | Continual recalibration of BCI
+snel-repo/nomad | NoMAD | Unsupervised decoder alignment; Neural alignment across sessions; Decoder recalibration | Stabilises decoders
+nerdslab/DAD | DAD | Unsupervised decoder alignment | Distribution alignment decoding
+limblab/adversarial_BCI | Adversarial BCI | Unsupervised decoder alignment | Adversarial decoder alignment
+mattjj/pyhsmm | pyhsmm | Hidden semi-Markov models; Autoregressive HMM | Bayesian semi-Markov models
+gtegner/mine-pytorch | mine-pytorch | Neural mutual information estimators | Neural information estimator in PyTorch
+Linear95/CLUB | CLUB | Neural mutual information estimators | Information upper bound
+cbg-ethz/bmi | BMI | Neural mutual information estimators; Nearest-neighbour information estimators | Benchmarks information estimators
+shchur/ifl-tpp | ifl-tpp | Neural temporal point processes | Intensity-free point processes
+ant-research/EasyTemporalPointProcess | EasyTPP | Neural temporal point processes | Neural point process toolkit
+facebookresearch/neural_stpp | Neural STPP | Neural temporal point processes; Marked point processes | Space-time point processes
+spatstat/spatstat | spatstat | Log-Gaussian Cox process; Marked point processes; Stereology | Spatial point patterns in R
+aDDM-Toolbox/ADDM.jl | ADDM.jl | Attentional drift-diffusion | Attentional choice model in Julia
+goptavares/aDDM-Toolbox | aDDM-Toolbox | Attentional drift-diffusion | Attentional choice model
+glamlab/glambox | glambox | Attentional drift-diffusion | Gaze-weighted choice model
+lweitkamp/option-critic-pytorch | option-critic | Hierarchical reinforcement learning | Option-critic in PyTorch
+jeanharb/option_critic | option_critic | Hierarchical reinforcement learning | Option-critic architecture
+mike-gimelfarb/deep-successor-features-for-transfer | Deep successor features | Successor features | Successor features for transfer
+ajwills72/catlearn | catlearn | Categorization models | Category learning models in R
+tmalsburg/scanpath | scanpath | Reading and eye-movement models; Scanpath prediction | Compares scanpaths
+quantling/paule | PAULE | Speech production models | Articulatory speech model
+quantling/pyndl | pyndl | Lexical access models; Associative synaptic learning | Naive discriminative learning
+nicodjimenez/lstm | lstm | Long short-term memory | LSTM in NumPy
+mhamilton723/STEGO | STEGO | Self-supervised and contrastive learning | Unsupervised segmentation
+facebookresearch/dinov2 | DINOv2 | Self-supervised and contrastive learning; Vision transformer | Self-supervised vision
+open-retina/open-retina | openretina | Ganglion cell models; CNN models of retina | Retina models in PyTorch
+baccuslab/deep-retina | deep-retina | CNN models of retina; Ganglion cell models | CNN retina model
+berenslab/bc_network | bipolar cell network | Bipolar and amacrine cell models | Bipolar cell model
+eulerlab/QDSpy | QDSpy | Visual stimulus generation; Direction-selective retina circuits | Retina stimulus software
+eulerlab/open-visual-stimulator | Open visual stimulator | Visual stimulus generation | Low-cost visual stimulator
+alesantuz/musclesyneRgies | musclesyneRgies | Muscle synergy analysis | Muscle synergies in R
+acados/acados | acados | Model predictive control of movement | Fast optimal control
+casadi/casadi | CasADi | Model predictive control of movement; Automatic differentiation | Optimal control framework
+do-mpc/do-mpc | do-mpc | Model predictive control of movement | Model predictive control
+pyomeca/bioptim | bioptim | Model predictive control of movement; Musculoskeletal models | Optimal control for biomechanics
+opensim-org/opensim-moco | OpenSim Moco | Model predictive control of movement; Gait simulation | Optimal control in OpenSim
+dfki-ric/movement_primitives | movement_primitives | Movement primitive learning; Imitation of movement trajectories | Movement primitives in Python
+anassinator/ilqr | ilqr | Linear quadratic Gaussian control | Iterative LQR
+neuroinformatics-unit/NeuroBlueprint | NeuroBlueprint | Metadata schemas | Folder standard for projects
+kavli-ntnu/opexebo | Opexebo | Place field detection | Grid and place cell analysis
+seankmartin/NeuroChaT | NeuroChaT | Place field detection | Spatial cell analysis
+JuliaDynamics/TimeseriesSurrogates.jl | TimeseriesSurrogates.jl | Phase-randomized surrogates; Shuffle and surrogate data methods | Surrogate time series
+murraylab/brainsmash | BrainSMASH | Spatial autocorrelation-preserving nulls | Spatial surrogate brain maps
+spin-test/spin-test | spin-test | Spatial autocorrelation-preserving nulls | Spin tests
+frantisekvasa/rotate_parcellation | rotate_parcellation | Spatial autocorrelation-preserving nulls | Spin tests on parcels
+lucwilson/SPRiNT | SPRiNT | Time-resolved spectral parameterization | Time-resolved aperiodic activity
+voytekresearch/Tutorials | Voytek lab tutorials | Aperiodic slope and E/I balance | Aperiodic lessons
+danclab/burst_detection | burst_detection | Beta bursts | Burst detection in M/EEG
+jonescompneurolab/SpectralEvents | SpectralEvents | Beta bursts; Oscillatory burst detection | Spectral event toolbox
+scot-dev/scot | SCoT | Directed transfer function; Partial directed coherence | EEG source connectivity
+bdsp-core/SpikeNet2 | SpikeNet 2 | Interictal spike detection | Epileptic spike network
+bdsp-core/morgoth | Morgoth | Interictal spike detection; EEG seizure detection | Clinical EEG model
+MichaelHills/seizure-prediction | seizure-prediction | Seizure forecasting | Seizure prediction contest entry
+MichaelHills/seizure-detection | seizure-detection | EEG seizure detection | Seizure detection contest entry
+esl-epfl/epilepsy2bids | epilepsy2bids | Seizure databases; BIDS for electrophysiology | Converts seizure data to BIDS
+esl-epfl/szcore | SzCORE | EEG seizure detection; Seizure databases | Seizure detection benchmark
+penn-cnt/ieeg-recon | iEEG-recon | SEEG electrode localisation | Electrode reconstruction
+ChangLabUcsf/img_pipe | img_pipe | ECoG grid localisation; iEEG visualisation | Electrode localisation
+meta-pytorch/captum | Captum | Interpretability and explanation; Explainable neuroimaging models | Explains PyTorch models
+mesa/mesa | Mesa | Opinion and collective behaviour | Agent-based modelling
+scverse/PyDESeq2 | PyDESeq2 | Differential expression; Pseudobulk analysis | DESeq2 in Python
+vdemichev/DiaNN | DIA-NN | Mass spectrometry proteomics | Proteomics processing
+huggingface/sentence-transformers | Sentence Transformers | Semantic embeddings for language studies | Sentence embeddings
+BioMedIA/MIRTK | MIRTK | Diffeomorphic registration; Developing connectome tools | Registration toolkit used for infants
+pyapp-kit/cmap | cmap | Colour maps for neuroscience | Colour maps for Python
+neurolabusc/NiiStat | NiiStat | Lesion-symptom mapping | Lesion statistics
+choderalab/openmmtools | OpenMMTools | Free energy calculations | Free energy tools for OpenMM
+hklarner/pyboolnet | PyBoolNet | Boolean gene networks | Boolean network analysis
+colomoto/pyMaBoSS | pyMaBoSS | Boolean gene networks | Stochastic Boolean models
+AllenInstitute/render-python | render-python | EM alignment and stitching | Python client for Render
+NiftyPET/NiftyPET | NiftyPET | PET reconstruction | GPU PET reconstruction
+nipreps/petprep | PETPrep | PET kinetic modelling | PET preprocessing
+demianw/tract_querier | tract_querier | Tract segmentation | Queries white matter tracts
+MIPLabCH/TbCAPs | TbCAPs | Co-activation patterns | Co-activation pattern toolbox
+DeepLabCut/DLCutils | DLCutils | Pose data cleaning | DeepLabCut helper scripts
+expfactory-experiments/stroop | Stroop | Stroop flanker and conflict tasks | Stroop task
+IanEisenberg/Self_Regulation_Ontology | Self-Regulation Ontology | Cognitive ontologies; Cognitive task libraries | Data and tasks on self-control
+pyeparse/pyeparse | pyeparse | Eye tracker interfaces | Eye tracking parsing
+fangq/mcxcl | MCXCL | Light propagation in tissue | Photon transport with OpenCL
+nirx/fOLD-public | fOLD | fNIRS probe design | fNIRS optode decider
+mne-tools/mne-hfo | MNE-HFO | Epileptic HFO detection | HFO detection
+etterguillaume/CaImDecoding | CaImDecoding | Position decoding from place cells | Decodes behaviour from calcium imaging
+childmindresearch/bids2table | bids2table | BIDS query libraries | Indexes BIDS datasets
+neurodesk/neurocontainers | Neurodesk containers | Containers for neuroscience | Neuroimaging containers
+metrics-lab/surface-vision-transformers | Surface Vision Transformers | Self-supervised neuroimaging; Vision transformer | Transformers on cortical surfaces
+TUD-STKS/VocalTractLabBackend-dev | VocalTractLab backend | Speech production models | Vocal tract synthesis
+paul-krug/VocalTractLab-Python | VocalTractLab Python | Speech production models | Vocal tract synthesis
+jonescompneurolab/hnn | HNN (GUI) | Laminar evoked response models; Human Neocortical Neurosolver | Graphical neural simulator
+pelednoam/mmvt | MMVT | iEEG visualisation; Web-based brain viewers | Multimodal visualisation
+sccn/roiconnect | ROIconnect | Source space connectivity | Region connectivity in EEGLAB
+sccn/PACTools | PACTools | Time-resolved coupling; Phase-amplitude coupling | Phase-amplitude coupling in EEGLAB
+sccn/ICLabel | ICLabel | Component classification; Ocular artifact correction | Labels EEG components
+sccn/amica | AMICA | FastICA and Infomax | Adaptive mixture ICA
+sccn/dipfit | DIPFIT | Dipole fitting | Dipole source localisation
+bids-apps/HCPPipelines | HCP Pipelines app | Surface-based preprocessing | HCP pipelines as an app
+Washington-University/HCPpipelines | HCP Pipelines | Surface-based preprocessing; Multimodal parcellation | Human Connectome Project pipelines
+ME-ICA/mapca | mapca | Multi-echo denoising | Component selection
+Deep-MI/LaPy | LaPy | Geometric eigenmodes; Gyrification and sulcal analysis | Shape spectra on surfaces
+neuroinformatics-unit/ethology | ethology | Behaviour scoring and ethograms | Behaviour analysis across tools
+MouseLand/cellpose-napari | cellpose-napari | napari plugins; Cell and nucleus segmentation | Cellpose in napari
+stardist/stardist-napari | stardist-napari | napari plugins | StarDist in napari
+clEsperanto/pyclesperanto_prototype | pyclesperanto | napari plugins; Image feature analysis | GPU image processing in Python
+imagej/pyimagej | PyImageJ | ImageJ and Fiji plugins | ImageJ from Python
+imagej/imagej2 | ImageJ2 | ImageJ and Fiji plugins | Scientific image analysis
+royerlab/ultrack | Ultrack | Tracking cells over time | Large-scale cell tracking
+weigertlab/trackastra | Trackastra | Tracking cells over time | Cell tracking with transformers
+hammerlab/flowdec | flowdec | Deconvolution | GPU deconvolution
+Biomedical-Imaging-Group/DeconvolutionLab2 | DeconvolutionLab2 | Deconvolution | Deconvolution microscopy
+chunglabmit/pystripe | pystripe | Destriping | Removes stripes from light-sheet images
+peng-lab/BaSiCPy | BaSiCPy | Destriping | Corrects uneven illumination
+fairSIM/fairSIM | fairSIM | Structured illumination reconstruction | Structured illumination in ImageJ
+charlesnchr/ML-SIM | ML-SIM | Structured illumination reconstruction; Super-resolution prediction networks | Learned SIM reconstruction
+qc17-THU/DL-SR | DL-SR | Super-resolution prediction networks; Structured illumination reconstruction | Deep super-resolution microscopy
+HenriquesLab/ZeroCostDL4Mic | ZeroCostDL4Mic | Super-resolution prediction networks; Deep learning segmentation of microscopy | Free deep learning notebooks
+bioimage-io/collection-bioimage-io | BioImage.IO | Foundation models for microscopy | Shared model zoo
+axondeepseg/axondeepseg | AxonDeepSeg | Neurite segmentation; Myelin and stain quantification | Axon and myelin segmentation
+mahmoodlab/CLAM | CLAM | Pathology deep learning; Whole slide image analysis | Learns from whole slides
+Dana-Farber-AIOS/pathml | PathML | Pathology deep learning; Whole slide image analysis | Computational pathology tools
+keiserlab/plaquebox-paper | plaquebox | Pathology deep learning; Amyloid and tau biomarkers | Finds amyloid plaques
+TissueImageAnalytics/tiatoolbox | TIAToolbox | Pathology deep learning; Whole slide image analysis | Computational pathology
+openslide/openslide-python | OpenSlide | Slide image readers | Reads slide images
+ElisaYork/3DMorph | 3DMorph | Microglia and astrocyte morphology | Microglia morphology
+ciernialab/MicrogliaMorphology | MicrogliaMorphology | Microglia and astrocyte morphology | Microglia shapes in ImageJ
+ciernialab/MicrogliaMorphologyR | MicrogliaMorphologyR | Microglia and astrocyte morphology | Microglia shapes in R
+brainglobe/brainglobe-space | brainglobe-space | Coordinate transforms between spaces | Converts anatomical spaces
+brainglobe/brainglobe-template-builder | Template builder | Template construction; Atlas generation tools | Builds brain templates
+brainglobe/brainglobe-registration | brainglobe-registration | 2D slice to atlas registration; Elastic refinement of sections | Registers slices in napari
+FZJ-INM1-BDA/siibra-python | siibra | Human Julich and BigBrain atlases | Julich and BigBrain atlases in Python
+FZJ-INM1-BDA/siibra-explorer | siibra-explorer | Human Julich and BigBrain atlases; Web-based brain viewers | Browses brain atlases
+caseypaquola/BigBrainWarp | BigBrainWarp | Human Julich and BigBrain atlases | Links BigBrain to MRI spaces
+Neural-Systems-at-UIO/VisuAlign | VisuAlign | Elastic refinement of sections; 2D slice to atlas registration | Refines slice alignment
+Neural-Systems-at-UIO/QuickNII | QuickNII | 2D slice to atlas registration; Waxholm rat atlas | Slice registration
+Neural-Systems-at-UIO/pynutil | PyNutil | Regional quantification | Brain-wide counts
+Neural-Systems-at-UIO/nutil | Nutil | Regional quantification | Section processing and counts
+meta/prophet | Prophet | Time series forecasting | Forecasting with seasonality
+meta/Ax | Ax | Gaussian process surrogates | Adaptive experimentation
+the-dual-space/pymoo | pymoo | Multi-objective optimization | Multi-objective optimisation
+apple-aiml-research/ml-stuttering-events-dataset | SEP-28k | Stuttering and voice disorder detection | Stuttering events dataset
+forlilab/AutoDock-Vina | AutoDock Vina | Molecular docking | Protein-ligand docking
+Biohub/esm-archive | ESM | Protein language models; Structure prediction | Protein language models
+natverse/bancr | bancr | Ventral nerve cord connectomes | Brain and nerve cord data in R
+proenza-lab/dyClamp | dyClamp | Dynamic clamp | Dynamic clamp on Teensy
+pulseq/pypulseq | PyPulseq | Pulse sequence programming | Pulse sequences in Python
+Imageomics/saev | saev | Sparse autoencoders | Sparse autoencoders for vision
+kreshuklab/panseg | PanSeg (PlantSeg) | Neuron instance segmentation | 3D boundary segmentation

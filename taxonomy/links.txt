@@ -199,3 +199,57 @@ fNIRS analysis ~ Haemodynamic response modelling : same blood signal
 Hyperscanning ~ Social and multi-agent models : two brains interacting
 Neurological lesion and stroke mapping ~ Stroke and brain tumour models : lesions observed and simulated
 Spike and raster visualisation ~ Nonlinear manifold learning : ordering neurons reveals structure
+
+# deeper tree
+Dense associative memory ~ Attention mechanisms : attention is one update step of a modern Hopfield network
+Storage capacity ~ Spin-glass theory of networks : capacity comes from spin-glass analysis
+CA3 recurrent network and pattern completion ~ Hopfield network : CA3 as an associative memory
+Dentate gyrus and pattern separation ~ Sparse coding : sparse codes separate similar inputs
+Line attractor ~ Evidence accumulation models : integration along a line of fixed points
+Fly central complex models ~ Fly connectome analysis in R : ring attractor seen in the wiring
+Learned grid representations ~ Task-trained RNN : grid cells emerge in trained networks
+Marr-Albus-Ito learning ~ Perceptron : the Purkinje cell as a perceptron
+TD models of dopamine ~ Tonic and phasic dopamine : dopamine as a prediction error
+Action selection models ~ Winner-take-all circuits : one action wins
+Dopamine-gated plasticity ~ Three-factor learning rules : dopamine is the third factor
+Behavioural time-scale plasticity ~ Place cell models : forms place fields in one trial
+Dendritic calcium spikes ~ Two-layer neuron model : dendrites as separate units
+Predictive video networks ~ Predictive coding : predicts the next frame
+Sparse autoencoders ~ Sparse coding learning : same idea in deep networks
+Learned plasticity rules ~ Hebbian learning : learns the Hebbian rule itself
+Successor features ~ Predictive maps in hippocampus : place cells as predictions
+Physical reservoir computing ~ Memristive synapses : hardware as a reservoir
+Selective state-space models ~ Long short-term memory : both gate their memory
+Dynamical similarity analysis ~ Koopman operator methods : compares linearised dynamics
+Topology of neural manifolds ~ Toroidal attractor : a torus found in grid cells
+Beta oscillation in Parkinson's ~ Adaptive DBS : beta drives the stimulator
+Closed-loop phase-locked stimulation ~ Phase response curves : timing decides the effect
+Drosophila ~ Fly connectome tools : wiring of the same animal
+Caenorhabditis elegans ~ C. elegans connectome tools : wiring of the same animal
+Zebrafish ~ Light-sheet processing : whole-brain imaging of larvae
+Rodents ~ Behavioural quantification : most tools are built for mice
+Non-human primates ~ Rodent and primate MRI : shared imaging tools
+Songbirds and bats ~ Vocalisation analysis : song is the main behaviour
+Sleep event detection ~ Sleep analysis tools : detects spindles and slow waves
+Suprachiasmatic nucleus models ~ Light exposure and phase models : light resets the clock
+Rhythm detection in omics ~ Single-cell transcriptomics pipelines : daily gene expression
+Heartbeat-evoked potentials ~ Event-related potentials : locked to the heartbeat
+Gut-brain coupling ~ Electrogastrography : stomach rhythm recorded on the skin
+Speech recognition models ~ Speech model brain alignment : speech models predict brain activity
+Forced alignment ~ Temporal response functions for M/EEG : gives word timings
+Surprisal and reading times ~ N400 and P600 : surprising words change both
+Hearing aid processing ~ Cochlear implants : restoring hearing
+Stroke lesion segmentation ~ Lesion-symptom mapping : lesions first, then symptoms
+Cortical dysplasia detection ~ Epilepsy surgery planning : finds the tissue to remove
+Alzheimer's MRI classification ~ Atrophy progression models : shrinkage over time
+Tremor and bradykinesia analysis ~ Accelerometer processing : measured with wearables
+Brain age prediction ~ Normative modelling : both compare a brain with its age group
+Cortical folding models ~ Gyrification and sulcal analysis : theory and measurement
+Molecular docking ~ Structure prediction : docking needs a structure
+Receptor and ligand databases ~ Receptor density maps : targets and where they are
+Pharmacokinetic modelling ~ PET kinetic modelling : same compartment equations
+Ligand and receptor design ~ Opsin models and simulation : engineered switches for neurons
+General machine learning ~ Prediction pipelines and leakage : needs correct validation
+Statistical modelling packages ~ Mixed-effects models : repeated measures need them
+Neural posterior estimation ~ Conductance correlations : many parameters fit the same rhythm
+Self-supervised denoising ~ Self-supervised and contrastive learning : learning without clean targets
