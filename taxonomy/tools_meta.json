@@ -62,7 +62,7 @@
 "brian-team/brian2cuda": {
 "status": "ok",
 "url": "https://github.com/brian-team/brian2cuda",
-"stars": 88,
+"stars": 89,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -362,7 +362,7 @@
 "openmm/openmm": {
 "status": "ok",
 "url": "https://github.com/openmm/openmm",
-"stars": 2080,
+"stars": 2083,
 "lang": "C++",
 "pushed": "2026-12",
 "archived": false,
@@ -372,7 +372,7 @@
 "gromacs/gromacs": {
 "status": "ok",
 "url": "https://github.com/gromacs/gromacs",
-"stars": 991,
+"stars": 994,
 "lang": "C++",
 "pushed": "2026-12",
 "archived": false,
@@ -388,6 +388,16 @@
 "archived": false,
 "license": "GPL-3.0",
 "about": "MUSIC, the MUltiSimulation Coordinator"
+},
+"BlueBrain/nmodl": {
+"status": "ok",
+"url": "https://github.com/BlueBrain/nmodl",
+"stars": 60,
+"lang": "C++",
+"pushed": "2024-12",
+"archived": true,
+"license": "Apache-2.0",
+"about": "Code Generation Framework For NEURON MODeling Language "
 },
 "dynamicslab/pysindy": {
 "status": "ok",
@@ -502,7 +512,7 @@
 "SciML/DifferentialEquations.jl": {
 "status": "ok",
 "url": "https://github.com/SciML/DifferentialEquations.jl",
-"stars": 3193,
+"stars": 3196,
 "lang": "Julia",
 "pushed": "2026-12",
 "archived": false,
@@ -532,7 +542,7 @@
 "rtqichen/torchdiffeq": {
 "status": "ok",
 "url": "https://github.com/rtqichen/torchdiffeq",
-"stars": 6510,
+"stars": 6512,
 "lang": "Python",
 "pushed": "2025-04",
 "archived": false,
@@ -642,7 +652,7 @@
 "networkx/networkx": {
 "status": "ok",
 "url": "https://github.com/networkx/networkx",
-"stars": 17484,
+"stars": 17488,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -722,12 +732,22 @@
 "python-control/python-control": {
 "status": "ok",
 "url": "https://github.com/python-control/python-control",
-"stars": 2139,
+"stars": 2141,
 "lang": "Python",
 "pushed": "2026-10",
 "archived": false,
 "license": "BSD-3-Clause",
 "about": " The Python Control Systems Library is a Python module that implements basic operations for analysis and design of feedback control systems."
+},
+"pwollstadt/IDTxl": {
+"status": "ok",
+"url": "https://github.com/pwollstadt/IDTxl",
+"stars": 302,
+"lang": "Python",
+"pushed": "2026-05",
+"archived": false,
+"license": "GPL-3.0",
+"about": "The Information Dynamics Toolkit xl (IDTxl) is a comprehensive software package for efficient inference of networks and their node dynamics "
 },
 "jlizier/jidt": {
 "status": "ok",
@@ -802,7 +822,7 @@
 "neuropsychology/NeuroKit": {
 "status": "ok",
 "url": "https://github.com/neuropsychology/NeuroKit",
-"stars": 2472,
+"stars": 2474,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -839,6 +859,16 @@
 "license": null,
 "about": "Hierarchical brain network model (Demirtas et al., 2019)"
 },
+"amnsbr/cubnm": {
+"status": "ok",
+"url": "https://github.com/amnsbr/cubnm",
+"stars": 23,
+"lang": "C",
+"pushed": "2026-12",
+"archived": false,
+"license": "BSD-3-Clause",
+"about": "A toolbox for brain network modeling on GPUs"
+},
 "decolab/cb-neuromod": {
 "status": "ok",
 "url": "https://github.com/decolab/cb-neuromod",
@@ -858,6 +888,16 @@
 "archived": false,
 "license": "Apache-2.0",
 "about": "Code supporting 'Geometric constraints on human brain function'"
+},
+"BrainDynamicsUSYD/nftsim": {
+"status": "ok",
+"url": "https://github.com/BrainDynamicsUSYD/nftsim",
+"stars": 38,
+"lang": "C++",
+"pushed": "2026-11",
+"archived": false,
+"license": "Apache-2.0",
+"about": "C++ library for simulation of multiscale neural field dynamics"
 },
 "cedar/cedar": {
 "status": "ok",
@@ -939,6 +979,16 @@
 "license": "Apache-2.0",
 "about": ""
 },
+"powerlaw-devs/powerlaw": {
+"status": "ok",
+"url": "https://github.com/powerlaw-devs/powerlaw",
+"stars": 642,
+"lang": "Python",
+"pushed": "2026-11",
+"archived": false,
+"license": "MIT",
+"about": ""
+},
 "Priesemann-Group/mrestimator": {
 "status": "ok",
 "url": "https://github.com/Priesemann-Group/mrestimator",
@@ -962,7 +1012,7 @@
 "BlueBrain/NeuroTS": {
 "status": "ok",
 "url": "https://github.com/BlueBrain/NeuroTS",
-"stars": 44,
+"stars": 43,
 "lang": "Python",
 "pushed": "2025-02",
 "archived": true,
@@ -1024,7 +1074,7 @@
 "url": "https://github.com/natverse/nat",
 "stars": 79,
 "lang": "R",
-"pushed": "2026-11",
+"pushed": "2026-12",
 "archived": false,
 "license": null,
 "about": "NeuroAnatomy Toolbox: An R package for the (3D) visualisation and analysis of biological image data, especially tracings of single neurons."
@@ -1249,6 +1299,16 @@
 "license": "BSD-3-Clause",
 "about": "NGC-Learn: Computational Neuroscience and NeuroAI in Python"
 },
+"julestalloen/pytorch-hebbian": {
+"status": "ok",
+"url": "https://github.com/julestalloen/pytorch-hebbian",
+"stars": 100,
+"lang": "Python",
+"pushed": "2024-02",
+"archived": false,
+"license": "MIT",
+"about": "A lightweight and flexible framework for Hebbian learning in PyTorch."
+},
 "GabrieleLagani/HebbianLearning": {
 "status": "ok",
 "url": "https://github.com/GabrieleLagani/HebbianLearning",
@@ -1262,7 +1322,7 @@
 "JustGlowing/minisom": {
 "status": "ok",
 "url": "https://github.com/JustGlowing/minisom",
-"stars": 1607,
+"stars": 1608,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -1392,7 +1452,7 @@
 "GMvandeVen/continual-learning": {
 "status": "ok",
 "url": "https://github.com/GMvandeVen/continual-learning",
-"stars": 1895,
+"stars": 1894,
 "lang": "Jupyter Notebook",
 "pushed": "2025-11",
 "archived": false,
@@ -1402,7 +1462,7 @@
 "ContinualAI/avalanche": {
 "status": "ok",
 "url": "https://github.com/ContinualAI/avalanche",
-"stars": 2123,
+"stars": 2124,
 "lang": "Python",
 "pushed": "2025-03",
 "archived": false,
@@ -1439,6 +1499,16 @@
 "license": "BSD-3-Clause",
 "about": "This project provides Slow Feature Analysis as a scikit-learn-style package."
 },
+"mind-inria/picard": {
+"status": "ok",
+"url": "https://github.com/mind-inria/picard",
+"stars": 128,
+"lang": "Python",
+"pushed": "2026-12",
+"archived": false,
+"license": "BSD-3-Clause",
+"about": "Preconditioned ICA for Real Data"
+},
 "trieschlab/PymoNNto": {
 "status": "ok",
 "url": "https://github.com/trieschlab/PymoNNto",
@@ -1452,7 +1522,7 @@
 "fangwei123456/spikingjelly": {
 "status": "ok",
 "url": "https://github.com/fangwei123456/spikingjelly",
-"stars": 2206,
+"stars": 2207,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -1462,7 +1532,7 @@
 "jeshraghian/snntorch": {
 "status": "ok",
 "url": "https://github.com/jeshraghian/snntorch",
-"stars": 2120,
+"stars": 2121,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -1504,7 +1574,7 @@
 "url": "https://github.com/kmheckel/spyx",
 "stars": 140,
 "lang": "Jupyter Notebook",
-"pushed": "2026-07",
+"pushed": "2026-12",
 "archived": false,
 "license": "MIT",
 "about": "Spyx: Spiking Neural Networks in JAX"
@@ -1682,7 +1752,7 @@
 "IBM/aihwkit": {
 "status": "ok",
 "url": "https://github.com/IBM/aihwkit",
-"stars": 541,
+"stars": 542,
 "lang": "Jupyter Notebook",
 "pushed": "2026-12",
 "archived": false,
@@ -1902,7 +1972,7 @@
 "state-spaces/mamba": {
 "status": "ok",
 "url": "https://github.com/state-spaces/mamba",
-"stars": 19062,
+"stars": 19066,
 "lang": "Python",
 "pushed": "2026-11",
 "archived": false,
@@ -1912,7 +1982,7 @@
 "mlech26l/ncps": {
 "status": "ok",
 "url": "https://github.com/mlech26l/ncps",
-"stars": 2365,
+"stars": 2367,
 "lang": "Python",
 "pushed": "2024-08",
 "archived": false,
@@ -1932,7 +2002,7 @@
 "pytorch/pytorch": {
 "status": "ok",
 "url": "https://github.com/pytorch/pytorch",
-"stars": 106301,
+"stars": 106387,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -1942,7 +2012,7 @@
 "scikit-learn/scikit-learn": {
 "status": "ok",
 "url": "https://github.com/scikit-learn/scikit-learn",
-"stars": 68680,
+"stars": 68717,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -2058,6 +2128,16 @@
 "archived": false,
 "license": "GPL-3.0",
 "about": "Python package of computational models relevant to invertebrate processing, from the environment to sensor responses and to deeper neural re"
+},
+"brain-score/vision": {
+"status": "ok",
+"url": "https://github.com/brain-score/vision",
+"stars": 201,
+"lang": "Python",
+"pushed": "2026-12",
+"archived": false,
+"license": "MIT",
+"about": "A framework for evaluating models on their alignment to brain and behavioral measurements (100+ benchmarks)"
 },
 "brain-score/language": {
 "status": "ok",
@@ -2192,12 +2272,22 @@
 "TransformerLensOrg/TransformerLens": {
 "status": "ok",
 "url": "https://github.com/TransformerLensOrg/TransformerLens",
-"stars": 4191,
+"stars": 4200,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
 "license": "MIT",
 "about": "A library for mechanistic interpretability of GPT-style language models"
+},
+"decoderesearch/SAELens": {
+"status": "ok",
+"url": "https://github.com/decoderesearch/SAELens",
+"stars": 1615,
+"lang": "Python",
+"pushed": "2026-12",
+"archived": false,
+"license": "MIT",
+"about": "Training Sparse Autoencoders on Language Models"
 },
 "sinzlab/nnvision": {
 "status": "ok",
@@ -2242,7 +2332,7 @@
 "karpathy/nanoGPT": {
 "status": "ok",
 "url": "https://github.com/karpathy/nanoGPT",
-"stars": 65880,
+"stars": 65925,
 "lang": "Python",
 "pushed": "2025-11",
 "archived": false,
@@ -2252,7 +2342,7 @@
 "huggingface/diffusers": {
 "status": "ok",
 "url": "https://github.com/huggingface/diffusers",
-"stars": 35185,
+"stars": 35194,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -2302,7 +2392,7 @@
 "pyg-team/pytorch_geometric": {
 "status": "ok",
 "url": "https://github.com/pyg-team/pytorch_geometric",
-"stars": 24195,
+"stars": 24198,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -2332,7 +2422,7 @@
 "learnables/learn2learn": {
 "status": "ok",
 "url": "https://github.com/learnables/learn2learn",
-"stars": 2897,
+"stars": 2898,
 "lang": "Python",
 "pushed": "2025-12",
 "archived": false,
@@ -2352,7 +2442,7 @@
 "DLR-RM/stable-baselines3": {
 "status": "ok",
 "url": "https://github.com/DLR-RM/stable-baselines3",
-"stars": 14156,
+"stars": 14159,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -2362,7 +2452,7 @@
 "Farama-Foundation/Gymnasium": {
 "status": "ok",
 "url": "https://github.com/Farama-Foundation/Gymnasium",
-"stars": 12944,
+"stars": 12953,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -2372,7 +2462,7 @@
 "danijar/dreamerv3": {
 "status": "ok",
 "url": "https://github.com/danijar/dreamerv3",
-"stars": 4081,
+"stars": 4083,
 "lang": "Python",
 "pushed": "2026-10",
 "archived": false,
@@ -2432,7 +2522,7 @@
 "facebookresearch/neuroai": {
 "status": "ok",
 "url": "https://github.com/facebookresearch/neuroai",
-"stars": 470,
+"stars": 473,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -2672,7 +2762,7 @@
 "X-DataInitiative/tick": {
 "status": "ok",
 "url": "https://github.com/X-DataInitiative/tick",
-"stars": 652,
+"stars": 653,
 "lang": "Python",
 "pushed": "2026-11",
 "archived": false,
@@ -2772,7 +2862,7 @@
 "lmcinnes/umap": {
 "status": "ok",
 "url": "https://github.com/lmcinnes/umap",
-"stars": 8356,
+"stars": 8358,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -2782,7 +2872,7 @@
 "pavlin-policar/openTSNE": {
 "status": "ok",
 "url": "https://github.com/pavlin-policar/openTSNE",
-"stars": 1627,
+"stars": 1629,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -2839,6 +2929,16 @@
 "license": "BSD-3-Clause",
 "about": " A Python package for intrinsic dimension estimation"
 },
+"sbi-dev/sbi": {
+"status": "ok",
+"url": "https://github.com/sbi-dev/sbi",
+"stars": 905,
+"lang": "Python",
+"pushed": "2026-12",
+"archived": false,
+"license": "Apache-2.0",
+"about": "sbi is a Python package for simulation-based inference, designed to meet the needs of both researchers and practitioners. Whether you need f"
+},
 "lindermanlab/ssm": {
 "status": "ok",
 "url": "https://github.com/lindermanlab/ssm",
@@ -2852,7 +2952,7 @@
 "probml/dynamax": {
 "status": "ok",
 "url": "https://github.com/probml/dynamax",
-"stars": 1032,
+"stars": 1034,
 "lang": "Python",
 "pushed": "2026-11",
 "archived": false,
@@ -2952,7 +3052,7 @@
 "rlabbe/filterpy": {
 "status": "ok",
 "url": "https://github.com/rlabbe/filterpy",
-"stars": 3915,
+"stars": 3916,
 "lang": "Python",
 "pushed": "2026-10",
 "archived": false,
@@ -3119,6 +3219,16 @@
 "license": "BSD-3-Clause",
 "about": "a generalist algorithm for cellular segmentation with human-in-the-loop capabilities"
 },
+"miniscope/minian": {
+"status": "ok",
+"url": "https://github.com/miniscope/minian",
+"stars": 102,
+"lang": "Python",
+"pushed": "2026-08",
+"archived": false,
+"license": "GPL-3.0",
+"about": "miniscope analysis pipeline with interactive visualizations"
+},
 "churchlandlab/wfield": {
 "status": "ok",
 "url": "https://github.com/churchlandlab/wfield",
@@ -3162,7 +3272,7 @@
 "brainglobe/brainglobe-atlasapi": {
 "status": "ok",
 "url": "https://github.com/brainglobe/brainglobe-atlasapi",
-"stars": 195,
+"stars": 196,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -3284,7 +3394,7 @@
 "url": "https://github.com/ucdavis/erplab",
 "stars": 317,
 "lang": "MATLAB",
-"pushed": "2026-09",
+"pushed": "2026-12",
 "archived": false,
 "license": "GPL-3.0",
 "about": "ERPLAB Toolbox is a free, open-source Matlab package for analyzing ERP data.  It is tightly integrated with EEGLAB Toolbox, extending EEGLAB"
@@ -3422,7 +3532,7 @@
 "scipy/scipy": {
 "status": "ok",
 "url": "https://github.com/scipy/scipy",
-"stars": 15344,
+"stars": 15357,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -3448,6 +3558,16 @@
 "archived": false,
 "license": "NOASSERTION",
 "about": "Kernel Current Source Density"
+},
+"alejoe91/MEAutility": {
+"status": "ok",
+"url": "https://github.com/alejoe91/MEAutility",
+"stars": 13,
+"lang": "Jupyter Notebook",
+"pushed": "2025-06",
+"archived": false,
+"license": "MIT",
+"about": "Python package for multi-electrode array handling and stimulation"
 },
 "openmeeg/openmeeg": {
 "status": "ok",
@@ -3612,7 +3732,7 @@
 "TuragaLab/flyvis": {
 "status": "ok",
 "url": "https://github.com/TuragaLab/flyvis",
-"stars": 229,
+"stars": 231,
 "lang": "Python",
 "pushed": "2026-10",
 "archived": false,
@@ -3742,7 +3862,7 @@
 "freesurfer/freesurfer": {
 "status": "ok",
 "url": "https://github.com/freesurfer/freesurfer",
-"stars": 898,
+"stars": 899,
 "lang": "C++",
 "pushed": "2026-12",
 "archived": false,
@@ -3827,6 +3947,16 @@
 "pushed": "2026-05",
 "archived": false,
 "license": "MIT",
+"about": ""
+},
+"cvnlab/analyzePRF": {
+"status": "ok",
+"url": "https://github.com/cvnlab/analyzePRF",
+"stars": 23,
+"lang": "MATLAB",
+"pushed": "2025-05",
+"archived": false,
+"license": null,
 "about": ""
 },
 "brainiak/brainiak": {
@@ -3962,7 +4092,7 @@
 "yrosseel/lavaan": {
 "status": "ok",
 "url": "https://github.com/yrosseel/lavaan",
-"stars": 520,
+"stars": 519,
 "lang": "R",
 "pushed": "2026-12",
 "archived": false,
@@ -4012,7 +4142,7 @@
 "neurostuff/NiMARE": {
 "status": "ok",
 "url": "https://github.com/neurostuff/NiMARE",
-"stars": 220,
+"stars": 219,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -4082,7 +4212,7 @@
 "py-why/dowhy": {
 "status": "ok",
 "url": "https://github.com/py-why/dowhy",
-"stars": 8459,
+"stars": 8461,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -4259,6 +4389,16 @@
 "license": "MIT",
 "about": "Julia package for automated Bayesian inference on a factor graph with reactive message passing"
 },
+"evans1112/bcitoolbox": {
+"status": "ok",
+"url": "https://github.com/evans1112/bcitoolbox",
+"stars": 16,
+"lang": "Python",
+"pushed": "2024-01",
+"archived": false,
+"license": null,
+"about": "A package for Bayesian causal infe"
+},
 "probmods/webppl": {
 "status": "ok",
 "url": "https://github.com/probmods/webppl",
@@ -4292,7 +4432,7 @@
 "wichmann-lab/python-psignifit": {
 "status": "ok",
 "url": "https://github.com/wichmann-lab/python-psignifit",
-"stars": 66,
+"stars": 65,
 "lang": "Python",
 "pushed": "2026-09",
 "archived": false,
@@ -4349,6 +4489,16 @@
 "license": "MIT",
 "about": "A python toolbox for analyzing and plotting free recall data"
 },
+"akisatok/pySaliencyMap": {
+"status": "ok",
+"url": "https://github.com/akisatok/pySaliencyMap",
+"stars": 150,
+"lang": "Python",
+"pushed": "2023-07",
+"archived": false,
+"license": "MIT",
+"about": "Python implementation of Itti's saliency map"
+},
 "matthias-k/pysaliency": {
 "status": "ok",
 "url": "https://github.com/matthias-k/pysaliency",
@@ -4382,7 +4532,7 @@
 "SoarGroup/Soar": {
 "status": "ok",
 "url": "https://github.com/SoarGroup/Soar",
-"stars": 457,
+"stars": 458,
 "lang": "C++",
 "pushed": "2026-12",
 "archived": false,
@@ -4412,7 +4562,7 @@
 "Farama-Foundation/PettingZoo": {
 "status": "ok",
 "url": "https://github.com/Farama-Foundation/PettingZoo",
-"stars": 3573,
+"stars": 3574,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -4422,7 +4572,7 @@
 "DeepLabCut/DeepLabCut": {
 "status": "ok",
 "url": "https://github.com/DeepLabCut/DeepLabCut",
-"stars": 5884,
+"stars": 5888,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -4522,7 +4672,7 @@
 "psychopy/psychopy": {
 "status": "ok",
 "url": "https://github.com/psychopy/psychopy",
-"stars": 2147,
+"stars": 2148,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -4619,6 +4769,16 @@
 "license": "BSD-2-Clause",
 "about": "Motion energy features from video"
 },
+"plenoptic-org/plenoptic": {
+"status": "ok",
+"url": "https://github.com/plenoptic-org/plenoptic",
+"stars": 96,
+"lang": "Python",
+"pushed": "2026-12",
+"archived": false,
+"license": "MIT",
+"about": "Visualize/test models for visual representation by synthesizing images."
+},
 "LabForComputationalVision/pyrtools": {
 "status": "ok",
 "url": "https://github.com/LabForComputationalVision/pyrtools",
@@ -4679,10 +4839,20 @@
 "license": "MIT",
 "about": "TouchSim is a simulation of the responses of every afferent innervating the glabrous skin of the hand."
 },
+"motornet-org/MotorNet": {
+"status": "ok",
+"url": "https://github.com/motornet-org/MotorNet",
+"stars": 83,
+"lang": "Python",
+"pushed": "2026-09",
+"archived": false,
+"license": "GPL-3.0",
+"about": "A package to train neural networks to perform various motor tasks"
+},
 "opensim-org/opensim-core": {
 "status": "ok",
 "url": "https://github.com/opensim-org/opensim-core",
-"stars": 1187,
+"stars": 1188,
 "lang": "C++",
 "pushed": "2026-12",
 "archived": false,
@@ -4692,7 +4862,7 @@
 "MyoHub/myosuite": {
 "status": "ok",
 "url": "https://github.com/MyoHub/myosuite",
-"stars": 1338,
+"stars": 1340,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -4702,7 +4872,7 @@
 "google-deepmind/mujoco": {
 "status": "ok",
 "url": "https://github.com/google-deepmind/mujoco",
-"stars": 19233,
+"stars": 19285,
 "lang": "C++",
 "pushed": "2026-12",
 "archived": false,
@@ -4732,9 +4902,9 @@
 "NeLy-EPFL/flygym": {
 "status": "ok",
 "url": "https://github.com/NeLy-EPFL/flygym",
-"stars": 432,
+"stars": 433,
 "lang": "Python",
-"pushed": "2026-11",
+"pushed": "2026-12",
 "archived": false,
 "license": "Apache-2.0",
 "about": "Simulating embodied sensorimotor control with NeuroMechFly v2"
@@ -4742,7 +4912,7 @@
 "google-deepmind/dm_control": {
 "status": "ok",
 "url": "https://github.com/google-deepmind/dm_control",
-"stars": 4767,
+"stars": 4768,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -4752,7 +4922,7 @@
 "timsainb/avgn_paper": {
 "status": "ok",
 "url": "https://github.com/timsainb/avgn_paper",
-"stars": 56,
+"stars": 57,
 "lang": "Jupyter Notebook",
 "pushed": "2021-09",
 "archived": false,
@@ -4842,7 +5012,7 @@
 "nrv-framework/NRV": {
 "status": "ok",
 "url": "https://github.com/nrv-framework/NRV",
-"stars": 12,
+"stars": 13,
 "lang": "Python",
 "pushed": "2026-11",
 "archived": false,
@@ -4902,7 +5072,7 @@
 "ucl-pond/pySuStaIn": {
 "status": "ok",
 "url": "https://github.com/ucl-pond/pySuStaIn",
-"stars": 228,
+"stars": 227,
 "lang": "Jupyter Notebook",
 "pushed": "2026-03",
 "archived": false,
@@ -4922,7 +5092,7 @@
 "NeuroTechX/moabb": {
 "status": "ok",
 "url": "https://github.com/NeuroTechX/moabb",
-"stars": 1104,
+"stars": 1105,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -4932,7 +5102,7 @@
 "braindecode/braindecode": {
 "status": "ok",
 "url": "https://github.com/braindecode/braindecode",
-"stars": 1362,
+"stars": 1365,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -4948,6 +5118,16 @@
 "archived": false,
 "license": "NOASSERTION",
 "about": "This is the Army Research Laboratory (ARL) EEGModels Project: A Collection of Convolutional Neural Network (CNN) models for EEG signal class"
+},
+"sccn/BCILAB": {
+"status": "ok",
+"url": "https://github.com/sccn/BCILAB",
+"stars": 242,
+"lang": "HTML",
+"pushed": "2021-10",
+"archived": false,
+"license": "NOASSERTION",
+"about": "MATLAB Toolbox for Brain-Computer Interface Research"
 },
 "fwillett/speechBCI": {
 "status": "ok",
@@ -5002,7 +5182,7 @@
 "brainflow-dev/brainflow": {
 "status": "ok",
 "url": "https://github.com/brainflow-dev/brainflow",
-"stars": 1820,
+"stars": 1823,
 "lang": "C++",
 "pushed": "2026-12",
 "archived": false,
@@ -5032,7 +5212,7 @@
 "pymc-devs/pymc": {
 "status": "ok",
 "url": "https://github.com/pymc-devs/pymc",
-"stars": 9895,
+"stars": 9897,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -5052,7 +5232,7 @@
 "TuringLang/Turing.jl": {
 "status": "ok",
 "url": "https://github.com/TuringLang/Turing.jl",
-"stars": 2266,
+"stars": 2267,
 "lang": "Julia",
 "pushed": "2026-12",
 "archived": false,
@@ -5112,7 +5292,7 @@
 "meta-pytorch/botorch": {
 "status": "ok",
 "url": "https://github.com/meta-pytorch/botorch",
-"stars": 3682,
+"stars": 3684,
 "lang": "Jupyter Notebook",
 "pushed": "2026-12",
 "archived": false,
@@ -5122,7 +5302,7 @@
 "optuna/optuna": {
 "status": "ok",
 "url": "https://github.com/optuna/optuna",
-"stars": 15275,
+"stars": 15292,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -5162,7 +5342,7 @@
 "catalystneuro/neuroconv": {
 "status": "ok",
 "url": "https://github.com/catalystneuro/neuroconv",
-"stars": 82,
+"stars": 83,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -5182,7 +5362,7 @@
 "OpenNeuroOrg/openneuro": {
 "status": "ok",
 "url": "https://github.com/OpenNeuroOrg/openneuro",
-"stars": 165,
+"stars": 166,
 "lang": "TypeScript",
 "pushed": "2026-12",
 "archived": false,
@@ -5212,7 +5392,7 @@
 "nipy/nipype": {
 "status": "ok",
 "url": "https://github.com/nipy/nipype",
-"stars": 837,
+"stars": 836,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -5232,7 +5412,7 @@
 "snakemake/snakemake": {
 "status": "ok",
 "url": "https://github.com/snakemake/snakemake",
-"stars": 2922,
+"stars": 2923,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -5269,228 +5449,10 @@
 "license": "NOASSERTION",
 "about": "FURY - Free Unified Rendering in pYthon."
 },
-"https://github.com/NeuralEnsemble/PyNN": {
-"status": "ok",
-"url": "https://github.com/NeuralEnsemble/PyNN"
-},
-"https://sites.pitt.edu/~phase/bard/bardware/xpp/xpp.html {C}": {
-"status": "ok",
-"url": "https://sites.pitt.edu/~phase/bard/bardware/xpp/xpp.html"
-},
-"https://sourceforge.net/projects/matcont/ {MATLAB}": {
-"status": "ok",
-"url": "https://sourceforge.net/projects/matcont/"
-},
-"https://sourceforge.net/projects/ddebiftool/ {MATLAB}": {
-"status": "ok",
-"url": "https://sourceforge.net/projects/ddebiftool/"
-},
-"https://sites.google.com/site/bctnet/ {MATLAB}": {
-"status": "ok",
-"url": "https://sites.google.com/site/bctnet/"
-},
-"https://chronux.org {MATLAB}": {
-"status": "ok",
-"url": "https://chronux.org"
-},
-"https://fsl.fmrib.ox.ac.uk/fsl/docs/ {C++}": {
-"status": "ok",
-"url": "https://fsl.fmrib.ox.ac.uk/fsl/docs/"
-},
-"https://amtoolbox.org {MATLAB}": {
-"status": "ok",
-"url": "https://amtoolbox.org"
-},
-"https://modeldb.science {Mixed}": {
-"status": "ok",
-"url": "https://modeldb.science"
-},
-"https://www.opensourcebrain.org {Mixed}": {
-"status": "ok",
-"url": "https://www.opensourcebrain.org"
-},
-"https://neuromorpho.org {Mixed}": {
-"status": "ok",
-"url": "https://neuromorpho.org"
-},
-"https://channelpedia.epfl.ch {Mixed}": {
-"status": "ok",
-"url": "https://channelpedia.epfl.ch"
-},
-"pwollstadt/IDTxl": {
-"status": "ok",
-"url": "https://github.com/pwollstadt/IDTxl",
-"stars": 302,
-"lang": "Python",
-"pushed": "2026-05",
-"archived": false,
-"license": "GPL-3.0",
-"about": "The Information Dynamics Toolkit xl (IDTxl) is a comprehensive software package for efficient inference of networks and their node dynamics "
-},
-"amnsbr/cubnm": {
-"status": "ok",
-"url": "https://github.com/amnsbr/cubnm",
-"stars": 23,
-"lang": "C",
-"pushed": "2026-12",
-"archived": false,
-"license": "BSD-3-Clause",
-"about": "A toolbox for brain network modeling on GPUs"
-},
-"BrainDynamicsUSYD/nftsim": {
-"status": "ok",
-"url": "https://github.com/BrainDynamicsUSYD/nftsim",
-"stars": 38,
-"lang": "C++",
-"pushed": "2026-11",
-"archived": false,
-"license": "Apache-2.0",
-"about": "C++ library for simulation of multiscale neural field dynamics"
-},
-"powerlaw-devs/powerlaw": {
-"status": "ok",
-"url": "https://github.com/powerlaw-devs/powerlaw",
-"stars": 642,
-"lang": "Python",
-"pushed": "2026-11",
-"archived": false,
-"license": "MIT",
-"about": ""
-},
-"julestalloen/pytorch-hebbian": {
-"status": "ok",
-"url": "https://github.com/julestalloen/pytorch-hebbian",
-"stars": 100,
-"lang": "Python",
-"pushed": "2024-02",
-"archived": false,
-"license": "MIT",
-"about": "A lightweight and flexible framework for Hebbian learning in PyTorch."
-},
-"mind-inria/picard": {
-"status": "ok",
-"url": "https://github.com/mind-inria/picard",
-"stars": 128,
-"lang": "Python",
-"pushed": "2026-12",
-"archived": false,
-"license": "BSD-3-Clause",
-"about": "Preconditioned ICA for Real Data"
-},
-"brain-score/vision": {
-"status": "ok",
-"url": "https://github.com/brain-score/vision",
-"stars": 201,
-"lang": "Python",
-"pushed": "2026-12",
-"archived": false,
-"license": "MIT",
-"about": "A framework for evaluating models on their alignment to brain and behavioral measurements (100+ benchmarks)"
-},
-"decoderesearch/SAELens": {
-"status": "ok",
-"url": "https://github.com/decoderesearch/SAELens",
-"stars": 1614,
-"lang": "Python",
-"pushed": "2026-12",
-"archived": false,
-"license": "MIT",
-"about": "Training Sparse Autoencoders on Language Models"
-},
-"sbi-dev/sbi": {
-"status": "ok",
-"url": "https://github.com/sbi-dev/sbi",
-"stars": 905,
-"lang": "Python",
-"pushed": "2026-12",
-"archived": false,
-"license": "Apache-2.0",
-"about": "sbi is a Python package for simulation-based inference, designed to meet the needs of both researchers and practitioners. Whether you need f"
-},
-"miniscope/minian": {
-"status": "ok",
-"url": "https://github.com/miniscope/minian",
-"stars": 102,
-"lang": "Python",
-"pushed": "2026-08",
-"archived": false,
-"license": "GPL-3.0",
-"about": "miniscope analysis pipeline with interactive visualizations"
-},
-"alejoe91/MEAutility": {
-"status": "ok",
-"url": "https://github.com/alejoe91/MEAutility",
-"stars": 13,
-"lang": "Jupyter Notebook",
-"pushed": "2025-06",
-"archived": false,
-"license": "MIT",
-"about": "Python package for multi-electrode array handling and stimulation"
-},
-"cvnlab/analyzePRF": {
-"status": "ok",
-"url": "https://github.com/cvnlab/analyzePRF",
-"stars": 23,
-"lang": "MATLAB",
-"pushed": "2025-05",
-"archived": false,
-"license": null,
-"about": ""
-},
-"evans1112/bcitoolbox": {
-"status": "ok",
-"url": "https://github.com/evans1112/bcitoolbox",
-"stars": 16,
-"lang": "Python",
-"pushed": "2024-01",
-"archived": false,
-"license": null,
-"about": "A package for Bayesian causal infe"
-},
-"akisatok/pySaliencyMap": {
-"status": "ok",
-"url": "https://github.com/akisatok/pySaliencyMap",
-"stars": 150,
-"lang": "Python",
-"pushed": "2023-07",
-"archived": false,
-"license": "MIT",
-"about": "Python implementation of Itti's saliency map"
-},
-"plenoptic-org/plenoptic": {
-"status": "ok",
-"url": "https://github.com/plenoptic-org/plenoptic",
-"stars": 96,
-"lang": "Python",
-"pushed": "2026-12",
-"archived": false,
-"license": "MIT",
-"about": "Visualize/test models for visual representation by synthesizing images."
-},
-"motornet-org/MotorNet": {
-"status": "ok",
-"url": "https://github.com/motornet-org/MotorNet",
-"stars": 83,
-"lang": "Python",
-"pushed": "2026-09",
-"archived": false,
-"license": "GPL-3.0",
-"about": "A package to train neural networks to perform various motor tasks"
-},
-"sccn/BCILAB": {
-"status": "ok",
-"url": "https://github.com/sccn/BCILAB",
-"stars": 242,
-"lang": "HTML",
-"pushed": "2021-10",
-"archived": false,
-"license": "NOASSERTION",
-"about": "MATLAB Toolbox for Brain-Computer Interface Research"
-},
 "google/neuroglancer": {
 "status": "ok",
 "url": "https://github.com/google/neuroglancer",
-"stars": 1603,
+"stars": 1604,
 "lang": "TypeScript",
 "pushed": "2026-12",
 "archived": false,
@@ -5660,7 +5622,7 @@
 "google-research/connectomics": {
 "status": "ok",
 "url": "https://github.com/google-research/connectomics",
-"stars": 68,
+"stars": 67,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -5710,7 +5672,7 @@
 "aplbrain/grandiso-networkx": {
 "status": "ok",
 "url": "https://github.com/aplbrain/grandiso-networkx",
-"stars": 66,
+"stars": 67,
 "lang": "Python",
 "pushed": "2024-08",
 "archived": false,
@@ -5732,7 +5694,7 @@
 "url": "https://github.com/natverse/coconatfly",
 "stars": 11,
 "lang": "R",
-"pushed": "2026-08",
+"pushed": "2026-12",
 "archived": false,
 "license": null,
 "about": "Comparative Connectomics of Public and In Progress Drosophila Datasets"
@@ -5742,7 +5704,7 @@
 "url": "https://github.com/natverse/neuprintr",
 "stars": 17,
 "lang": "R",
-"pushed": "2026-06",
+"pushed": "2026-12",
 "archived": false,
 "license": null,
 "about": "R client utilities for interacting with the neuPrint connectome analysis service"
@@ -5810,7 +5772,7 @@
 "eonsystemspbc/fly-brain": {
 "status": "ok",
 "url": "https://github.com/eonsystemspbc/fly-brain",
-"stars": 1067,
+"stars": 1070,
 "lang": "Python",
 "pushed": "2026-11",
 "archived": false,
@@ -6017,16 +5979,6 @@
 "license": "MIT",
 "about": "A cross platform application for the OpenBCI Cyton and Ganglion. Tested on Mac, Windows and Ubuntu/Mint Linux."
 },
-"pieeg-club/EEGwithRaspberryPI": {
-"status": "ok",
-"url": "https://github.com/pieeg-club/EEGwithRaspberryPI",
-"stars": 957,
-"lang": "Python",
-"pushed": "2026-11",
-"archived": false,
-"license": null,
-"about": "Measure 8 EEG channels with Shield PiEEG-8 and RaspberryPi"
-},
 "pieeg-club/ironbci": {
 "status": "ok",
 "url": "https://github.com/pieeg-club/ironbci",
@@ -6117,6 +6069,16 @@
 "license": "GPL-3.0",
 "about": "Software for streaming and controlling neural and behavioral data from freely behaving animals"
 },
+"kavli-ntnu/MINI2P_toolbox": {
+"status": "ok",
+"url": "https://github.com/kavli-ntnu/MINI2P_toolbox",
+"stars": 114,
+"lang": "MATLAB",
+"pushed": "2023-10",
+"archived": false,
+"license": "MIT",
+"about": "The codes, software, models, protocols, and etc. for building and using MINI2P to do the freely-moving recording and analysis. More details "
+},
 "inscopix/pyisx": {
 "status": "ok",
 "url": "https://github.com/inscopix/pyisx",
@@ -6180,7 +6142,7 @@
 "TadPath/PUMA": {
 "status": "ok",
 "url": "https://github.com/TadPath/PUMA",
-"stars": 805,
+"stars": 806,
 "lang": "C",
 "pushed": "2026-12",
 "archived": false,
@@ -6190,7 +6152,7 @@
 "openUC2/UC2-GIT": {
 "status": "ok",
 "url": "https://github.com/openUC2/UC2-GIT",
-"stars": 546,
+"stars": 547,
 "lang": "Jupyter Notebook",
 "pushed": "2026-08",
 "archived": false,
@@ -6210,7 +6172,7 @@
 "napari/napari": {
 "status": "ok",
 "url": "https://github.com/napari/napari",
-"stars": 2838,
+"stars": 2839,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -6240,7 +6202,7 @@
 "qupath/qupath": {
 "status": "ok",
 "url": "https://github.com/qupath/qupath",
-"stars": 1492,
+"stars": 1493,
 "lang": "Java",
 "pushed": "2026-12",
 "archived": false,
@@ -6250,7 +6212,7 @@
 "scikit-image/scikit-image": {
 "status": "ok",
 "url": "https://github.com/scikit-image/scikit-image",
-"stars": 6666,
+"stars": 6668,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -6370,7 +6332,7 @@
 "stardist/stardist": {
 "status": "ok",
 "url": "https://github.com/stardist/stardist",
-"stars": 1302,
+"stars": 1304,
 "lang": "Python",
 "pushed": "2026-02",
 "archived": false,
@@ -6380,7 +6342,7 @@
 "facebookresearch/segment-anything": {
 "status": "ok",
 "url": "https://github.com/facebookresearch/segment-anything",
-"stars": 55319,
+"stars": 55324,
 "lang": "Jupyter Notebook",
 "pushed": "2024-09",
 "archived": false,
@@ -6520,7 +6482,7 @@
 "open-mmlab/mmpose": {
 "status": "ok",
 "url": "https://github.com/open-mmlab/mmpose",
-"stars": 8139,
+"stars": 8143,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -6540,7 +6502,7 @@
 "olivierfriard/BORIS": {
 "status": "ok",
 "url": "https://github.com/olivierfriard/BORIS",
-"stars": 266,
+"stars": 267,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -6637,6 +6599,16 @@
 "license": "GPL-3.0",
 "about": "Feeding Experimentation Device version 3"
 },
+"bonvision/BonVision": {
+"status": "ok",
+"url": "https://github.com/bonvision/BonVision",
+"stars": 15,
+"lang": "C#",
+"pushed": "2025-06",
+"archived": false,
+"license": "MIT",
+"about": "BonVision is an open-source closed-loop visual environment generator developed by the Saleem Lab and Solomon Lab at the UCL Institute of Beh"
+},
 "ratcave/ratcave": {
 "status": "ok",
 "url": "https://github.com/ratcave/ratcave",
@@ -6670,7 +6642,7 @@
 "pupil-labs/pupil": {
 "status": "ok",
 "url": "https://github.com/pupil-labs/pupil",
-"stars": 1761,
+"stars": 1762,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -6680,7 +6652,7 @@
 "esdalmaijer/PyGaze": {
 "status": "ok",
 "url": "https://github.com/esdalmaijer/PyGaze",
-"stars": 769,
+"stars": 770,
 "lang": "Python",
 "pushed": "2025-02",
 "archived": false,
@@ -6770,7 +6742,7 @@
 "perfanalytics/pose2sim": {
 "status": "ok",
 "url": "https://github.com/perfanalytics/pose2sim",
-"stars": 1046,
+"stars": 1047,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -6910,7 +6882,7 @@
 "Whitlock-Group/HERBS": {
 "status": "ok",
 "url": "https://github.com/Whitlock-Group/HERBS",
-"stars": 59,
+"stars": 60,
 "lang": "Python",
 "pushed": "2024-08",
 "archived": false,
@@ -6990,7 +6962,7 @@
 "marcomusy/vedo": {
 "status": "ok",
 "url": "https://github.com/marcomusy/vedo",
-"stars": 2285,
+"stars": 2286,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -7010,7 +6982,7 @@
 "scverse/scvi-tools": {
 "status": "ok",
 "url": "https://github.com/scverse/scvi-tools",
-"stars": 1743,
+"stars": 1744,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -7140,7 +7112,7 @@
 "alexdobin/STAR": {
 "status": "ok",
 "url": "https://github.com/alexdobin/STAR",
-"stars": 2312,
+"stars": 2314,
 "lang": "C",
 "pushed": "2026-12",
 "archived": false,
@@ -7210,7 +7182,7 @@
 "google-deepmind/alphafold3": {
 "status": "ok",
 "url": "https://github.com/google-deepmind/alphafold3",
-"stars": 8915,
+"stars": 8918,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -7230,7 +7202,7 @@
 "MDAnalysis/mdanalysis": {
 "status": "ok",
 "url": "https://github.com/MDAnalysis/mdanalysis",
-"stars": 1699,
+"stars": 1701,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -7430,7 +7402,7 @@
 "torcheeg/torcheeg": {
 "status": "ok",
 "url": "https://github.com/torcheeg/torcheeg",
-"stars": 591,
+"stars": 592,
 "lang": "Python",
 "pushed": "2026-11",
 "archived": false,
@@ -7710,7 +7682,7 @@
 "rordenlab/dcm2niix": {
 "status": "ok",
 "url": "https://github.com/rordenlab/dcm2niix",
-"stars": 1219,
+"stars": 1218,
 "lang": "C++",
 "pushed": "2026-12",
 "archived": false,
@@ -7760,7 +7732,7 @@
 "ANTsX/ANTsPy": {
 "status": "ok",
 "url": "https://github.com/ANTsX/ANTsPy",
-"stars": 896,
+"stars": 897,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -7800,7 +7772,7 @@
 "MIC-DKFZ/nnUNet": {
 "status": "ok",
 "url": "https://github.com/MIC-DKFZ/nnUNet",
-"stars": 9192,
+"stars": 9199,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -7830,7 +7802,7 @@
 "Project-MONAI/MONAI": {
 "status": "ok",
 "url": "https://github.com/Project-MONAI/MONAI",
-"stars": 8933,
+"stars": 8935,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -8006,6 +7978,16 @@
 "archived": false,
 "license": "Apache-2.0",
 "about": "Python based ASL pipeline based on oxford_asl"
+},
+"brainiak/brainiak-cloud": {
+"status": "ok",
+"url": "https://github.com/brainiak/brainiak-cloud",
+"stars": 0,
+"lang": "Python",
+"pushed": "2023-07",
+"archived": false,
+"license": "Apache-2.0",
+"about": "Real-time fMRI experiments backed by cloud computing"
 },
 "OpenNFT/OpenNFT": {
 "status": "ok",
@@ -8200,7 +8182,7 @@
 "rordenlab/MRIcroGL": {
 "status": "ok",
 "url": "https://github.com/rordenlab/MRIcroGL",
-"stars": 299,
+"stars": 298,
 "lang": "Python",
 "pushed": "2025-11",
 "archived": false,
@@ -8230,7 +8212,7 @@
 "pyushkevich/itksnap": {
 "status": "ok",
 "url": "https://github.com/pyushkevich/itksnap",
-"stars": 474,
+"stars": 473,
 "lang": "C++",
 "pushed": "2026-12",
 "archived": false,
@@ -8250,7 +8232,7 @@
 "aces/brainbrowser": {
 "status": "ok",
 "url": "https://github.com/aces/brainbrowser",
-"stars": 405,
+"stars": 404,
 "lang": "JavaScript",
 "pushed": "2026-11",
 "archived": false,
@@ -8347,6 +8329,16 @@
 "license": "Apache-2.0",
 "about": "Shareable, interactive scientific figures in the cloud"
 },
+"flatironinstitute/neurosift": {
+"status": "ok",
+"url": "https://github.com/flatironinstitute/neurosift",
+"stars": 66,
+"lang": "TypeScript",
+"pushed": "2026-12",
+"archived": false,
+"license": "Apache-2.0",
+"about": "Browser-based NWB visualization and DANDI exploration"
+},
 "paulcbogdan/NiChord": {
 "status": "ok",
 "url": "https://github.com/paulcbogdan/NiChord",
@@ -8440,7 +8432,7 @@
 "teanijarv/yabplot": {
 "status": "ok",
 "url": "https://github.com/teanijarv/yabplot",
-"stars": 206,
+"stars": 205,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -8490,7 +8482,7 @@
 "meagmohit/EEG-Datasets": {
 "status": "ok",
 "url": "https://github.com/meagmohit/EEG-Datasets",
-"stars": 3165,
+"stars": 3166,
 "lang": null,
 "pushed": "2025-10",
 "archived": false,
@@ -8500,7 +8492,7 @@
 "analyticalmonk/awesome-neuroscience": {
 "status": "ok",
 "url": "https://github.com/analyticalmonk/awesome-neuroscience",
-"stars": 1764,
+"stars": 1763,
 "lang": null,
 "pushed": "2026-12",
 "archived": false,
@@ -8530,7 +8522,7 @@
 "cobanov/awesome-fly": {
 "status": "ok",
 "url": "https://github.com/cobanov/awesome-fly",
-"stars": 768,
+"stars": 769,
 "lang": null,
 "pushed": "2026-12",
 "archived": false,
@@ -8540,7 +8532,7 @@
 "NPACore/awesome-neuroimaging": {
 "status": "ok",
 "url": "https://github.com/NPACore/awesome-neuroimaging",
-"stars": 54,
+"stars": 53,
 "lang": "Makefile",
 "pushed": "2026-12",
 "archived": false,
@@ -8550,7 +8542,7 @@
 "NeuroTechX/awesome-bci": {
 "status": "ok",
 "url": "https://github.com/NeuroTechX/awesome-bci",
-"stars": 1579,
+"stars": 1580,
 "lang": null,
 "pushed": "2026-12",
 "archived": false,
@@ -8590,7 +8582,7 @@
 "NeuromatchAcademy/course-content": {
 "status": "ok",
 "url": "https://github.com/NeuromatchAcademy/course-content",
-"stars": 3178,
+"stars": 3181,
 "lang": "Jupyter Notebook",
 "pushed": "2026-11",
 "archived": false,
@@ -8660,7 +8652,7 @@
 "elabftw/elabftw": {
 "status": "ok",
 "url": "https://github.com/elabftw/elabftw",
-"stars": 1522,
+"stars": 1523,
 "lang": "PHP",
 "pushed": "2026-12",
 "archived": false,
@@ -8706,160 +8698,6 @@
 "archived": false,
 "license": "BSD-3-Clause",
 "about": "Tools for distributed alignment of massive images"
-},
-"ome/ome-zarr-py": {
-"status": "ok",
-"url": "https://github.com/ome-zarr-py/ome-zarr-py",
-"stars": 264,
-"lang": "Python",
-"pushed": "2026-12",
-"archived": false,
-"license": "NOASSERTION",
-"about": "Implementation of next-generation file format (NGFF) specifications for storing bioimaging data in the cloud."
-},
-"pyControl/pyControl": {
-"status": "ok",
-"url": "https://github.com/pyControl/code",
-"stars": 30,
-"lang": "Python",
-"pushed": "2026-04",
-"archived": false,
-"license": "GPL-3.0",
-"about": "pyControl GUI and framework code"
-},
-"stanfordnmbl/opencap-core": {
-"status": "ok",
-"url": "https://github.com/opencap-org/opencap-core",
-"stars": 408,
-"lang": "Python",
-"pushed": "2026-12",
-"archived": false,
-"license": "Apache-2.0",
-"about": "Main OpenCap processing pipeline"
-},
-"slmsuite/slmsuite": {
-"status": "ok",
-"url": "https://github.com/holodyne/slmsuite",
-"stars": 207,
-"lang": "Python",
-"pushed": "2026-12",
-"archived": false,
-"license": "MIT",
-"about": "Python package for high-performance spatial light modulator (SLM) control and holography. Supports features from aberration-corrected 3D poi"
-},
-"ChristophKirst/ClearMap2": {
-"status": "ok",
-"url": "https://github.com/ClearAnatomics/ClearMap",
-"stars": 149,
-"lang": "Jupyter Notebook",
-"pushed": "2026-12",
-"archived": false,
-"license": "GPL-3.0",
-"about": "ClearMap 2 with WobblyStitcher, TubeMap and CellMap"
-},
-"drieslab/Giotto": {
-"status": "ok",
-"url": "https://github.com/giotto-suite/Giotto",
-"stars": 402,
-"lang": "R",
-"pushed": "2026-12",
-"archived": false,
-"license": "NOASSERTION",
-"about": "Spatial omics analysis toolbox"
-},
-"theislab/cellrank": {
-"status": "ok",
-"url": "https://github.com/scverse/cellrank",
-"stars": 461,
-"lang": "Python",
-"pushed": "2026-12",
-"archived": false,
-"license": "BSD-3-Clause",
-"about": "CellRank: dynamics from multi-view single-cell data"
-},
-"saezlab/liana-py": {
-"status": "ok",
-"url": "https://github.com/scverse/liana",
-"stars": 338,
-"lang": "Python",
-"pushed": "2026-12",
-"archived": false,
-"license": "BSD-3-Clause",
-"about": "LIANA+: an all-in-one framework for cell-cell communication"
-},
-"LIMO-EEG-Toolbox/limo_eeg": {
-"status": "ok",
-"url": "https://github.com/LIMO-EEG-Toolbox/limo_tools",
-"stars": 61,
-"lang": "MATLAB",
-"pushed": "2026-12",
-"archived": false,
-"license": "NOASSERTION",
-"about": "Hierarchical Linear Modelling for MEEG data"
-},
-"ggseg/ggseg": {
-"status": "ok",
-"url": "https://github.com/ggsegverse/ggseg",
-"stars": 281,
-"lang": "R",
-"pushed": "2026-12",
-"archived": false,
-"license": "NOASSERTION",
-"about": "Plotting tool for brain atlases, in ggplot"
-},
-"BlueBrain/nmodl": {
-"status": "ok",
-"url": "https://github.com/BlueBrain/nmodl",
-"stars": 60,
-"lang": "C++",
-"pushed": "2024-12",
-"archived": true,
-"license": "Apache-2.0",
-"about": "Code Generation Framework For NEURON MODeling Language "
-},
-"kavli-ntnu/MINI2P_toolbox": {
-"status": "ok",
-"url": "https://github.com/kavli-ntnu/MINI2P_toolbox",
-"stars": 114,
-"lang": "MATLAB",
-"pushed": "2023-10",
-"archived": false,
-"license": "MIT",
-"about": "The codes, software, models, protocols, and etc. for building and using MINI2P to do the freely-moving recording and analysis. More details "
-},
-"bonvision/BonVision": {
-"status": "ok",
-"url": "https://github.com/bonvision/BonVision",
-"stars": 15,
-"lang": "C#",
-"pushed": "2025-06",
-"archived": false,
-"license": "MIT",
-"about": "BonVision is an open-source closed-loop visual environment generator developed by the Saleem Lab and Solomon Lab at the UCL Institute of Beh"
-},
-"brainiak/brainiak-cloud": {
-"status": "ok",
-"url": "https://github.com/brainiak/brainiak-cloud",
-"stars": 0,
-"lang": "Python",
-"pushed": "2023-07",
-"archived": false,
-"license": "Apache-2.0",
-"about": "Real-time fMRI experiments backed by cloud computing"
-},
-"flatironinstitute/neurosift": {
-"status": "ok",
-"url": "https://github.com/flatironinstitute/neurosift",
-"stars": 66,
-"lang": "TypeScript",
-"pushed": "2026-12",
-"archived": false,
-"license": "Apache-2.0",
-"about": "Browser-based NWB visualization and DANDI exploration"
-},
-"https://lab.js.org {JavaScript}": {
-"status": "ok",
-"url": "https://lab.js.org"
 },
 "m-beau/NeuroPyxels": {
 "status": "ok",
@@ -9384,7 +9222,7 @@
 "jcreinhold/intensity-normalization": {
 "status": "ok",
 "url": "https://github.com/jcreinhold/intensity-normalization",
-"stars": 341,
+"stars": 342,
 "lang": "Python",
 "pushed": "2026-11",
 "archived": false,
@@ -9414,7 +9252,7 @@
 "volBrain-net/AssemblyNet": {
 "status": "ok",
 "url": "https://github.com/volBrain-net/AssemblyNet",
-"stars": 81,
+"stars": 82,
 "lang": null,
 "pushed": "2023-06",
 "archived": false,
@@ -9591,8 +9429,171 @@
 "license": "MIT",
 "about": "Brain decoding/encoding with neural network language models"
 },
+"https://github.com/NeuralEnsemble/PyNN": {
+"status": "ok",
+"url": "https://github.com/NeuralEnsemble/PyNN"
+},
+"https://sites.pitt.edu/~phase/bard/bardware/xpp/xpp.html {C}": {
+"status": "ok",
+"url": "https://sites.pitt.edu/~phase/bard/bardware/xpp/xpp.html"
+},
+"https://sourceforge.net/projects/matcont/ {MATLAB}": {
+"status": "ok",
+"url": "https://sourceforge.net/projects/matcont/"
+},
+"https://sourceforge.net/projects/ddebiftool/ {MATLAB}": {
+"status": "ok",
+"url": "https://sourceforge.net/projects/ddebiftool/"
+},
+"https://sites.google.com/site/bctnet/ {MATLAB}": {
+"status": "ok",
+"url": "https://sites.google.com/site/bctnet/"
+},
+"https://chronux.org {MATLAB}": {
+"status": "ok",
+"url": "https://chronux.org"
+},
+"https://fsl.fmrib.ox.ac.uk/fsl/docs/ {C++}": {
+"status": "ok",
+"url": "https://fsl.fmrib.ox.ac.uk/fsl/docs/",
+"gone": 0
+},
 "http://act-r.psy.cmu.edu/software/ {Common Lisp}": {
 "status": "URLError",
 "url": "http://act-r.psy.cmu.edu/software/"
+},
+"https://amtoolbox.org {MATLAB}": {
+"status": "ok",
+"url": "https://amtoolbox.org"
+},
+"https://modeldb.science {Mixed}": {
+"status": "ok",
+"url": "https://modeldb.science"
+},
+"https://www.opensourcebrain.org {Mixed}": {
+"status": "ok",
+"url": "https://www.opensourcebrain.org"
+},
+"https://neuromorpho.org {Mixed}": {
+"status": "ok",
+"url": "https://neuromorpho.org"
+},
+"https://channelpedia.epfl.ch {Mixed}": {
+"status": "ok",
+"url": "https://channelpedia.epfl.ch"
+},
+"https://lab.js.org {JavaScript}": {
+"status": "ok",
+"url": "https://lab.js.org"
+},
+"pieeg-club/EEGwithRaspberryPI": {
+"status": "ok",
+"url": "https://github.com/pieeg-club/PiEEG_8",
+"stars": 958,
+"lang": "Python",
+"pushed": "2026-12",
+"archived": false,
+"license": null,
+"about": "Measure 8 EEG channels with Shield PiEEG-8 and RaspberryPi"
+},
+"ome/ome-zarr-py": {
+"status": "ok",
+"url": "https://github.com/ome-zarr-py/ome-zarr-py",
+"stars": 264,
+"lang": "Python",
+"pushed": "2026-12",
+"archived": false,
+"license": "NOASSERTION",
+"about": "Implementation of next-generation file format (NGFF) specifications for storing bioimaging data in the cloud."
+},
+"pyControl/pyControl": {
+"status": "ok",
+"url": "https://github.com/pyControl/code",
+"stars": 30,
+"lang": "Python",
+"pushed": "2026-04",
+"archived": false,
+"license": "GPL-3.0",
+"about": "pyControl GUI and framework code"
+},
+"stanfordnmbl/opencap-core": {
+"status": "ok",
+"url": "https://github.com/opencap-org/opencap-core",
+"stars": 409,
+"lang": "Python",
+"pushed": "2026-12",
+"archived": false,
+"license": "Apache-2.0",
+"about": "Main OpenCap processing pipeline"
+},
+"slmsuite/slmsuite": {
+"status": "ok",
+"url": "https://github.com/holodyne/slmsuite",
+"stars": 208,
+"lang": "Python",
+"pushed": "2026-12",
+"archived": false,
+"license": "MIT",
+"about": "Python package for high-performance spatial light modulator (SLM) control and holography. Supports features from aberration-corrected 3D poi"
+},
+"ChristophKirst/ClearMap2": {
+"status": "ok",
+"url": "https://github.com/ClearAnatomics/ClearMap",
+"stars": 149,
+"lang": "Jupyter Notebook",
+"pushed": "2026-12",
+"archived": false,
+"license": "GPL-3.0",
+"about": "ClearMap 2 with WobblyStitcher, TubeMap and CellMap"
+},
+"drieslab/Giotto": {
+"status": "ok",
+"url": "https://github.com/giotto-suite/Giotto",
+"stars": 402,
+"lang": "R",
+"pushed": "2026-12",
+"archived": false,
+"license": "NOASSERTION",
+"about": "Spatial omics analysis toolbox"
+},
+"theislab/cellrank": {
+"status": "ok",
+"url": "https://github.com/scverse/cellrank",
+"stars": 461,
+"lang": "Python",
+"pushed": "2026-12",
+"archived": false,
+"license": "BSD-3-Clause",
+"about": "CellRank: dynamics from multi-view single-cell data"
+},
+"saezlab/liana-py": {
+"status": "ok",
+"url": "https://github.com/scverse/liana",
+"stars": 338,
+"lang": "Python",
+"pushed": "2026-12",
+"archived": false,
+"license": "BSD-3-Clause",
+"about": "LIANA+: an all-in-one framework for cell-cell communication"
+},
+"LIMO-EEG-Toolbox/limo_eeg": {
+"status": "ok",
+"url": "https://github.com/LIMO-EEG-Toolbox/limo_tools",
+"stars": 61,
+"lang": "MATLAB",
+"pushed": "2026-12",
+"archived": false,
+"license": "NOASSERTION",
+"about": "Hierarchical Linear Modelling for MEEG data"
+},
+"ggseg/ggseg": {
+"status": "ok",
+"url": "https://github.com/ggsegverse/ggseg",
+"stars": 282,
+"lang": "R",
+"pushed": "2026-12",
+"archived": false,
+"license": "NOASSERTION",
+"about": "Plotting tool for brain atlases, in ggplot"
 }
 }

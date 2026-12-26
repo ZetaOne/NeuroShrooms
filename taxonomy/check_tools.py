@@ -1,12 +1,17 @@
 """Check every tool in tools.txt and save live GitHub details to tools_meta.json.
-Usage: python3 taxonomy/check_tools.py [--refresh]     (no login needed; about a minute)"""
-import json, re, sys, time, urllib.request, urllib.parse, urllib.error, concurrent.futures as cf
+Usage: python3 taxonomy/check_tools.py [--refresh]     (no login needed; about a minute)
+--refresh keeps a tool's last good details when a check fails, and drops it only after 4 refreshes in a row find the page gone."""
+import json, os, re, sys, time, urllib.request, urllib.parse, urllib.error, concurrent.futures as cf
 from pathlib import Path
 here = Path(__file__).parent; out = here / 'tools_meta.json'
-meta = json.loads(out.read_text()) if out.exists() and '--refresh' not in sys.argv else {}
+old = json.loads(out.read_text()) if out.exists() else {}
+meta = {} if '--refresh' in sys.argv else old
 refs = list(dict.fromkeys(l.split(' | ')[0].strip() for l in (here / 'tools.txt').read_text().splitlines() if l.strip() and l[0] != '#'))
 meta = {r: m for r, m in meta.items() if r in refs and m.get('status') == 'ok'}
-def get(url, t=15): return urllib.request.urlopen(urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0 (link checker)'}), timeout=t)
+def get(url, t=15):
+    h = {'User-Agent': 'Mozilla/5.0 (link checker)'}; key = os.environ.get('GITHUB_TOKEN')
+    if key and url.startswith('https://api.github.com/'): h['Authorization'] = 'Bearer ' + key
+    return urllib.request.urlopen(urllib.request.Request(url, headers=h), timeout=t)
 def details(names):
     """names -> {lowercase full name: details}; the search API takes many repo: filters per call"""
     got = {}
@@ -39,5 +44,14 @@ if moved:
     d = details(list(moved.values()))
     for r, n in moved.items():
         print('MOVED', r, '->', n); meta[r] = d.get(n.lower(), {'status': 'ok', 'url': 'https://github.com/' + n})
+for r in refs:
+    o, m = old.get(r, {}), meta.get(r, {})
+    if o.get('status') != 'ok' or o is m: continue
+    if m.get('status') == 'ok':
+        if 'stars' in o and 'stars' not in m: meta[r] = {**o, 'url': m['url']}
+        continue
+    gone = o.get('gone', 0) + (m.get('status') in ('404', '410'))
+    if gone < 4: meta[r] = {**o, 'gone': gone}; print('KEPT', r, 'gone count', gone)
+    else: print('DROPPED', r)
 out.write_text(json.dumps(meta, indent=0, ensure_ascii=False))
 print(sum(m['status'] == 'ok' for m in meta.values()), 'of', len(refs), 'tools verified')

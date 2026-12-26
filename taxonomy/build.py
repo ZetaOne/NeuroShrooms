@@ -27,13 +27,13 @@ for ln, raw in enumerate((here / 'links.txt').read_text().splitlines(), 1):
     for x in (a, b):
         if x.lower() not in ids: errs.append(f'links {ln}: unknown "{x}"')
     if a.lower() in ids and b.lower() in ids: links.append([ids[a.lower()], ids[b.lower()], why])
-meta = json.loads((here / 'tools_meta.json').read_text()); tools, skipped = [], []
+meta = json.loads((here / 'tools_meta.json').read_text()); tools, skipped, names = [], [], set()
 for ln, raw in enumerate((here / 'tools.txt').read_text().splitlines(), 1):
     if not raw.strip() or raw[0] == '#': continue
     f = [x.strip() for x in raw.split(' | ')]
     if len(f) != 4: errs.append(f'tools {ln}: needs 4 fields'); continue
     ref, name, tops, note = f; m = meta.get(ref, {})
-    tops = tops.split('; ')
+    tops = tops.split('; '); names.add(name)
     for t in tops:
         if t.lower() not in ids: errs.append(f'tools {ln}: unknown topic "{t}"')
     if m.get('status') != 'ok': skipped.append(ref); continue   # only verified links reach the site
@@ -50,7 +50,6 @@ for ln, raw in enumerate((here / 'models.txt').read_text().splitlines(), 1):
     t, i, title = [x.strip() for x in raw.split(' | ', 2)]
     if t.lower() not in ids: errs.append(f'models {ln}: unknown topic "{t}"')
     else: nodes[ids[t.lower()]].setdefault('m', []).append([int(i), title])
-names = {t[0] for t in tools}
 errs += [f'LANG: no tool named {n}' for n in LANG if n not in names]
 if errs: sys.exit('\n'.join(errs))
 data = json.dumps({'nodes': nodes, 'links': links, 'tools': tools}, ensure_ascii=False, separators=(',', ':'))

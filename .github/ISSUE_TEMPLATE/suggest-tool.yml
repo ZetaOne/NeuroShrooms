@@ -1,0 +1,29 @@
+name: Suggest a tool
+description: Add a neuroscience tool, package, repo or dataset to the map
+title: "Tool: "
+body:
+  - type: input
+    id: link
+    attributes:
+      label: Link
+      description: GitHub repo or website
+      placeholder: https://github.com/owner/repo
+    validations:
+      required: true
+  - type: input
+    id: topic
+    attributes:
+      label: Topic
+      description: Where it belongs on the map. Separate several topics with semicolons.
+    validations:
+      required: true
+  - type: input
+    id: about
+    attributes:
+      label: What it does
+      description: A few words
+  - type: textarea
+    id: notes
+    attributes:
+      label: Anything else
+      description: For example a wrong link, a wrong topic, or a topic that is missing

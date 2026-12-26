@@ -11,6 +11,10 @@ A rotatable map of neuroscience methods and the open tools that implement them: 
 - Search covers topics, their other names, and tools. The language menu filters everything.
 - Every topic has its own link, for example [#t-spike-sorting](https://zetaone.github.io/NeuroShrooms/#t-spike-sorting).
 
+## Suggest a tool
+
+Use **Suggest a tool** on the map, or [open the form](https://github.com/ZetaOne/NeuroShrooms/issues/new?template=suggest-tool.yml). It needs a GitHub account. Suggestions arrive as issues and are added by hand.
+
 ## Editing
 
 | File | Holds |
@@ -21,9 +25,16 @@ A rotatable map of neuroscience methods and the open tools that implement them: 
 | `taxonomy/models.txt` | Published models on ModelDB |
 
 ```sh
+git pull                          # the weekly refresh commits to main
 python3 taxonomy/check_tools.py   # verify new tool links; add --refresh to update all stars and dates
 python3 taxonomy/build.py         # rebuild web/index.html
 git commit -am "Update map" && ./deploy.sh
 ```
 
 Only tools whose links were verified appear on the site. Stars, dates and languages come from GitHub.
+
+A GitHub Action refreshes them every Monday and republishes the site. If a check fails, the tool keeps its last good details; it is dropped only after its page is missing four weeks running.
+
+## Licence
+
+[MIT](LICENSE). The listed tools have their own licences.

@@ -1,0 +1,37 @@
+# Every Monday: update stars, dates and links from GitHub, rebuild the map, publish it.
+name: Weekly refresh
+on:
+  schedule:
+    - cron: '23 4 * * 1'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/refresh.yml]
+permissions:
+  contents: write
+  pages: write
+concurrency: refresh
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      GITHUB_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0   # deploy.sh needs the full history
+      - run: python3 taxonomy/check_tools.py --refresh
+      - run: python3 taxonomy/build.py
+      - name: Commit and publish
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add taxonomy/tools_meta.json web
+          git diff --cached --quiet && { echo "Nothing changed"; exit 0; }
+          git commit -m "Weekly refresh of stars, dates and links"
+          git push origin main
+          ./deploy.sh
+          # Pushes made by a workflow do not start a Pages build, so ask for one
+          curl -sS --fail-with-body -X POST -H "Authorization: Bearer $GITHUB_TOKEN" \
+            -H "Accept: application/vnd.github+json" "https://api.github.com/repos/$GITHUB_REPOSITORY/pages/builds"
