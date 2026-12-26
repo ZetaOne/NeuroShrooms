@@ -2002,7 +2002,7 @@
 "pytorch/pytorch": {
 "status": "ok",
 "url": "https://github.com/pytorch/pytorch",
-"stars": 106387,
+"stars": 106390,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -2012,7 +2012,7 @@
 "scikit-learn/scikit-learn": {
 "status": "ok",
 "url": "https://github.com/scikit-learn/scikit-learn",
-"stars": 68717,
+"stars": 68719,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -2332,7 +2332,7 @@
 "karpathy/nanoGPT": {
 "status": "ok",
 "url": "https://github.com/karpathy/nanoGPT",
-"stars": 65925,
+"stars": 65927,
 "lang": "Python",
 "pushed": "2025-11",
 "archived": false,
@@ -3302,7 +3302,7 @@
 "satijalab/seurat": {
 "status": "ok",
 "url": "https://github.com/satijalab/seurat",
-"stars": 2831,
+"stars": 2832,
 "lang": "R",
 "pushed": "2026-12",
 "archived": false,
@@ -3532,7 +3532,7 @@
 "scipy/scipy": {
 "status": "ok",
 "url": "https://github.com/scipy/scipy",
-"stars": 15357,
+"stars": 15358,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -4872,7 +4872,7 @@
 "google-deepmind/mujoco": {
 "status": "ok",
 "url": "https://github.com/google-deepmind/mujoco",
-"stars": 19285,
+"stars": 19286,
 "lang": "C++",
 "pushed": "2026-12",
 "archived": false,
@@ -8274,7 +8274,7 @@
 "url": "https://github.com/cbrnr/mnelab",
 "stars": 296,
 "lang": "Python",
-"pushed": "2026-10",
+"pushed": "2026-12",
 "archived": false,
 "license": "BSD-3-Clause",
 "about": "MNELAB – a GUI for MNE-Python"
@@ -9429,170 +9429,6 @@
 "license": "MIT",
 "about": "Brain decoding/encoding with neural network language models"
 },
-"https://github.com/NeuralEnsemble/PyNN": {
-"status": "ok",
-"url": "https://github.com/NeuralEnsemble/PyNN"
-},
-"https://sites.pitt.edu/~phase/bard/bardware/xpp/xpp.html {C}": {
-"status": "ok",
-"url": "https://sites.pitt.edu/~phase/bard/bardware/xpp/xpp.html"
-},
-"https://sourceforge.net/projects/matcont/ {MATLAB}": {
-"status": "ok",
-"url": "https://sourceforge.net/projects/matcont/",
-"gone": 0
-},
-"https://sourceforge.net/projects/ddebiftool/ {MATLAB}": {
-"status": "ok",
-"url": "https://sourceforge.net/projects/ddebiftool/",
-"gone": 0
-},
-"https://sites.google.com/site/bctnet/ {MATLAB}": {
-"status": "ok",
-"url": "https://sites.google.com/site/bctnet/"
-},
-"https://chronux.org {MATLAB}": {
-"status": "ok",
-"url": "https://chronux.org"
-},
-"https://fsl.fmrib.ox.ac.uk/fsl/docs/ {C++}": {
-"status": "ok",
-"url": "https://fsl.fmrib.ox.ac.uk/fsl/docs/"
-},
-"https://amtoolbox.org {MATLAB}": {
-"status": "ok",
-"url": "https://amtoolbox.org"
-},
-"https://modeldb.science {Mixed}": {
-"status": "ok",
-"url": "https://modeldb.science"
-},
-"https://www.opensourcebrain.org {Mixed}": {
-"status": "ok",
-"url": "https://www.opensourcebrain.org"
-},
-"https://neuromorpho.org {Mixed}": {
-"status": "ok",
-"url": "https://neuromorpho.org"
-},
-"https://channelpedia.epfl.ch {Mixed}": {
-"status": "ok",
-"url": "https://channelpedia.epfl.ch"
-},
-"https://lab.js.org {JavaScript}": {
-"status": "ok",
-"url": "https://lab.js.org"
-},
-"pieeg-club/EEGwithRaspberryPI": {
-"status": "ok",
-"url": "https://github.com/pieeg-club/PiEEG_8",
-"stars": 958,
-"lang": "Python",
-"pushed": "2026-12",
-"archived": false,
-"license": null,
-"about": "Measure 8 EEG channels with Shield PiEEG-8 and RaspberryPi"
-},
-"ome/ome-zarr-py": {
-"status": "ok",
-"url": "https://github.com/ome-zarr-py/ome-zarr-py",
-"stars": 264,
-"lang": "Python",
-"pushed": "2026-12",
-"archived": false,
-"license": "NOASSERTION",
-"about": "Implementation of next-generation file format (NGFF) specifications for storing bioimaging data in the cloud."
-},
-"pyControl/pyControl": {
-"status": "ok",
-"url": "https://github.com/pyControl/code",
-"stars": 30,
-"lang": "Python",
-"pushed": "2026-04",
-"archived": false,
-"license": "GPL-3.0",
-"about": "pyControl GUI and framework code"
-},
-"stanfordnmbl/opencap-core": {
-"status": "ok",
-"url": "https://github.com/opencap-org/opencap-core",
-"stars": 409,
-"lang": "Python",
-"pushed": "2026-12",
-"archived": false,
-"license": "Apache-2.0",
-"about": "Main OpenCap processing pipeline"
-},
-"slmsuite/slmsuite": {
-"status": "ok",
-"url": "https://github.com/holodyne/slmsuite",
-"stars": 208,
-"lang": "Python",
-"pushed": "2026-12",
-"archived": false,
-"license": "MIT",
-"about": "Python package for high-performance spatial light modulator (SLM) control and holography. Supports features from aberration-corrected 3D poi"
-},
-"ChristophKirst/ClearMap2": {
-"status": "ok",
-"url": "https://github.com/ClearAnatomics/ClearMap",
-"stars": 149,
-"lang": "Jupyter Notebook",
-"pushed": "2026-12",
-"archived": false,
-"license": "GPL-3.0",
-"about": "ClearMap 2 with WobblyStitcher, TubeMap and CellMap"
-},
-"drieslab/Giotto": {
-"status": "ok",
-"url": "https://github.com/giotto-suite/Giotto",
-"stars": 402,
-"lang": "R",
-"pushed": "2026-12",
-"archived": false,
-"license": "NOASSERTION",
-"about": "Spatial omics analysis toolbox"
-},
-"theislab/cellrank": {
-"status": "ok",
-"url": "https://github.com/scverse/cellrank",
-"stars": 461,
-"lang": "Python",
-"pushed": "2026-12",
-"archived": false,
-"license": "BSD-3-Clause",
-"about": "CellRank: dynamics from multi-view single-cell data"
-},
-"saezlab/liana-py": {
-"status": "ok",
-"url": "https://github.com/scverse/liana",
-"stars": 338,
-"lang": "Python",
-"pushed": "2026-12",
-"archived": false,
-"license": "BSD-3-Clause",
-"about": "LIANA+: an all-in-one framework for cell-cell communication"
-},
-"LIMO-EEG-Toolbox/limo_eeg": {
-"status": "ok",
-"url": "https://github.com/LIMO-EEG-Toolbox/limo_tools",
-"stars": 61,
-"lang": "MATLAB",
-"pushed": "2026-12",
-"archived": false,
-"license": "NOASSERTION",
-"about": "Hierarchical Linear Modelling for MEEG data"
-},
-"ggseg/ggseg": {
-"status": "ok",
-"url": "https://github.com/ggsegverse/ggseg",
-"stars": 282,
-"lang": "R",
-"pushed": "2026-12",
-"archived": false,
-"license": "NOASSERTION",
-"about": "Plotting tool for brain atlases, in ggplot"
-},
 "unixpickle/hopfield": {
 "status": "ok",
 "url": "https://github.com/unixpickle/hopfield",
@@ -10336,7 +10172,7 @@
 "tensorflow/tensorflow": {
 "status": "ok",
 "url": "https://github.com/tensorflow/tensorflow",
-"stars": 200304,
+"stars": 200303,
 "lang": "C++",
 "pushed": "2026-12",
 "archived": false,
@@ -11346,7 +11182,7 @@
 "matplotlib/matplotlib": {
 "status": "ok",
 "url": "https://github.com/matplotlib/matplotlib",
-"stars": 23585,
+"stars": 23586,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -11396,7 +11232,7 @@
 "pandas-dev/pandas": {
 "status": "ok",
 "url": "https://github.com/pandas-dev/pandas",
-"stars": 50936,
+"stars": 50937,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -12736,7 +12572,7 @@
 "openai/whisper": {
 "status": "ok",
 "url": "https://github.com/openai/whisper",
-"stars": 115671,
+"stars": 115672,
 "lang": "Python",
 "pushed": "2026-08",
 "archived": false,
@@ -12746,7 +12582,7 @@
 "m-bain/whisperX": {
 "status": "ok",
 "url": "https://github.com/m-bain/whisperX",
-"stars": 27176,
+"stars": 27177,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -18396,7 +18232,7 @@
 "mlflow/mlflow": {
 "status": "ok",
 "url": "https://github.com/mlflow/mlflow",
-"stars": 30453,
+"stars": 30454,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -20233,8 +20069,173 @@
 "license": "MIT",
 "about": " A tool for cell instance aware segmentation in densely packed 3D volumetric images "
 },
+"https://github.com/NeuralEnsemble/PyNN": {
+"status": "ok",
+"url": "https://github.com/NeuralEnsemble/PyNN"
+},
+"https://sites.pitt.edu/~phase/bard/bardware/xpp/xpp.html {C}": {
+"status": "ok",
+"url": "https://sites.pitt.edu/~phase/bard/bardware/xpp/xpp.html"
+},
+"https://sourceforge.net/projects/matcont/ {MATLAB}": {
+"status": "ok",
+"url": "https://sourceforge.net/projects/matcont/",
+"gone": 0
+},
+"https://sourceforge.net/projects/ddebiftool/ {MATLAB}": {
+"status": "ok",
+"url": "https://sourceforge.net/projects/ddebiftool/",
+"gone": 0
+},
+"https://sites.google.com/site/bctnet/ {MATLAB}": {
+"status": "ok",
+"url": "https://sites.google.com/site/bctnet/"
+},
+"https://chronux.org {MATLAB}": {
+"status": "ok",
+"url": "https://chronux.org"
+},
+"https://fsl.fmrib.ox.ac.uk/fsl/docs/ {C++}": {
+"status": "ok",
+"url": "https://fsl.fmrib.ox.ac.uk/fsl/docs/",
+"gone": 0
+},
 "http://act-r.psy.cmu.edu/software/ {Common Lisp}": {
 "status": "URLError",
 "url": "http://act-r.psy.cmu.edu/software/"
+},
+"https://amtoolbox.org {MATLAB}": {
+"status": "ok",
+"url": "https://amtoolbox.org"
+},
+"https://modeldb.science {Mixed}": {
+"status": "ok",
+"url": "https://modeldb.science"
+},
+"https://www.opensourcebrain.org {Mixed}": {
+"status": "ok",
+"url": "https://www.opensourcebrain.org"
+},
+"https://neuromorpho.org {Mixed}": {
+"status": "ok",
+"url": "https://neuromorpho.org"
+},
+"https://channelpedia.epfl.ch {Mixed}": {
+"status": "ok",
+"url": "https://channelpedia.epfl.ch"
+},
+"https://lab.js.org {JavaScript}": {
+"status": "ok",
+"url": "https://lab.js.org"
+},
+"pieeg-club/EEGwithRaspberryPI": {
+"status": "ok",
+"url": "https://github.com/pieeg-club/PiEEG_8",
+"stars": 958,
+"lang": "Python",
+"pushed": "2026-12",
+"archived": false,
+"license": null,
+"about": "Measure 8 EEG channels with Shield PiEEG-8 and RaspberryPi"
+},
+"ome/ome-zarr-py": {
+"status": "ok",
+"url": "https://github.com/ome-zarr-py/ome-zarr-py",
+"stars": 264,
+"lang": "Python",
+"pushed": "2026-12",
+"archived": false,
+"license": "NOASSERTION",
+"about": "Implementation of next-generation file format (NGFF) specifications for storing bioimaging data in the cloud."
+},
+"pyControl/pyControl": {
+"status": "ok",
+"url": "https://github.com/pyControl/code",
+"stars": 30,
+"lang": "Python",
+"pushed": "2026-04",
+"archived": false,
+"license": "GPL-3.0",
+"about": "pyControl GUI and framework code"
+},
+"stanfordnmbl/opencap-core": {
+"status": "ok",
+"url": "https://github.com/opencap-org/opencap-core",
+"stars": 409,
+"lang": "Python",
+"pushed": "2026-12",
+"archived": false,
+"license": "Apache-2.0",
+"about": "Main OpenCap processing pipeline"
+},
+"slmsuite/slmsuite": {
+"status": "ok",
+"url": "https://github.com/holodyne/slmsuite",
+"stars": 208,
+"lang": "Python",
+"pushed": "2026-12",
+"archived": false,
+"license": "MIT",
+"about": "Python package for high-performance spatial light modulator (SLM) control and holography. Supports features from aberration-corrected 3D poi"
+},
+"ChristophKirst/ClearMap2": {
+"status": "ok",
+"url": "https://github.com/ClearAnatomics/ClearMap",
+"stars": 149,
+"lang": "Jupyter Notebook",
+"pushed": "2026-12",
+"archived": false,
+"license": "GPL-3.0",
+"about": "ClearMap 2 with WobblyStitcher, TubeMap and CellMap"
+},
+"drieslab/Giotto": {
+"status": "ok",
+"url": "https://github.com/giotto-suite/Giotto",
+"stars": 402,
+"lang": "R",
+"pushed": "2026-12",
+"archived": false,
+"license": "NOASSERTION",
+"about": "Spatial omics analysis toolbox"
+},
+"theislab/cellrank": {
+"status": "ok",
+"url": "https://github.com/scverse/cellrank",
+"stars": 461,
+"lang": "Python",
+"pushed": "2026-12",
+"archived": false,
+"license": "BSD-3-Clause",
+"about": "CellRank: dynamics from multi-view single-cell data"
+},
+"saezlab/liana-py": {
+"status": "ok",
+"url": "https://github.com/scverse/liana",
+"stars": 338,
+"lang": "Python",
+"pushed": "2026-12",
+"archived": false,
+"license": "BSD-3-Clause",
+"about": "LIANA+: an all-in-one framework for cell-cell communication"
+},
+"LIMO-EEG-Toolbox/limo_eeg": {
+"status": "ok",
+"url": "https://github.com/LIMO-EEG-Toolbox/limo_tools",
+"stars": 61,
+"lang": "MATLAB",
+"pushed": "2026-12",
+"archived": false,
+"license": "NOASSERTION",
+"about": "Hierarchical Linear Modelling for MEEG data"
+},
+"ggseg/ggseg": {
+"status": "ok",
+"url": "https://github.com/ggsegverse/ggseg",
+"stars": 282,
+"lang": "R",
+"pushed": "2026-12",
+"archived": false,
+"license": "NOASSERTION",
+"about": "Plotting tool for brain atlases, in ggplot"
 }
 }
