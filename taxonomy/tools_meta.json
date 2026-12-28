@@ -202,7 +202,7 @@
 "jaxleyverse/jaxley": {
 "status": "ok",
 "url": "https://github.com/jaxleyverse/jaxley",
-"stars": 226,
+"stars": 227,
 "lang": "Python",
 "pushed": "2026-11",
 "archived": false,
@@ -372,7 +372,7 @@
 "gromacs/gromacs": {
 "status": "ok",
 "url": "https://github.com/gromacs/gromacs",
-"stars": 994,
+"stars": 995,
 "lang": "C++",
 "pushed": "2026-12",
 "archived": false,
@@ -512,7 +512,7 @@
 "SciML/DifferentialEquations.jl": {
 "status": "ok",
 "url": "https://github.com/SciML/DifferentialEquations.jl",
-"stars": 3196,
+"stars": 3197,
 "lang": "Julia",
 "pushed": "2026-12",
 "archived": false,
@@ -532,7 +532,7 @@
 "patrick-kidger/diffrax": {
 "status": "ok",
 "url": "https://github.com/patrick-kidger/diffrax",
-"stars": 2146,
+"stars": 2147,
 "lang": "Python",
 "pushed": "2026-09",
 "archived": false,
@@ -542,7 +542,7 @@
 "rtqichen/torchdiffeq": {
 "status": "ok",
 "url": "https://github.com/rtqichen/torchdiffeq",
-"stars": 6512,
+"stars": 6520,
 "lang": "Python",
 "pushed": "2025-04",
 "archived": false,
@@ -552,7 +552,7 @@
 "google-research/torchsde": {
 "status": "ok",
 "url": "https://github.com/google-research/torchsde",
-"stars": 1725,
+"stars": 1726,
 "lang": "Python",
 "pushed": "2024-12",
 "archived": true,
@@ -562,7 +562,7 @@
 "lululxvi/deepxde": {
 "status": "ok",
 "url": "https://github.com/lululxvi/deepxde",
-"stars": 4538,
+"stars": 4541,
 "lang": "Python",
 "pushed": "2026-11",
 "archived": false,
@@ -642,7 +642,7 @@
 "giotto-ai/giotto-tda": {
 "status": "ok",
 "url": "https://github.com/giotto-ai/giotto-tda",
-"stars": 1012,
+"stars": 1011,
 "lang": "Python",
 "pushed": "2024-06",
 "archived": false,
@@ -652,7 +652,7 @@
 "networkx/networkx": {
 "status": "ok",
 "url": "https://github.com/networkx/networkx",
-"stars": 17488,
+"stars": 17491,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -732,7 +732,7 @@
 "python-control/python-control": {
 "status": "ok",
 "url": "https://github.com/python-control/python-control",
-"stars": 2141,
+"stars": 2142,
 "lang": "Python",
 "pushed": "2026-10",
 "archived": false,
@@ -772,7 +772,7 @@
 "dit/dit": {
 "status": "ok",
 "url": "https://github.com/dit/dit",
-"stars": 584,
+"stars": 583,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -822,7 +822,7 @@
 "neuropsychology/NeuroKit": {
 "status": "ok",
 "url": "https://github.com/neuropsychology/NeuroKit",
-"stars": 2474,
+"stars": 2483,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -832,7 +832,7 @@
 "the-virtual-brain/tvb-root": {
 "status": "ok",
 "url": "https://github.com/the-virtual-brain/tvb-root",
-"stars": 207,
+"stars": 209,
 "lang": "Jupyter Notebook",
 "pushed": "2026-12",
 "archived": false,
@@ -1012,7 +1012,7 @@
 "BlueBrain/NeuroTS": {
 "status": "ok",
 "url": "https://github.com/BlueBrain/NeuroTS",
-"stars": 43,
+"stars": 41,
 "lang": "Python",
 "pushed": "2025-02",
 "archived": true,
@@ -1062,7 +1062,7 @@
 "navis-org/navis": {
 "status": "ok",
 "url": "https://github.com/navis-org/navis",
-"stars": 143,
+"stars": 144,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -1522,7 +1522,7 @@
 "fangwei123456/spikingjelly": {
 "status": "ok",
 "url": "https://github.com/fangwei123456/spikingjelly",
-"stars": 2207,
+"stars": 2209,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -1662,7 +1662,7 @@
 "nengo/nengo": {
 "status": "ok",
 "url": "https://github.com/nengo/nengo",
-"stars": 961,
+"stars": 962,
 "lang": "Python",
 "pushed": "2026-08",
 "archived": false,
@@ -1672,7 +1672,7 @@
 "nengo/nengo-dl": {
 "status": "ok",
 "url": "https://github.com/nengo/nengo-dl",
-"stars": 94,
+"stars": 95,
 "lang": "Python",
 "pushed": "2026-08",
 "archived": false,
@@ -1732,7 +1732,7 @@
 "neuromorphs/NIR": {
 "status": "ok",
 "url": "https://github.com/neuromorphs/NIR",
-"stars": 200,
+"stars": 201,
 "lang": "Jupyter Notebook",
 "pushed": "2026-12",
 "archived": false,
@@ -1742,7 +1742,7 @@
 "SensorsINI/v2e": {
 "status": "ok",
 "url": "https://github.com/SensorsINI/v2e",
-"stars": 510,
+"stars": 511,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -1842,7 +1842,7 @@
 "ml-jku/hopfield-layers": {
 "status": "ok",
 "url": "https://github.com/ml-jku/hopfield-layers",
-"stars": 1981,
+"stars": 1982,
 "lang": "Python",
 "pushed": "2023-04",
 "archived": false,
@@ -1882,7 +1882,7 @@
 "gyyang/multitask": {
 "status": "ok",
 "url": "https://github.com/gyyang/multitask",
-"stars": 179,
+"stars": 178,
 "lang": "Python",
 "pushed": "2019-01",
 "archived": false,
@@ -1972,7 +1972,7 @@
 "state-spaces/mamba": {
 "status": "ok",
 "url": "https://github.com/state-spaces/mamba",
-"stars": 19066,
+"stars": 19069,
 "lang": "Python",
 "pushed": "2026-11",
 "archived": false,
@@ -2002,7 +2002,7 @@
 "pytorch/pytorch": {
 "status": "ok",
 "url": "https://github.com/pytorch/pytorch",
-"stars": 106390,
+"stars": 106515,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -2012,7 +2012,7 @@
 "scikit-learn/scikit-learn": {
 "status": "ok",
 "url": "https://github.com/scikit-learn/scikit-learn",
-"stars": 68719,
+"stars": 68779,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -2022,7 +2022,7 @@
 "yell/boltzmann-machines": {
 "status": "ok",
 "url": "https://github.com/yell/boltzmann-machines",
-"stars": 851,
+"stars": 852,
 "lang": "Jupyter Notebook",
 "pushed": "2021-11",
 "archived": false,
@@ -2054,7 +2054,7 @@
 "url": "https://github.com/hyperdimensional-computing/torchhd",
 "stars": 395,
 "lang": "Python",
-"pushed": "2025-06",
+"pushed": "2026-12",
 "archived": false,
 "license": "MIT",
 "about": "Torchhd is a Python library for Hyperdimensional Computing and Vector Symbolic Architectures"
@@ -2062,7 +2062,7 @@
 "RatInABox-Lab/RatInABox": {
 "status": "ok",
 "url": "https://github.com/RatInABox-Lab/RatInABox",
-"stars": 278,
+"stars": 281,
 "lang": "Python",
 "pushed": "2026-07",
 "archived": false,
@@ -2272,7 +2272,7 @@
 "TransformerLensOrg/TransformerLens": {
 "status": "ok",
 "url": "https://github.com/TransformerLensOrg/TransformerLens",
-"stars": 4200,
+"stars": 4209,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -2282,7 +2282,7 @@
 "decoderesearch/SAELens": {
 "status": "ok",
 "url": "https://github.com/decoderesearch/SAELens",
-"stars": 1615,
+"stars": 1614,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -2332,7 +2332,7 @@
 "karpathy/nanoGPT": {
 "status": "ok",
 "url": "https://github.com/karpathy/nanoGPT",
-"stars": 65927,
+"stars": 65995,
 "lang": "Python",
 "pushed": "2025-11",
 "archived": false,
@@ -2342,7 +2342,7 @@
 "huggingface/diffusers": {
 "status": "ok",
 "url": "https://github.com/huggingface/diffusers",
-"stars": 35194,
+"stars": 35207,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -2352,7 +2352,7 @@
 "AntixK/PyTorch-VAE": {
 "status": "ok",
 "url": "https://github.com/AntixK/PyTorch-VAE",
-"stars": 7678,
+"stars": 7679,
 "lang": "Python",
 "pushed": "2025-03",
 "archived": false,
@@ -2372,7 +2372,7 @@
 "bayesflow-org/bayesflow": {
 "status": "ok",
 "url": "https://github.com/bayesflow-org/bayesflow",
-"stars": 797,
+"stars": 798,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -2382,7 +2382,7 @@
 "VincentStimper/normalizing-flows": {
 "status": "ok",
 "url": "https://github.com/VincentStimper/normalizing-flows",
-"stars": 964,
+"stars": 965,
 "lang": "Python",
 "pushed": "2024-08",
 "archived": false,
@@ -2392,7 +2392,7 @@
 "pyg-team/pytorch_geometric": {
 "status": "ok",
 "url": "https://github.com/pyg-team/pytorch_geometric",
-"stars": 24198,
+"stars": 24200,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -2442,7 +2442,7 @@
 "DLR-RM/stable-baselines3": {
 "status": "ok",
 "url": "https://github.com/DLR-RM/stable-baselines3",
-"stars": 14159,
+"stars": 14167,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -2452,7 +2452,7 @@
 "Farama-Foundation/Gymnasium": {
 "status": "ok",
 "url": "https://github.com/Farama-Foundation/Gymnasium",
-"stars": 12953,
+"stars": 12962,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -2462,7 +2462,7 @@
 "danijar/dreamerv3": {
 "status": "ok",
 "url": "https://github.com/danijar/dreamerv3",
-"stars": 4083,
+"stars": 4085,
 "lang": "Python",
 "pushed": "2026-10",
 "archived": false,
@@ -2472,7 +2472,7 @@
 "CodeReclaimers/neat-python": {
 "status": "ok",
 "url": "https://github.com/CodeReclaimers/neat-python",
-"stars": 1592,
+"stars": 1593,
 "lang": "Python",
 "pushed": "2026-05",
 "archived": false,
@@ -2482,7 +2482,7 @@
 "DEAP/deap": {
 "status": "ok",
 "url": "https://github.com/DEAP/deap",
-"stars": 6474,
+"stars": 6475,
 "lang": "Python",
 "pushed": "2026-04",
 "archived": false,
@@ -2492,7 +2492,7 @@
 "CMA-ES/pycma": {
 "status": "ok",
 "url": "https://github.com/CMA-ES/pycma",
-"stars": 1379,
+"stars": 1380,
 "lang": "Jupyter Notebook",
 "pushed": "2026-12",
 "archived": false,
@@ -2522,7 +2522,7 @@
 "facebookresearch/neuroai": {
 "status": "ok",
 "url": "https://github.com/facebookresearch/neuroai",
-"stars": 473,
+"stars": 474,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -2722,7 +2722,7 @@
 "KordingLab/Neural_Decoding": {
 "status": "ok",
 "url": "https://github.com/KordingLab/Neural_Decoding",
-"stars": 486,
+"stars": 487,
 "lang": "Jupyter Notebook",
 "pushed": "2023-07",
 "archived": false,
@@ -2762,7 +2762,7 @@
 "X-DataInitiative/tick": {
 "status": "ok",
 "url": "https://github.com/X-DataInitiative/tick",
-"stars": 653,
+"stars": 654,
 "lang": "Python",
 "pushed": "2026-11",
 "archived": false,
@@ -2782,7 +2782,7 @@
 "cornellius-gp/gpytorch": {
 "status": "ok",
 "url": "https://github.com/cornellius-gp/gpytorch",
-"stars": 3953,
+"stars": 3952,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -2842,7 +2842,7 @@
 "tensorly/tensorly": {
 "status": "ok",
 "url": "https://github.com/tensorly/tensorly",
-"stars": 1696,
+"stars": 1697,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -2872,7 +2872,7 @@
 "pavlin-policar/openTSNE": {
 "status": "ok",
 "url": "https://github.com/pavlin-policar/openTSNE",
-"stars": 1629,
+"stars": 1636,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -2924,7 +2924,7 @@
 "url": "https://github.com/scikit-learn-contrib/scikit-dimension",
 "stars": 111,
 "lang": "Python",
-"pushed": "2026-11",
+"pushed": "2026-12",
 "archived": false,
 "license": "BSD-3-Clause",
 "about": " A Python package for intrinsic dimension estimation"
@@ -2962,7 +2962,7 @@
 "hmmlearn/hmmlearn": {
 "status": "ok",
 "url": "https://github.com/hmmlearn/hmmlearn",
-"stars": 3463,
+"stars": 3466,
 "lang": "Python",
 "pushed": "2024-10",
 "archived": false,
@@ -3052,9 +3052,9 @@
 "rlabbe/filterpy": {
 "status": "ok",
 "url": "https://github.com/rlabbe/filterpy",
-"stars": 3916,
+"stars": 3918,
 "lang": "Python",
-"pushed": "2026-10",
+"pushed": "2026-12",
 "archived": false,
 "license": "MIT",
 "about": "Python Kalman filtering and optimal estimation library. Implements Kalman filter, particle filter, Extended Kalman filter, Unscented Kalman "
@@ -3072,7 +3072,7 @@
 "SpikeInterface/spikeinterface": {
 "status": "ok",
 "url": "https://github.com/SpikeInterface/spikeinterface",
-"stars": 890,
+"stars": 892,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -3212,7 +3212,7 @@
 "MouseLand/cellpose": {
 "status": "ok",
 "url": "https://github.com/MouseLand/cellpose",
-"stars": 2491,
+"stars": 2492,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -3282,7 +3282,7 @@
 "brainglobe/brainrender": {
 "status": "ok",
 "url": "https://github.com/brainglobe/brainrender",
-"stars": 690,
+"stars": 691,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -3292,7 +3292,7 @@
 "scverse/scanpy": {
 "status": "ok",
 "url": "https://github.com/scverse/scanpy",
-"stars": 2649,
+"stars": 2651,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -3332,7 +3332,7 @@
 "mne-tools/mne-python": {
 "status": "ok",
 "url": "https://github.com/mne-tools/mne-python",
-"stars": 3651,
+"stars": 3656,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -3372,7 +3372,7 @@
 "fieldtrip/fieldtrip": {
 "status": "ok",
 "url": "https://github.com/fieldtrip/fieldtrip",
-"stars": 995,
+"stars": 996,
 "lang": "MATLAB",
 "pushed": "2026-12",
 "archived": false,
@@ -3532,7 +3532,7 @@
 "scipy/scipy": {
 "status": "ok",
 "url": "https://github.com/scipy/scipy",
-"stars": 15358,
+"stars": 15370,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -3542,7 +3542,7 @@
 "PyWavelets/pywt": {
 "status": "ok",
 "url": "https://github.com/PyWavelets/pywt",
-"stars": 2421,
+"stars": 2420,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -3592,7 +3592,7 @@
 "pyRiemann/pyRiemann": {
 "status": "ok",
 "url": "https://github.com/pyRiemann/pyRiemann",
-"stars": 789,
+"stars": 790,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -3722,7 +3722,7 @@
 "philshiu/Drosophila_brain_model": {
 "status": "ok",
 "url": "https://github.com/philshiu/Drosophila_brain_model",
-"stars": 442,
+"stars": 444,
 "lang": "Jupyter Notebook",
 "pushed": "2024-09",
 "archived": false,
@@ -3742,7 +3742,7 @@
 "openworm/OpenWorm": {
 "status": "ok",
 "url": "https://github.com/openworm/OpenWorm",
-"stars": 3090,
+"stars": 3091,
 "lang": "Python",
 "pushed": "2026-11",
 "archived": false,
@@ -3762,7 +3762,7 @@
 "dipy/dipy": {
 "status": "ok",
 "url": "https://github.com/dipy/dipy",
-"stars": 864,
+"stars": 867,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -3812,7 +3812,7 @@
 "nilearn/nilearn": {
 "status": "ok",
 "url": "https://github.com/nilearn/nilearn",
-"stars": 1466,
+"stars": 1467,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -3982,7 +3982,7 @@
 "bids-standard/pybids": {
 "status": "ok",
 "url": "https://github.com/bids-standard/pybids",
-"stars": 274,
+"stars": 275,
 "lang": "Python",
 "pushed": "2026-11",
 "archived": false,
@@ -4112,7 +4112,7 @@
 "ComputationalPsychiatry/pyhgf": {
 "status": "ok",
 "url": "https://github.com/ComputationalPsychiatry/pyhgf",
-"stars": 169,
+"stars": 170,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -4142,7 +4142,7 @@
 "neurostuff/NiMARE": {
 "status": "ok",
 "url": "https://github.com/neurostuff/NiMARE",
-"stars": 219,
+"stars": 220,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -4202,7 +4202,7 @@
 "jakobrunge/tigramite": {
 "status": "ok",
 "url": "https://github.com/jakobrunge/tigramite",
-"stars": 1753,
+"stars": 1754,
 "lang": "Jupyter Notebook",
 "pushed": "2026-12",
 "archived": false,
@@ -4212,7 +4212,7 @@
 "py-why/dowhy": {
 "status": "ok",
 "url": "https://github.com/py-why/dowhy",
-"stars": 8461,
+"stars": 8463,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -4232,7 +4232,7 @@
 "lnccbrown/HSSM": {
 "status": "ok",
 "url": "https://github.com/lnccbrown/HSSM",
-"stars": 136,
+"stars": 137,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -4342,7 +4342,7 @@
 "ShangtongZhang/reinforcement-learning-an-introduction": {
 "status": "ok",
 "url": "https://github.com/ShangtongZhang/reinforcement-learning-an-introduction",
-"stars": 14838,
+"stars": 14841,
 "lang": "Python",
 "pushed": "2024-08",
 "archived": false,
@@ -4352,7 +4352,7 @@
 "HumanCompatibleAI/imitation": {
 "status": "ok",
 "url": "https://github.com/HumanCompatibleAI/imitation",
-"stars": 1818,
+"stars": 1817,
 "lang": "Python",
 "pushed": "2025-01",
 "archived": false,
@@ -4362,7 +4362,7 @@
 "infer-actively/pymdp": {
 "status": "ok",
 "url": "https://github.com/infer-actively/pymdp",
-"stars": 765,
+"stars": 766,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -4532,7 +4532,7 @@
 "SoarGroup/Soar": {
 "status": "ok",
 "url": "https://github.com/SoarGroup/Soar",
-"stars": 458,
+"stars": 460,
 "lang": "C++",
 "pushed": "2026-12",
 "archived": false,
@@ -4572,7 +4572,7 @@
 "DeepLabCut/DeepLabCut": {
 "status": "ok",
 "url": "https://github.com/DeepLabCut/DeepLabCut",
-"stars": 5888,
+"stars": 5889,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -4592,7 +4592,7 @@
 "lambdaloop/anipose": {
 "status": "ok",
 "url": "https://github.com/lambdaloop/anipose",
-"stars": 479,
+"stars": 480,
 "lang": "JavaScript",
 "pushed": "2026-06",
 "archived": false,
@@ -4682,7 +4682,7 @@
 "Psychtoolbox-3/Psychtoolbox-3": {
 "status": "ok",
 "url": "https://github.com/Psychtoolbox-3/Psychtoolbox-3",
-"stars": 487,
+"stars": 488,
 "lang": "C",
 "pushed": "2026-12",
 "archived": false,
@@ -4692,7 +4692,7 @@
 "jspsych/jsPsych": {
 "status": "ok",
 "url": "https://github.com/jspsych/jsPsych",
-"stars": 1251,
+"stars": 1253,
 "lang": "TypeScript",
 "pushed": "2026-12",
 "archived": false,
@@ -4722,7 +4722,7 @@
 "open-ephys/plugin-GUI": {
 "status": "ok",
 "url": "https://github.com/open-ephys/plugin-GUI",
-"stars": 252,
+"stars": 253,
 "lang": "C++",
 "pushed": "2026-12",
 "archived": false,
@@ -4752,7 +4752,7 @@
 "colour-science/colour": {
 "status": "ok",
 "url": "https://github.com/colour-science/colour",
-"stars": 2727,
+"stars": 2728,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -4852,7 +4852,7 @@
 "opensim-org/opensim-core": {
 "status": "ok",
 "url": "https://github.com/opensim-org/opensim-core",
-"stars": 1188,
+"stars": 1193,
 "lang": "C++",
 "pushed": "2026-12",
 "archived": false,
@@ -4862,7 +4862,7 @@
 "MyoHub/myosuite": {
 "status": "ok",
 "url": "https://github.com/MyoHub/myosuite",
-"stars": 1340,
+"stars": 1342,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -4872,7 +4872,7 @@
 "google-deepmind/mujoco": {
 "status": "ok",
 "url": "https://github.com/google-deepmind/mujoco",
-"stars": 19286,
+"stars": 19351,
 "lang": "C++",
 "pushed": "2026-12",
 "archived": false,
@@ -4902,7 +4902,7 @@
 "NeLy-EPFL/flygym": {
 "status": "ok",
 "url": "https://github.com/NeLy-EPFL/flygym",
-"stars": 433,
+"stars": 435,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -5092,7 +5092,7 @@
 "NeuroTechX/moabb": {
 "status": "ok",
 "url": "https://github.com/NeuroTechX/moabb",
-"stars": 1105,
+"stars": 1104,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -5102,7 +5102,7 @@
 "braindecode/braindecode": {
 "status": "ok",
 "url": "https://github.com/braindecode/braindecode",
-"stars": 1365,
+"stars": 1367,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -5212,7 +5212,7 @@
 "pymc-devs/pymc": {
 "status": "ok",
 "url": "https://github.com/pymc-devs/pymc",
-"stars": 9897,
+"stars": 9898,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -5222,7 +5222,7 @@
 "pyro-ppl/numpyro": {
 "status": "ok",
 "url": "https://github.com/pyro-ppl/numpyro",
-"stars": 2803,
+"stars": 2804,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -5262,7 +5262,7 @@
 "lme4/lme4": {
 "status": "ok",
 "url": "https://github.com/lme4/lme4",
-"stars": 703,
+"stars": 704,
 "lang": "HTML",
 "pushed": "2026-12",
 "archived": false,
@@ -5292,7 +5292,7 @@
 "meta-pytorch/botorch": {
 "status": "ok",
 "url": "https://github.com/meta-pytorch/botorch",
-"stars": 3684,
+"stars": 3685,
 "lang": "Jupyter Notebook",
 "pushed": "2026-12",
 "archived": false,
@@ -5302,7 +5302,7 @@
 "optuna/optuna": {
 "status": "ok",
 "url": "https://github.com/optuna/optuna",
-"stars": 15292,
+"stars": 15317,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -5322,7 +5322,7 @@
 "NeurodataWithoutBorders/pynwb": {
 "status": "ok",
 "url": "https://github.com/NeurodataWithoutBorders/pynwb",
-"stars": 225,
+"stars": 226,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -5372,7 +5372,7 @@
 "datalad/datalad": {
 "status": "ok",
 "url": "https://github.com/datalad/datalad",
-"stars": 686,
+"stars": 687,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -5412,7 +5412,7 @@
 "snakemake/snakemake": {
 "status": "ok",
 "url": "https://github.com/snakemake/snakemake",
-"stars": 2923,
+"stars": 2927,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -5684,7 +5684,7 @@
 "url": "https://github.com/flyconnectome/cocoa",
 "stars": 10,
 "lang": "Python",
-"pushed": "2026-10",
+"pushed": "2026-12",
 "archived": false,
 "license": "GPL-3.0",
 "about": "Comparative Connectomics for Python"
@@ -5772,7 +5772,7 @@
 "eonsystemspbc/fly-brain": {
 "status": "ok",
 "url": "https://github.com/eonsystemspbc/fly-brain",
-"stars": 1070,
+"stars": 1071,
 "lang": "Python",
 "pushed": "2026-11",
 "archived": false,
@@ -5812,7 +5812,7 @@
 "MICA-MNI/micapipe": {
 "status": "ok",
 "url": "https://github.com/MICA-MNI/micapipe",
-"stars": 121,
+"stars": 120,
 "lang": "Shell",
 "pushed": "2026-12",
 "archived": false,
@@ -5972,7 +5972,7 @@
 "OpenBCI/OpenBCI_GUI": {
 "status": "ok",
 "url": "https://github.com/OpenBCI/OpenBCI_GUI",
-"stars": 993,
+"stars": 994,
 "lang": "HTML",
 "pushed": "2026-04",
 "archived": false,
@@ -5992,7 +5992,7 @@
 "upsidedownlabs/BioAmp-EXG-Pill": {
 "status": "ok",
 "url": "https://github.com/upsidedownlabs/BioAmp-EXG-Pill",
-"stars": 465,
+"stars": 469,
 "lang": "HTML",
 "pushed": "2024-08",
 "archived": false,
@@ -6102,7 +6102,7 @@
 "micro-manager/micro-manager": {
 "status": "ok",
 "url": "https://github.com/micro-manager/micro-manager",
-"stars": 332,
+"stars": 333,
 "lang": "Java",
 "pushed": "2026-12",
 "archived": false,
@@ -6162,7 +6162,7 @@
 "fiji/fiji": {
 "status": "ok",
 "url": "https://github.com/fiji/fiji",
-"stars": 1070,
+"stars": 1071,
 "lang": "Shell",
 "pushed": "2026-11",
 "archived": false,
@@ -6202,7 +6202,7 @@
 "qupath/qupath": {
 "status": "ok",
 "url": "https://github.com/qupath/qupath",
-"stars": 1493,
+"stars": 1497,
 "lang": "Java",
 "pushed": "2026-12",
 "archived": false,
@@ -6212,7 +6212,7 @@
 "scikit-image/scikit-image": {
 "status": "ok",
 "url": "https://github.com/scikit-image/scikit-image",
-"stars": 6668,
+"stars": 6667,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -6332,7 +6332,7 @@
 "stardist/stardist": {
 "status": "ok",
 "url": "https://github.com/stardist/stardist",
-"stars": 1304,
+"stars": 1305,
 "lang": "Python",
 "pushed": "2026-02",
 "archived": false,
@@ -6342,7 +6342,7 @@
 "facebookresearch/segment-anything": {
 "status": "ok",
 "url": "https://github.com/facebookresearch/segment-anything",
-"stars": 55324,
+"stars": 55334,
 "lang": "Jupyter Notebook",
 "pushed": "2024-09",
 "archived": false,
@@ -6352,7 +6352,7 @@
 "computational-cell-analytics/micro-sam": {
 "status": "ok",
 "url": "https://github.com/computational-cell-analytics/micro-sam",
-"stars": 827,
+"stars": 828,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -6482,7 +6482,7 @@
 "open-mmlab/mmpose": {
 "status": "ok",
 "url": "https://github.com/open-mmlab/mmpose",
-"stars": 8143,
+"stars": 8161,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -6502,7 +6502,7 @@
 "olivierfriard/BORIS": {
 "status": "ok",
 "url": "https://github.com/olivierfriard/BORIS",
-"stars": 267,
+"stars": 268,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -6702,7 +6702,7 @@
 "kitzeslab/opensoundscape": {
 "status": "ok",
 "url": "https://github.com/kitzeslab/opensoundscape",
-"stars": 226,
+"stars": 227,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -6742,7 +6742,7 @@
 "perfanalytics/pose2sim": {
 "status": "ok",
 "url": "https://github.com/perfanalytics/pose2sim",
-"stars": 1047,
+"stars": 1051,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -6834,7 +6834,7 @@
 "url": "https://github.com/sanworks/PulsePal",
 "stars": 25,
 "lang": "Python",
-"pushed": "2026-11",
+"pushed": "2026-12",
 "archived": false,
 "license": "GPL-3.0",
 "about": "Open source pulse train generator"
@@ -6962,7 +6962,7 @@
 "marcomusy/vedo": {
 "status": "ok",
 "url": "https://github.com/marcomusy/vedo",
-"stars": 2286,
+"stars": 2284,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -6982,7 +6982,7 @@
 "scverse/scvi-tools": {
 "status": "ok",
 "url": "https://github.com/scverse/scvi-tools",
-"stars": 1744,
+"stars": 1746,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -7012,7 +7012,7 @@
 "BayraktarLab/cell2location": {
 "status": "ok",
 "url": "https://github.com/BayraktarLab/cell2location",
-"stars": 469,
+"stars": 470,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -7052,7 +7052,7 @@
 "theislab/scvelo": {
 "status": "ok",
 "url": "https://github.com/theislab/scvelo",
-"stars": 519,
+"stars": 520,
 "lang": "Python",
 "pushed": "2026-02",
 "archived": false,
@@ -7112,7 +7112,7 @@
 "alexdobin/STAR": {
 "status": "ok",
 "url": "https://github.com/alexdobin/STAR",
-"stars": 2314,
+"stars": 2317,
 "lang": "C",
 "pushed": "2026-12",
 "archived": false,
@@ -7172,7 +7172,7 @@
 "google-deepmind/alphafold": {
 "status": "ok",
 "url": "https://github.com/google-deepmind/alphafold",
-"stars": 14994,
+"stars": 14999,
 "lang": "Python",
 "pushed": "2026-04",
 "archived": false,
@@ -7182,7 +7182,7 @@
 "google-deepmind/alphafold3": {
 "status": "ok",
 "url": "https://github.com/google-deepmind/alphafold3",
-"stars": 8918,
+"stars": 8925,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -7192,7 +7192,7 @@
 "3dem/relion": {
 "status": "ok",
 "url": "https://github.com/3dem/relion",
-"stars": 573,
+"stars": 574,
 "lang": "C++",
 "pushed": "2026-12",
 "archived": false,
@@ -7202,7 +7202,7 @@
 "MDAnalysis/mdanalysis": {
 "status": "ok",
 "url": "https://github.com/MDAnalysis/mdanalysis",
-"stars": 1701,
+"stars": 1703,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -7252,7 +7252,7 @@
 "sqjin/CellChat": {
 "status": "ok",
 "url": "https://github.com/sqjin/CellChat",
-"stars": 786,
+"stars": 785,
 "lang": "R",
 "pushed": "2024-01",
 "archived": true,
@@ -7382,7 +7382,7 @@
 "eeyhsong/EEG-Conformer": {
 "status": "ok",
 "url": "https://github.com/eeyhsong/EEG-Conformer",
-"stars": 778,
+"stars": 779,
 "lang": "Python",
 "pushed": "2024-07",
 "archived": false,
@@ -7572,7 +7572,7 @@
 "neuromore/studio": {
 "status": "ok",
 "url": "https://github.com/neuromore/studio",
-"stars": 155,
+"stars": 157,
 "lang": "C++",
 "pushed": "2026-12",
 "archived": false,
@@ -7612,7 +7612,7 @@
 "eegsynth/eegsynth": {
 "status": "ok",
 "url": "https://github.com/eegsynth/eegsynth",
-"stars": 417,
+"stars": 415,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -7632,7 +7632,7 @@
 "paulvangentcom/heartrate_analysis_python": {
 "status": "ok",
 "url": "https://github.com/paulvangentcom/heartrate_analysis_python",
-"stars": 1157,
+"stars": 1158,
 "lang": "Python",
 "pushed": "2025-12",
 "archived": false,
@@ -7682,7 +7682,7 @@
 "rordenlab/dcm2niix": {
 "status": "ok",
 "url": "https://github.com/rordenlab/dcm2niix",
-"stars": 1218,
+"stars": 1219,
 "lang": "C++",
 "pushed": "2026-12",
 "archived": false,
@@ -7732,7 +7732,7 @@
 "ANTsX/ANTsPy": {
 "status": "ok",
 "url": "https://github.com/ANTsX/ANTsPy",
-"stars": 897,
+"stars": 898,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -7752,7 +7752,7 @@
 "voxelmorph/voxelmorph": {
 "status": "ok",
 "url": "https://github.com/voxelmorph/voxelmorph",
-"stars": 2769,
+"stars": 2770,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -7772,7 +7772,7 @@
 "MIC-DKFZ/nnUNet": {
 "status": "ok",
 "url": "https://github.com/MIC-DKFZ/nnUNet",
-"stars": 9199,
+"stars": 9205,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -7802,7 +7802,7 @@
 "Project-MONAI/MONAI": {
 "status": "ok",
 "url": "https://github.com/Project-MONAI/MONAI",
-"stars": 8935,
+"stars": 8937,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -8042,7 +8042,7 @@
 "yu-takagi/StableDiffusionReconstruction": {
 "status": "ok",
 "url": "https://github.com/yu-takagi/StableDiffusionReconstruction",
-"stars": 1132,
+"stars": 1131,
 "lang": "Jupyter Notebook",
 "pushed": "2023-08",
 "archived": false,
@@ -8132,7 +8132,7 @@
 "Slicer/Slicer": {
 "status": "ok",
 "url": "https://github.com/Slicer/Slicer",
-"stars": 2804,
+"stars": 2806,
 "lang": "C++",
 "pushed": "2026-12",
 "archived": false,
@@ -8172,7 +8172,7 @@
 "niivue/niivue": {
 "status": "ok",
 "url": "https://github.com/niivue/niivue",
-"stars": 511,
+"stars": 512,
 "lang": "TypeScript",
 "pushed": "2026-11",
 "archived": false,
@@ -8222,7 +8222,7 @@
 "neuroneural/brainchop": {
 "status": "ok",
 "url": "https://github.com/neuroneural/brainchop",
-"stars": 676,
+"stars": 677,
 "lang": "JavaScript",
 "pushed": "2026-12",
 "archived": false,
@@ -8432,7 +8432,7 @@
 "teanijarv/yabplot": {
 "status": "ok",
 "url": "https://github.com/teanijarv/yabplot",
-"stars": 205,
+"stars": 206,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -8462,7 +8462,7 @@
 "openlists/ElectrophysiologyData": {
 "status": "ok",
 "url": "https://github.com/openlists/ElectrophysiologyData",
-"stars": 555,
+"stars": 556,
 "lang": null,
 "pushed": "2026-06",
 "archived": false,
@@ -8482,7 +8482,7 @@
 "meagmohit/EEG-Datasets": {
 "status": "ok",
 "url": "https://github.com/meagmohit/EEG-Datasets",
-"stars": 3166,
+"stars": 3167,
 "lang": null,
 "pushed": "2025-10",
 "archived": false,
@@ -8502,7 +8502,7 @@
 "asoplata/open-computational-neuroscience-resources": {
 "status": "ok",
 "url": "https://github.com/asoplata/open-computational-neuroscience-resources",
-"stars": 731,
+"stars": 732,
 "lang": null,
 "pushed": "2026-12",
 "archived": false,
@@ -8582,7 +8582,7 @@
 "NeuromatchAcademy/course-content": {
 "status": "ok",
 "url": "https://github.com/NeuromatchAcademy/course-content",
-"stars": 3181,
+"stars": 3184,
 "lang": "Jupyter Notebook",
 "pushed": "2026-11",
 "archived": false,
@@ -8602,7 +8602,7 @@
 "EPFL-LCN/neuronaldynamics-exercises": {
 "status": "ok",
 "url": "https://github.com/EPFL-LCN/neuronaldynamics-exercises",
-"stars": 299,
+"stars": 300,
 "lang": "Python",
 "pushed": "2024-07",
 "archived": false,
@@ -8612,7 +8612,7 @@
 "compcogneuro/book": {
 "status": "ok",
 "url": "https://github.com/compcogneuro/book",
-"stars": 390,
+"stars": 391,
 "lang": "TeX",
 "pushed": "2026-02",
 "archived": false,
@@ -8652,7 +8652,7 @@
 "elabftw/elabftw": {
 "status": "ok",
 "url": "https://github.com/elabftw/elabftw",
-"stars": 1523,
+"stars": 1525,
 "lang": "PHP",
 "pushed": "2026-12",
 "archived": false,
@@ -8754,7 +8754,7 @@
 "url": "https://github.com/int-brain-lab/mtscomp",
 "stars": 49,
 "lang": "Python",
-"pushed": "2026-11",
+"pushed": "2026-12",
 "archived": false,
 "license": "BSD-3-Clause",
 "about": "Multichannel time series lossless compression in pure Python based on NumPy and zlib"
@@ -8804,7 +8804,7 @@
 "url": "https://github.com/GazzolaLab/MiV-OS",
 "stars": 17,
 "lang": "Python",
-"pushed": "2026-11",
+"pushed": "2026-12",
 "archived": false,
 "license": "MIT",
 "about": "Analysis pipeline for electrophysiology MiV-system and simulator"
@@ -8832,7 +8832,7 @@
 "fraunhoferportugal/tsfel": {
 "status": "ok",
 "url": "https://github.com/fraunhoferportugal/tsfel",
-"stars": 1127,
+"stars": 1128,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -8892,7 +8892,7 @@
 "akaraspt/tinysleepnet": {
 "status": "ok",
 "url": "https://github.com/akaraspt/tinysleepnet",
-"stars": 178,
+"stars": 179,
 "lang": "Python",
 "pushed": "2023-08",
 "archived": false,
@@ -9242,7 +9242,7 @@
 "wwu-mmll/deepbet": {
 "status": "ok",
 "url": "https://github.com/wwu-mmll/deepbet",
-"stars": 56,
+"stars": 57,
 "lang": "JavaScript",
 "pushed": "2026-12",
 "archived": false,
@@ -9372,7 +9372,7 @@
 "pymovements/pymovements": {
 "status": "ok",
 "url": "https://github.com/pymovements/pymovements",
-"stars": 157,
+"stars": 158,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -9392,7 +9392,7 @@
 "psychoinformatics-de/remodnav": {
 "status": "ok",
 "url": "https://github.com/psychoinformatics-de/remodnav",
-"stars": 75,
+"stars": 76,
 "lang": "Python",
 "pushed": "2026-01",
 "archived": false,
@@ -9522,7 +9522,7 @@
 "karpathy/char-rnn": {
 "status": "ok",
 "url": "https://github.com/karpathy/char-rnn",
-"stars": 12164,
+"stars": 12163,
 "lang": "Lua",
 "pushed": "2023-10",
 "archived": false,
@@ -9532,7 +9532,7 @@
 "karpathy/minGPT": {
 "status": "ok",
 "url": "https://github.com/karpathy/minGPT",
-"stars": 25136,
+"stars": 25139,
 "lang": "Python",
 "pushed": "2024-08",
 "archived": false,
@@ -9592,7 +9592,7 @@
 "cknd/pyESN": {
 "status": "ok",
 "url": "https://github.com/cknd/pyESN",
-"stars": 320,
+"stars": 319,
 "lang": "Jupyter Notebook",
 "pushed": "2020-05",
 "archived": false,
@@ -9662,7 +9662,7 @@
 "lindermanlab/S5": {
 "status": "ok",
 "url": "https://github.com/lindermanlab/S5",
-"stars": 326,
+"stars": 327,
 "lang": "Python",
 "pushed": "2025-01",
 "archived": false,
@@ -10082,7 +10082,7 @@
 "uzh-rpg/event-based_vision_resources": {
 "status": "ok",
 "url": "https://github.com/uzh-rpg/event-based_vision_resources",
-"stars": 3700,
+"stars": 3702,
 "lang": null,
 "pushed": "2026-12",
 "archived": false,
@@ -10162,7 +10162,7 @@
 "jax-ml/jax": {
 "status": "ok",
 "url": "https://github.com/jax-ml/jax",
-"stars": 36834,
+"stars": 36852,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -10172,7 +10172,7 @@
 "tensorflow/tensorflow": {
 "status": "ok",
 "url": "https://github.com/tensorflow/tensorflow",
-"stars": 200303,
+"stars": 200402,
 "lang": "C++",
 "pushed": "2026-12",
 "archived": false,
@@ -10182,7 +10182,7 @@
 "keras-team/keras": {
 "status": "ok",
 "url": "https://github.com/keras-team/keras",
-"stars": 64509,
+"stars": 64512,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -10192,7 +10192,7 @@
 "Lightning-AI/pytorch-lightning": {
 "status": "ok",
 "url": "https://github.com/Lightning-AI/pytorch-lightning",
-"stars": 31562,
+"stars": 31567,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -10202,7 +10202,7 @@
 "google/flax": {
 "status": "ok",
 "url": "https://github.com/google/flax",
-"stars": 7395,
+"stars": 7396,
 "lang": "Jupyter Notebook",
 "pushed": "2026-12",
 "archived": false,
@@ -10252,7 +10252,7 @@
 "numba/numba": {
 "status": "ok",
 "url": "https://github.com/numba/numba",
-"stars": 11252,
+"stars": 11253,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -10262,7 +10262,7 @@
 "neuraloperator/neuraloperator": {
 "status": "ok",
 "url": "https://github.com/neuraloperator/neuraloperator",
-"stars": 4038,
+"stars": 4046,
 "lang": "Python",
 "pushed": "2026-10",
 "archived": false,
@@ -10282,7 +10282,7 @@
 "KindXiaoming/pykan": {
 "status": "ok",
 "url": "https://github.com/KindXiaoming/pykan",
-"stars": 16350,
+"stars": 16351,
 "lang": "Jupyter Notebook",
 "pushed": "2025-01",
 "archived": false,
@@ -10302,7 +10302,7 @@
 "scikit-tda/kepler-mapper": {
 "status": "ok",
 "url": "https://github.com/scikit-tda/kepler-mapper",
-"stars": 654,
+"stars": 653,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -10324,7 +10324,7 @@
 "url": "https://github.com/xgi-org/xgi",
 "stars": 271,
 "lang": "Jupyter Notebook",
-"pushed": "2026-11",
+"pushed": "2026-12",
 "archived": false,
 "license": "NOASSERTION",
 "about": "CompleX Group Interactions (XGI) is a Python package for higher-order networks."
@@ -10382,7 +10382,7 @@
 "gephi/gephi": {
 "status": "ok",
 "url": "https://github.com/gephi/gephi",
-"stars": 6742,
+"stars": 6743,
 "lang": "Java",
 "pushed": "2026-12",
 "archived": false,
@@ -10412,7 +10412,7 @@
 "SciML/ModelingToolkit.jl": {
 "status": "ok",
 "url": "https://github.com/SciML/ModelingToolkit.jl",
-"stars": 1714,
+"stars": 1716,
 "lang": "Julia",
 "pushed": "2026-12",
 "archived": false,
@@ -10452,7 +10452,7 @@
 "FEniCS/dolfinx": {
 "status": "ok",
 "url": "https://github.com/FEniCS/dolfinx",
-"stars": 1294,
+"stars": 1297,
 "lang": "C++",
 "pushed": "2026-12",
 "archived": false,
@@ -10482,7 +10482,7 @@
 "zwicker-group/py-pde": {
 "status": "ok",
 "url": "https://github.com/zwicker-group/py-pde",
-"stars": 471,
+"stars": 472,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -10662,7 +10662,7 @@
 "OverLordGoldDragon/ssqueezepy": {
 "status": "ok",
 "url": "https://github.com/OverLordGoldDragon/ssqueezepy",
-"stars": 811,
+"stars": 810,
 "lang": "Python",
 "pushed": "2025-08",
 "archived": false,
@@ -10822,7 +10822,7 @@
 "AIM-KannLab/BrainIAC": {
 "status": "ok",
 "url": "https://github.com/AIM-KannLab/BrainIAC",
-"stars": 176,
+"stars": 177,
 "lang": "Python",
 "pushed": "2026-02",
 "archived": false,
@@ -10882,7 +10882,7 @@
 "py-why/causal-learn": {
 "status": "ok",
 "url": "https://github.com/py-why/causal-learn",
-"stars": 1750,
+"stars": 1751,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -10952,7 +10952,7 @@
 "statsmodels/statsmodels": {
 "status": "ok",
 "url": "https://github.com/statsmodels/statsmodels",
-"stars": 11839,
+"stars": 11850,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -10962,7 +10962,7 @@
 "jasp-stats/jasp-desktop": {
 "status": "ok",
 "url": "https://github.com/jasp-stats/jasp-desktop",
-"stars": 1034,
+"stars": 1035,
 "lang": "C++",
 "pushed": "2026-12",
 "archived": false,
@@ -11102,7 +11102,7 @@
 "dswah/pyGAM": {
 "status": "ok",
 "url": "https://github.com/dswah/pyGAM",
-"stars": 1029,
+"stars": 1030,
 "lang": "Python",
 "pushed": "2026-04",
 "archived": false,
@@ -11112,7 +11112,7 @@
 "CamDavidsonPilon/lifelines": {
 "status": "ok",
 "url": "https://github.com/CamDavidsonPilon/lifelines",
-"stars": 2636,
+"stars": 2637,
 "lang": "Python",
 "pushed": "2026-03",
 "archived": false,
@@ -11122,7 +11122,7 @@
 "dmlc/xgboost": {
 "status": "ok",
 "url": "https://github.com/dmlc/xgboost",
-"stars": 29242,
+"stars": 29263,
 "lang": "C++",
 "pushed": "2026-12",
 "archived": false,
@@ -11132,7 +11132,7 @@
 "lightgbm-org/LightGBM": {
 "status": "ok",
 "url": "https://github.com/lightgbm-org/LightGBM",
-"stars": 19126,
+"stars": 19132,
 "lang": "C++",
 "pushed": "2026-12",
 "archived": false,
@@ -11142,7 +11142,7 @@
 "shap/shap": {
 "status": "ok",
 "url": "https://github.com/shap/shap",
-"stars": 25950,
+"stars": 25957,
 "lang": "Jupyter Notebook",
 "pushed": "2026-12",
 "archived": false,
@@ -11162,7 +11162,7 @@
 "mwaskom/seaborn": {
 "status": "ok",
 "url": "https://github.com/mwaskom/seaborn",
-"stars": 14165,
+"stars": 14170,
 "lang": "Python",
 "pushed": "2026-10",
 "archived": false,
@@ -11182,7 +11182,7 @@
 "matplotlib/matplotlib": {
 "status": "ok",
 "url": "https://github.com/matplotlib/matplotlib",
-"stars": 23586,
+"stars": 23602,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -11222,9 +11222,9 @@
 "scikit-learn-contrib/hdbscan": {
 "status": "ok",
 "url": "https://github.com/scikit-learn-contrib/hdbscan",
-"stars": 3169,
+"stars": 3170,
 "lang": "Jupyter Notebook",
-"pushed": "2026-11",
+"pushed": "2026-12",
 "archived": false,
 "license": "BSD-3-Clause",
 "about": "A high performance implementation of HDBSCAN clustering."
@@ -11232,7 +11232,7 @@
 "pandas-dev/pandas": {
 "status": "ok",
 "url": "https://github.com/pandas-dev/pandas",
-"stars": 50937,
+"stars": 50993,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -11242,7 +11242,7 @@
 "pola-rs/polars": {
 "status": "ok",
 "url": "https://github.com/pola-rs/polars",
-"stars": 40906,
+"stars": 40938,
 "lang": "Rust",
 "pushed": "2026-12",
 "archived": false,
@@ -11252,7 +11252,7 @@
 "pydata/xarray": {
 "status": "ok",
 "url": "https://github.com/pydata/xarray",
-"stars": 4267,
+"stars": 4269,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -11292,7 +11292,7 @@
 "DynamicsAndNeuralSystems/pyspi": {
 "status": "ok",
 "url": "https://github.com/DynamicsAndNeuralSystems/pyspi",
-"stars": 331,
+"stars": 332,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -11302,7 +11302,7 @@
 "sktime/sktime": {
 "status": "ok",
 "url": "https://github.com/sktime/sktime",
-"stars": 10160,
+"stars": 10170,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -11312,7 +11312,7 @@
 "aeon-toolkit/aeon": {
 "status": "ok",
 "url": "https://github.com/aeon-toolkit/aeon",
-"stars": 1507,
+"stars": 1509,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -11332,7 +11332,7 @@
 "deepcharles/ruptures": {
 "status": "ok",
 "url": "https://github.com/deepcharles/ruptures",
-"stars": 2144,
+"stars": 2150,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -11342,7 +11342,7 @@
 "unit8co/darts": {
 "status": "ok",
 "url": "https://github.com/unit8co/darts",
-"stars": 9637,
+"stars": 9642,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -11372,7 +11372,7 @@
 "minaskar/pocomc": {
 "status": "ok",
 "url": "https://github.com/minaskar/pocomc",
-"stars": 131,
+"stars": 132,
 "lang": "Python",
 "pushed": "2025-09",
 "archived": false,
@@ -11382,7 +11382,7 @@
 "blackjax-devs/blackjax": {
 "status": "ok",
 "url": "https://github.com/blackjax-devs/blackjax",
-"stars": 1157,
+"stars": 1158,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -11462,7 +11462,7 @@
 "pyro-ppl/pyro": {
 "status": "ok",
 "url": "https://github.com/pyro-ppl/pyro",
-"stars": 9087,
+"stars": 9084,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -11482,7 +11482,7 @@
 "bayesian-optimization/BayesianOptimization": {
 "status": "ok",
 "url": "https://github.com/bayesian-optimization/BayesianOptimization",
-"stars": 8749,
+"stars": 8751,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -11502,7 +11502,7 @@
 "icaros-usc/pyribs": {
 "status": "ok",
 "url": "https://github.com/icaros-usc/pyribs",
-"stars": 276,
+"stars": 277,
 "lang": "Python",
 "pushed": "2026-11",
 "archived": false,
@@ -11552,7 +11552,7 @@
 "google/brax": {
 "status": "ok",
 "url": "https://github.com/google/brax",
-"stars": 3291,
+"stars": 3292,
 "lang": "Jupyter Notebook",
 "pushed": "2026-12",
 "archived": false,
@@ -11562,7 +11562,7 @@
 "vwxyzjn/cleanrl": {
 "status": "ok",
 "url": "https://github.com/vwxyzjn/cleanrl",
-"stars": 10821,
+"stars": 10823,
 "lang": "Python",
 "pushed": "2026-04",
 "archived": false,
@@ -11572,7 +11572,7 @@
 "openai/spinningup": {
 "status": "ok",
 "url": "https://github.com/openai/spinningup",
-"stars": 12074,
+"stars": 12073,
 "lang": "Python",
 "pushed": "2024-08",
 "archived": false,
@@ -11582,7 +11582,7 @@
 "Farama-Foundation/Minigrid": {
 "status": "ok",
 "url": "https://github.com/Farama-Foundation/Minigrid",
-"stars": 2564,
+"stars": 2563,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -11592,7 +11592,7 @@
 "Farama-Foundation/Minari": {
 "status": "ok",
 "url": "https://github.com/Farama-Foundation/Minari",
-"stars": 1713,
+"stars": 1712,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -11612,7 +11612,7 @@
 "facebookresearch/jepa": {
 "status": "ok",
 "url": "https://github.com/facebookresearch/jepa",
-"stars": 4350,
+"stars": 4359,
 "lang": "Python",
 "pushed": "2025-02",
 "archived": false,
@@ -11632,7 +11632,7 @@
 "danijar/daydreamer": {
 "status": "ok",
 "url": "https://github.com/danijar/daydreamer",
-"stars": 481,
+"stars": 480,
 "lang": "Jupyter Notebook",
 "pushed": "2022-12",
 "archived": false,
@@ -11642,7 +11642,7 @@
 "google-deepmind/mctx": {
 "status": "ok",
 "url": "https://github.com/google-deepmind/mctx",
-"stars": 2698,
+"stars": 2701,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -11652,7 +11652,7 @@
 "google-deepmind/open_spiel": {
 "status": "ok",
 "url": "https://github.com/google-deepmind/open_spiel",
-"stars": 5687,
+"stars": 5695,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -11672,7 +11672,7 @@
 "google-research/vision_transformer": {
 "status": "ok",
 "url": "https://github.com/google-research/vision_transformer",
-"stars": 12800,
+"stars": 12801,
 "lang": "Jupyter Notebook",
 "pushed": "2026-10",
 "archived": false,
@@ -11692,7 +11692,7 @@
 "huggingface/transformers": {
 "status": "ok",
 "url": "https://github.com/huggingface/transformers",
-"stars": 170317,
+"stars": 170454,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -11852,7 +11852,7 @@
 "saprmarks/dictionary_learning": {
 "status": "ok",
 "url": "https://github.com/saprmarks/dictionary_learning",
-"stars": 435,
+"stars": 434,
 "lang": "Python",
 "pushed": "2026-11",
 "archived": false,
@@ -11872,7 +11872,7 @@
 "ArthurConmy/Automatic-Circuit-Discovery": {
 "status": "ok",
 "url": "https://github.com/ArthurConmy/Automatic-Circuit-Discovery",
-"stars": 305,
+"stars": 304,
 "lang": "Jupyter Notebook",
 "pushed": "2024-10",
 "archived": false,
@@ -11882,7 +11882,7 @@
 "stanfordnlp/pyvene": {
 "status": "ok",
 "url": "https://github.com/stanfordnlp/pyvene",
-"stars": 929,
+"stars": 930,
 "lang": "Python",
 "pushed": "2026-03",
 "archived": false,
@@ -11892,7 +11892,7 @@
 "minyoungg/platonic-rep": {
 "status": "ok",
 "url": "https://github.com/minyoungg/platonic-rep",
-"stars": 763,
+"stars": 764,
 "lang": "Python",
 "pushed": "2025-04",
 "archived": false,
@@ -11912,7 +11912,7 @@
 "PythonOT/POT": {
 "status": "ok",
 "url": "https://github.com/PythonOT/POT",
-"stars": 2879,
+"stars": 2880,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -11992,7 +11992,7 @@
 "TuragaLab/flybody": {
 "status": "ok",
 "url": "https://github.com/TuragaLab/flybody",
-"stars": 992,
+"stars": 991,
 "lang": "Python",
 "pushed": "2026-02",
 "archived": false,
@@ -12482,7 +12482,7 @@
 "facebookresearch/emg2pose": {
 "status": "ok",
 "url": "https://github.com/facebookresearch/emg2pose",
-"stars": 312,
+"stars": 313,
 "lang": "Python",
 "pushed": "2024-12",
 "archived": false,
@@ -12492,7 +12492,7 @@
 "praat/praat.github.io": {
 "status": "ok",
 "url": "https://github.com/praat/praat.github.io",
-"stars": 2056,
+"stars": 2057,
 "lang": "C",
 "pushed": "2026-12",
 "archived": false,
@@ -12502,7 +12502,7 @@
 "YannickJadoul/Parselmouth": {
 "status": "ok",
 "url": "https://github.com/YannickJadoul/Parselmouth",
-"stars": 1309,
+"stars": 1310,
 "lang": "C++",
 "pushed": "2026-12",
 "archived": false,
@@ -12542,7 +12542,7 @@
 "librosa/librosa": {
 "status": "ok",
 "url": "https://github.com/librosa/librosa",
-"stars": 10476,
+"stars": 10582,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -12572,7 +12572,7 @@
 "openai/whisper": {
 "status": "ok",
 "url": "https://github.com/openai/whisper",
-"stars": 115672,
+"stars": 116620,
 "lang": "Python",
 "pushed": "2026-08",
 "archived": false,
@@ -12582,7 +12582,7 @@
 "m-bain/whisperX": {
 "status": "ok",
 "url": "https://github.com/m-bain/whisperX",
-"stars": 27177,
+"stars": 27234,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -12592,7 +12592,7 @@
 "speechbrain/speechbrain": {
 "status": "ok",
 "url": "https://github.com/speechbrain/speechbrain",
-"stars": 12000,
+"stars": 12010,
 "lang": "Python",
 "pushed": "2026-11",
 "archived": false,
@@ -12602,7 +12602,7 @@
 "snakers4/silero-vad": {
 "status": "ok",
 "url": "https://github.com/snakers4/silero-vad",
-"stars": 10993,
+"stars": 11016,
 "lang": "Python",
 "pushed": "2026-11",
 "archived": false,
@@ -12622,7 +12622,7 @@
 "pyannote/pyannote-audio": {
 "status": "ok",
 "url": "https://github.com/pyannote/pyannote-audio",
-"stars": 10937,
+"stars": 10939,
 "lang": "Jupyter Notebook",
 "pushed": "2026-12",
 "archived": false,
@@ -12642,7 +12642,7 @@
 "readbeyond/aeneas": {
 "status": "ok",
 "url": "https://github.com/readbeyond/aeneas",
-"stars": 2884,
+"stars": 2883,
 "lang": "Python",
 "pushed": "2026-11",
 "archived": false,
@@ -12682,9 +12682,9 @@
 "rspeer/wordfreq": {
 "status": "ok",
 "url": "https://github.com/rspeer/wordfreq",
-"stars": 1792,
+"stars": 1796,
 "lang": "Python",
-"pushed": "2025-01",
+"pushed": "2026-12",
 "archived": false,
 "license": "NOASSERTION",
 "about": "Access a database of word frequencies, in various natural languages."
@@ -12692,7 +12692,7 @@
 "piskvorky/gensim": {
 "status": "ok",
 "url": "https://github.com/piskvorky/gensim",
-"stars": 16525,
+"stars": 16526,
 "lang": "Python",
 "pushed": "2025-11",
 "archived": false,
@@ -12702,7 +12702,7 @@
 "explosion/spaCy": {
 "status": "ok",
 "url": "https://github.com/explosion/spaCy",
-"stars": 34168,
+"stars": 34177,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -12722,7 +12722,7 @@
 "kanishkamisra/minicons": {
 "status": "ok",
 "url": "https://github.com/kanishkamisra/minicons",
-"stars": 204,
+"stars": 203,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -12782,7 +12782,7 @@
 "mpariente/pystoi": {
 "status": "ok",
 "url": "https://github.com/mpariente/pystoi",
-"stars": 363,
+"stars": 364,
 "lang": "MATLAB",
 "pushed": "2023-12",
 "archived": false,
@@ -12812,7 +12812,7 @@
 "HoerTech-gGmbH/openMHA": {
 "status": "ok",
 "url": "https://github.com/HoerTech-gGmbH/openMHA",
-"stars": 358,
+"stars": 357,
 "lang": "C",
 "pushed": "2026-12",
 "archived": false,
@@ -13192,7 +13192,7 @@
 "MIT-LCP/mimic-code": {
 "status": "ok",
 "url": "https://github.com/MIT-LCP/mimic-code",
-"stars": 3464,
+"stars": 3465,
 "lang": "Jupyter Notebook",
 "pushed": "2026-12",
 "archived": false,
@@ -13312,7 +13312,7 @@
 "ha-ha-ha-han/UKBiobank_deep_pretrain": {
 "status": "ok",
 "url": "https://github.com/ha-ha-ha-han/UKBiobank_deep_pretrain",
-"stars": 181,
+"stars": 182,
 "lang": "Jupyter Notebook",
 "pushed": "2024-09",
 "archived": false,
@@ -13412,7 +13412,7 @@
 "gcorso/DiffDock": {
 "status": "ok",
 "url": "https://github.com/gcorso/DiffDock",
-"stars": 1617,
+"stars": 1616,
 "lang": "Python",
 "pushed": "2025-05",
 "archived": false,
@@ -13422,7 +13422,7 @@
 "rdkit/rdkit": {
 "status": "ok",
 "url": "https://github.com/rdkit/rdkit",
-"stars": 3762,
+"stars": 3764,
 "lang": "HTML",
 "pushed": "2026-12",
 "archived": false,
@@ -13452,7 +13452,7 @@
 "deepchem/deepchem": {
 "status": "ok",
 "url": "https://github.com/deepchem/deepchem",
-"stars": 7221,
+"stars": 7228,
 "lang": "Python",
 "pushed": "2026-08",
 "archived": false,
@@ -13462,7 +13462,7 @@
 "chemprop/chemprop": {
 "status": "ok",
 "url": "https://github.com/chemprop/chemprop",
-"stars": 2554,
+"stars": 2552,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -13482,7 +13482,7 @@
 "swansonk14/admet_ai": {
 "status": "ok",
 "url": "https://github.com/swansonk14/admet_ai",
-"stars": 370,
+"stars": 371,
 "lang": "HTML",
 "pushed": "2026-02",
 "archived": false,
@@ -13492,7 +13492,7 @@
 "chembl/chembl_webresource_client": {
 "status": "ok",
 "url": "https://github.com/chembl/chembl_webresource_client",
-"stars": 456,
+"stars": 457,
 "lang": "Python",
 "pushed": "2026-03",
 "archived": false,
@@ -13572,7 +13572,7 @@
 "RosettaCommons/RFdiffusion": {
 "status": "ok",
 "url": "https://github.com/RosettaCommons/RFdiffusion",
-"stars": 3171,
+"stars": 3172,
 "lang": "Python",
 "pushed": "2026-10",
 "archived": false,
@@ -13612,7 +13612,7 @@
 "sokrypton/ColabFold": {
 "status": "ok",
 "url": "https://github.com/sokrypton/ColabFold",
-"stars": 3032,
+"stars": 3035,
 "lang": "Jupyter Notebook",
 "pushed": "2026-12",
 "archived": false,
@@ -13632,7 +13632,7 @@
 "chaidiscovery/chai-lab": {
 "status": "ok",
 "url": "https://github.com/chaidiscovery/chai-lab",
-"stars": 2033,
+"stars": 2032,
 "lang": "Python",
 "pushed": "2026-11",
 "archived": false,
@@ -13642,7 +13642,7 @@
 "schrodinger/pymol-open-source": {
 "status": "ok",
 "url": "https://github.com/schrodinger/pymol-open-source",
-"stars": 1801,
+"stars": 1802,
 "lang": "C",
 "pushed": "2026-12",
 "archived": false,
@@ -13852,7 +13852,7 @@
 "scverse/decoupler": {
 "status": "ok",
 "url": "https://github.com/scverse/decoupler",
-"stars": 308,
+"stars": 310,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -14102,7 +14102,7 @@
 "welch-lab/liger": {
 "status": "ok",
 "url": "https://github.com/welch-lab/liger",
-"stars": 433,
+"stars": 434,
 "lang": "R",
 "pushed": "2026-08",
 "archived": false,
@@ -14172,7 +14172,7 @@
 "bowang-lab/scGPT": {
 "status": "ok",
 "url": "https://github.com/bowang-lab/scGPT",
-"stars": 1693,
+"stars": 1694,
 "lang": "Jupyter Notebook",
 "pushed": "2026-04",
 "archived": false,
@@ -14192,7 +14192,7 @@
 "theislab/moscot": {
 "status": "ok",
 "url": "https://github.com/theislab/moscot",
-"stars": 221,
+"stars": 222,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -14342,7 +14342,7 @@
 "bioFAM/MOFA2": {
 "status": "ok",
 "url": "https://github.com/bioFAM/MOFA2",
-"stars": 435,
+"stars": 436,
 "lang": "R",
 "pushed": "2026-12",
 "archived": false,
@@ -14512,7 +14512,7 @@
 "MannLabs/alphadia": {
 "status": "ok",
 "url": "https://github.com/MannLabs/alphadia",
-"stars": 122,
+"stars": 123,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -14622,7 +14622,7 @@
 "ventolab/CellphoneDB": {
 "status": "ok",
 "url": "https://github.com/ventolab/CellphoneDB",
-"stars": 492,
+"stars": 493,
 "lang": "Jupyter Notebook",
 "pushed": "2025-06",
 "archived": false,
@@ -14742,7 +14742,7 @@
 "htem/FANC_auto_recon": {
 "status": "ok",
 "url": "https://github.com/htem/FANC_auto_recon",
-"stars": 17,
+"stars": 18,
 "lang": "Python",
 "pushed": "2026-10",
 "archived": false,
@@ -15112,7 +15112,7 @@
 "obophenotype/cell-ontology": {
 "status": "ok",
 "url": "https://github.com/obophenotype/cell-ontology",
-"stars": 225,
+"stars": 226,
 "lang": "HTML",
 "pushed": "2026-12",
 "archived": false,
@@ -15372,7 +15372,7 @@
 "pydicom/pydicom": {
 "status": "ok",
 "url": "https://github.com/pydicom/pydicom",
-"stars": 2254,
+"stars": 2255,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -16172,7 +16172,7 @@
 "open-mmlab/mmaction2": {
 "status": "ok",
 "url": "https://github.com/open-mmlab/mmaction2",
-"stars": 5224,
+"stars": 5226,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -16182,7 +16182,7 @@
 "CMU-Perceptual-Computing-Lab/openpose": {
 "status": "ok",
 "url": "https://github.com/CMU-Perceptual-Computing-Lab/openpose",
-"stars": 34678,
+"stars": 34681,
 "lang": "C++",
 "pushed": "2024-08",
 "archived": false,
@@ -16192,7 +16192,7 @@
 "google-ai-edge/mediapipe": {
 "status": "ok",
 "url": "https://github.com/google-ai-edge/mediapipe",
-"stars": 38334,
+"stars": 38409,
 "lang": "C++",
 "pushed": "2026-12",
 "archived": false,
@@ -16222,7 +16222,7 @@
 "facebookresearch/sam2": {
 "status": "ok",
 "url": "https://github.com/facebookresearch/sam2",
-"stars": 20428,
+"stars": 20439,
 "lang": "Jupyter Notebook",
 "pushed": "2026-05",
 "archived": false,
@@ -16232,7 +16232,7 @@
 "facebookresearch/co-tracker": {
 "status": "ok",
 "url": "https://github.com/facebookresearch/co-tracker",
-"stars": 5249,
+"stars": 5254,
 "lang": "Jupyter Notebook",
 "pushed": "2026-03",
 "archived": false,
@@ -16442,7 +16442,7 @@
 "google-deepmind/lab": {
 "status": "ok",
 "url": "https://github.com/google-deepmind/lab",
-"stars": 7394,
+"stars": 7393,
 "lang": "C",
 "pushed": "2023-01",
 "archived": false,
@@ -16632,7 +16632,7 @@
 "rubenarslan/formr.org": {
 "status": "ok",
 "url": "https://github.com/rubenarslan/formr.org",
-"stars": 153,
+"stars": 154,
 "lang": "PHP",
 "pushed": "2026-10",
 "archived": false,
@@ -16642,7 +16642,7 @@
 "surveyjs/survey-library": {
 "status": "ok",
 "url": "https://github.com/surveyjs/survey-library",
-"stars": 4957,
+"stars": 4958,
 "lang": "TypeScript",
 "pushed": "2026-12",
 "archived": false,
@@ -16652,7 +16652,7 @@
 "LimeSurvey/LimeSurvey": {
 "status": "ok",
 "url": "https://github.com/LimeSurvey/LimeSurvey",
-"stars": 3831,
+"stars": 3832,
 "lang": "JavaScript",
 "pushed": "2026-12",
 "archived": false,
@@ -16662,7 +16662,7 @@
 "EyeTrackVR/EyeTrackVR": {
 "status": "ok",
 "url": "https://github.com/EyeTrackVR/EyeTrackVR",
-"stars": 1195,
+"stars": 1197,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -16672,7 +16672,7 @@
 "NativeSensors/EyeGestures": {
 "status": "ok",
 "url": "https://github.com/NativeSensors/EyeGestures",
-"stars": 666,
+"stars": 667,
 "lang": "Python",
 "pushed": "2026-10",
 "archived": false,
@@ -16682,7 +16682,7 @@
 "brownhci/WebGazer": {
 "status": "ok",
 "url": "https://github.com/brownhci/WebGazer",
-"stars": 3943,
+"stars": 3942,
 "lang": "HTML",
 "pushed": "2026-02",
 "archived": false,
@@ -16692,7 +16692,7 @@
 "trishume/eyeLike": {
 "status": "ok",
 "url": "https://github.com/trishume/eyeLike",
-"stars": 1015,
+"stars": 1014,
 "lang": "C++",
 "pushed": "2019-03",
 "archived": false,
@@ -16822,7 +16822,7 @@
 "birdnet-team/BirdNET-Analyzer": {
 "status": "ok",
 "url": "https://github.com/birdnet-team/BirdNET-Analyzer",
-"stars": 1787,
+"stars": 1791,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -17272,7 +17272,7 @@
 "bbaaii/DreamDiffusion": {
 "status": "ok",
 "url": "https://github.com/bbaaii/DreamDiffusion",
-"stars": 667,
+"stars": 668,
 "lang": "Python",
 "pushed": "2025-10",
 "archived": false,
@@ -17392,7 +17392,7 @@
 "rkobler/TSMNet": {
 "status": "ok",
 "url": "https://github.com/rkobler/TSMNet",
-"stars": 66,
+"stars": 67,
 "lang": "Python",
 "pushed": "2022-10",
 "archived": false,
@@ -17444,7 +17444,7 @@
 "url": "https://github.com/ayakacxy/TIS_envelope",
 "stars": 5,
 "lang": "Python",
-"pushed": "2026-11",
+"pushed": "2026-12",
 "archived": false,
 "license": "GPL-3.0",
 "about": "A fast, multi-backend solver for maximum and directional temporal interference stimulation envelopes on CPU and GPU."
@@ -17832,7 +17832,7 @@
 "astroautomata/PySR": {
 "status": "ok",
 "url": "https://github.com/astroautomata/PySR",
-"stars": 4356,
+"stars": 4394,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -18222,7 +18222,7 @@
 "nextflow-io/nextflow": {
 "status": "ok",
 "url": "https://github.com/nextflow-io/nextflow",
-"stars": 3558,
+"stars": 3560,
 "lang": "Groovy",
 "pushed": "2026-12",
 "archived": false,
@@ -18232,7 +18232,7 @@
 "mlflow/mlflow": {
 "status": "ok",
 "url": "https://github.com/mlflow/mlflow",
-"stars": 30454,
+"stars": 30705,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -18242,7 +18242,7 @@
 "wandb/wandb": {
 "status": "ok",
 "url": "https://github.com/wandb/wandb",
-"stars": 11396,
+"stars": 11407,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -18252,7 +18252,7 @@
 "aimhubio/aim": {
 "status": "ok",
 "url": "https://github.com/aimhubio/aim",
-"stars": 6311,
+"stars": 6314,
 "lang": "Python",
 "pushed": "2026-11",
 "archived": false,
@@ -18272,7 +18272,7 @@
 "jupyter-book/jupyter-book": {
 "status": "ok",
 "url": "https://github.com/jupyter-book/jupyter-book",
-"stars": 4300,
+"stars": 4301,
 "lang": "TypeScript",
 "pushed": "2026-11",
 "archived": false,
@@ -18282,7 +18282,7 @@
 "quarto-dev/quarto-cli": {
 "status": "ok",
 "url": "https://github.com/quarto-dev/quarto-cli",
-"stars": 6305,
+"stars": 6313,
 "lang": "JavaScript",
 "pushed": "2026-12",
 "archived": false,
@@ -18312,7 +18312,7 @@
 "streamlit/streamlit": {
 "status": "ok",
 "url": "https://github.com/streamlit/streamlit",
-"stars": 46974,
+"stars": 47043,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -18322,7 +18322,7 @@
 "bokeh/bokeh": {
 "status": "ok",
 "url": "https://github.com/bokeh/bokeh",
-"stars": 20513,
+"stars": 20514,
 "lang": "TypeScript",
 "pushed": "2026-12",
 "archived": false,
@@ -18332,7 +18332,7 @@
 "holoviz/panel": {
 "status": "ok",
 "url": "https://github.com/holoviz/panel",
-"stars": 5854,
+"stars": 5857,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -18344,7 +18344,7 @@
 "url": "https://github.com/fastplotlib/fastplotlib",
 "stars": 1536,
 "lang": "Python",
-"pushed": "2026-11",
+"pushed": "2026-12",
 "archived": false,
 "license": "Apache-2.0",
 "about": "Next-gen fast plotting library running on WGPU using the pygfx rendering engine"
@@ -18352,7 +18352,7 @@
 "vispy/vispy": {
 "status": "ok",
 "url": "https://github.com/vispy/vispy",
-"stars": 3611,
+"stars": 3610,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -18594,7 +18594,7 @@
 "url": "https://github.com/bids-standard/pybv",
 "stars": 24,
 "lang": "Python",
-"pushed": "2026-11",
+"pushed": "2026-12",
 "archived": false,
 "license": "BSD-3-Clause",
 "about": "A lightweight I/O utility for the BrainVision data format, written in Python."
@@ -18862,7 +18862,7 @@
 "facebookresearch/dinov2": {
 "status": "ok",
 "url": "https://github.com/facebookresearch/dinov2",
-"stars": 13663,
+"stars": 13672,
 "lang": "Jupyter Notebook",
 "pushed": "2026-12",
 "archived": false,
@@ -18872,7 +18872,7 @@
 "open-retina/open-retina": {
 "status": "ok",
 "url": "https://github.com/open-retina/open-retina",
-"stars": 27,
+"stars": 28,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -18932,7 +18932,7 @@
 "acados/acados": {
 "status": "ok",
 "url": "https://github.com/acados/acados",
-"stars": 1554,
+"stars": 1556,
 "lang": "C",
 "pushed": "2026-12",
 "archived": false,
@@ -18942,7 +18942,7 @@
 "casadi/casadi": {
 "status": "ok",
 "url": "https://github.com/casadi/casadi",
-"stars": 2358,
+"stars": 2359,
 "lang": "SWIG",
 "pushed": "2026-12",
 "archived": false,
@@ -18952,7 +18952,7 @@
 "do-mpc/do-mpc": {
 "status": "ok",
 "url": "https://github.com/do-mpc/do-mpc",
-"stars": 1491,
+"stars": 1492,
 "lang": "Python",
 "pushed": "2026-09",
 "archived": false,
@@ -18992,7 +18992,7 @@
 "anassinator/ilqr": {
 "status": "ok",
 "url": "https://github.com/anassinator/ilqr",
-"stars": 425,
+"stars": 426,
 "lang": "Python",
 "pushed": "2022-06",
 "archived": false,
@@ -19202,7 +19202,7 @@
 "meta-pytorch/captum": {
 "status": "ok",
 "url": "https://github.com/meta-pytorch/captum",
-"stars": 5737,
+"stars": 5736,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -19212,7 +19212,7 @@
 "mesa/mesa": {
 "status": "ok",
 "url": "https://github.com/mesa/mesa",
-"stars": 4036,
+"stars": 4039,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -19222,7 +19222,7 @@
 "scverse/PyDESeq2": {
 "status": "ok",
 "url": "https://github.com/scverse/PyDESeq2",
-"stars": 780,
+"stars": 781,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -19242,7 +19242,7 @@
 "huggingface/sentence-transformers": {
 "status": "ok",
 "url": "https://github.com/huggingface/sentence-transformers",
-"stars": 19427,
+"stars": 19437,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -19262,7 +19262,7 @@
 "pyapp-kit/cmap": {
 "status": "ok",
 "url": "https://github.com/pyapp-kit/cmap",
-"stars": 192,
+"stars": 193,
 "lang": "Python",
 "pushed": "2026-11",
 "archived": false,
@@ -19642,7 +19642,7 @@
 "imagej/pyimagej": {
 "status": "ok",
 "url": "https://github.com/imagej/pyimagej",
-"stars": 538,
+"stars": 539,
 "lang": "Python",
 "pushed": "2026-10",
 "archived": false,
@@ -19652,7 +19652,7 @@
 "imagej/imagej2": {
 "status": "ok",
 "url": "https://github.com/imagej/imagej2",
-"stars": 1442,
+"stars": 1441,
 "lang": "Java",
 "pushed": "2026-11",
 "archived": false,
@@ -19672,7 +19672,7 @@
 "weigertlab/trackastra": {
 "status": "ok",
 "url": "https://github.com/weigertlab/trackastra",
-"stars": 167,
+"stars": 168,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -19782,7 +19782,7 @@
 "mahmoodlab/CLAM": {
 "status": "ok",
 "url": "https://github.com/mahmoodlab/CLAM",
-"stars": 1784,
+"stars": 1785,
 "lang": "Python",
 "pushed": "2025-04",
 "archived": false,
@@ -19812,7 +19812,7 @@
 "TissueImageAnalytics/tiatoolbox": {
 "status": "ok",
 "url": "https://github.com/TissueImageAnalytics/tiatoolbox",
-"stars": 575,
+"stars": 576,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -19962,7 +19962,7 @@
 "meta/prophet": {
 "status": "ok",
 "url": "https://github.com/meta/prophet",
-"stars": 20573,
+"stars": 20574,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -19972,7 +19972,7 @@
 "meta/Ax": {
 "status": "ok",
 "url": "https://github.com/meta/Ax",
-"stars": 2870,
+"stars": 2871,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -19982,7 +19982,7 @@
 "the-dual-space/pymoo": {
 "status": "ok",
 "url": "https://github.com/the-dual-space/pymoo",
-"stars": 3028,
+"stars": 3030,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -20002,7 +20002,7 @@
 "forlilab/AutoDock-Vina": {
 "status": "ok",
 "url": "https://github.com/forlilab/AutoDock-Vina",
-"stars": 1131,
+"stars": 1132,
 "lang": "C++",
 "pushed": "2026-12",
 "archived": false,
@@ -20012,7 +20012,7 @@
 "Biohub/esm-archive": {
 "status": "ok",
 "url": "https://github.com/Biohub/esm-archive",
-"stars": 4173,
+"stars": 4174,
 "lang": "Python",
 "pushed": "2024-02",
 "archived": true,
@@ -20024,7 +20024,7 @@
 "url": "https://github.com/natverse/bancr",
 "stars": 6,
 "lang": "R",
-"pushed": "2026-08",
+"pushed": "2026-12",
 "archived": false,
 "license": "GPL-3.0",
 "about": "An R package for querying data in the BANC dataset"
@@ -20097,8 +20097,7 @@
 },
 "https://fsl.fmrib.ox.ac.uk/fsl/docs/ {C++}": {
 "status": "ok",
-"url": "https://fsl.fmrib.ox.ac.uk/fsl/docs/",
-"gone": 0
+"url": "https://fsl.fmrib.ox.ac.uk/fsl/docs/"
 },
 "http://act-r.psy.cmu.edu/software/ {Common Lisp}": {
 "status": "URLError",
@@ -20161,7 +20160,7 @@
 "stanfordnmbl/opencap-core": {
 "status": "ok",
 "url": "https://github.com/opencap-org/opencap-core",
-"stars": 409,
+"stars": 410,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -20211,7 +20210,7 @@
 "saezlab/liana-py": {
 "status": "ok",
 "url": "https://github.com/scverse/liana",
-"stars": 338,
+"stars": 342,
 "lang": "Python",
 "pushed": "2026-12",
 "archived": false,
@@ -20221,7 +20220,7 @@
 "LIMO-EEG-Toolbox/limo_eeg": {
 "status": "ok",
 "url": "https://github.com/LIMO-EEG-Toolbox/limo_tools",
-"stars": 61,
+"stars": 62,
 "lang": "MATLAB",
 "pushed": "2026-12",
 "archived": false,
